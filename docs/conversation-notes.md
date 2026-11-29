@@ -1,13 +1,13 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **29/11/2026 (`11:10`)** & lịch sử roll mới nhất (**151** lượt, Version **7.2**, **74 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **29/11/2026 (`18:28`)** & lịch sử roll mới nhất (**151** lượt, Version **7.2**, **74 nhân vật**).
 
 ---
 
 ## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25–29/11/2026
 
-- **Cập nhật sáng `29/11 11:10` (`Neuvillette 4pc Thợ Săn · Mitya Ly EM +20 · Nhà Hát Màn 6 · Snezhnaya 20%`):**
-  - `Neuvillette`: **✓ Đã lên đủ `4pc Thợ Săn Marechaussee + Ly Thủy (Dũng Sĩ)`** (`62.9% CR / 224.8% CD`, **`98.9%` CR thực chiến** khi đủ 3 stack · `34,119 HP · 127.2% ER · 10/10/10`) — giảm tải hẳn bí cảnh Fontaine chỉ còn tập trung lấy `4pc Đoàn Kịch` cho `Furina` (`Friendship 1 → 2`).
+- **Cập nhật tối/sáng `29/11 18:28 · 11:10` (`Neuvillette 4pc Thợ Săn · Ly HP% · Mitya Ly EM +20 · Nhà Hát Màn 6 · Snezhnaya 20%`):**
+  - `Neuvillette` (`18:28`): **✓ Đã lên `4pc Thợ Săn Marechaussee`** và thử đổi Ly Thủy → **Ly HP% `Bữa Tiệc Vui Vô Bờ` (`Vầng Sáng Vourukasha`)** (`34,119 → 39,241 HP`, `62.9/224.8 → 69.2/217.8` — **`105.2%` CR thực = tràn `5.2% CR`**, mất `46.6%` ST Thủy nên trong đội `Furina + Kazuha` giảm nhẹ `-3.8%` so với Ly Thủy `21% CD`; chỉ nên đeo Ly HP% này khi chuyển sang **Nón STBK**).
   - `Mitya`: **✓ Đã nâng Ly EM (`Niềm Kiêu Hãnh Băng Giá`) `+0 → +20`** (nổ 2 roll CR lên **`11.3%`**!) & nâng Đánh Thường **`7/7/7 → 8/7/7`** (`Friendship 1 → 2`) — **EM tăng `516 → 675`**, **CR tăng `67.2% → 74.6%`** (`238.7% CD · 1,368 ATK`).
   - `Nhà Lữ Hành (Băng)`: **✓ Đã mở `C3 → C4`** & lắp lại đủ 5 TDV (`2pc Đoàn Hát + 2pc Giác Đấu + 1pc Dũng Sĩ`, `2,238 ATK · 61.0/166.6`).
   - `Ganyu`: Khớp chính xác live Cát `Thời Gian Bế Mạc` (`7.4% CR · 10.9% CD · 65 DEF · 538 HP`, `0` món trùng giữa 74 nhân vật).

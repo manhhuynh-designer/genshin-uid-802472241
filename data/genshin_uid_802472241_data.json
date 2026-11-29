@@ -1,5 +1,5 @@
 {
-  "crawled_at": "2026-11-29T11:10:00+07:00",
+  "crawled_at": "2026-11-29T18:28:00+07:00",
   "account": {
     "uid": "802472241",
     "nickname": "Mahyh",
@@ -5810,23 +5810,23 @@
       "stats": {
         "Giới Hạn HP": {
           "base": "14695",
-          "add": "19423",
-          "final": "34119"
+          "add": "24546",
+          "final": "39241"
         },
         "Tỷ Lệ Bạo Kích": {
-          "base": "62.9%",
+          "base": "69.2%",
           "add": "",
-          "final": "62.9%"
+          "final": "69.2%"
         },
         "Tấn Công": {
           "base": "750",
-          "add": "443",
-          "final": "1193"
+          "add": "461",
+          "final": "1211"
         },
         "Sát Thương Bạo Kích": {
-          "base": "224.8%",
+          "base": "217.8%",
           "add": "",
-          "final": "224.8%"
+          "final": "217.8%"
         },
         "Phòng Ngự": {
           "base": "576",
@@ -5849,9 +5849,9 @@
           "final": "0.0%"
         },
         "Tăng Sát Thương Nguyên Tố Thủy": {
-          "base": "46.6%",
+          "base": "0.0%",
           "add": "",
-          "final": "46.6%"
+          "final": "0.0%"
         },
         "Hiệu Quả Nạp Nguyên Tố": {
           "base": "127.2%",
@@ -5859,7 +5859,7 @@
           "final": "127.2%"
         }
       },
-      "artifact_sets": "4pc Thợ Săn Marechaussee, 1pc Dũng Sĩ Trong Băng Giá",
+      "artifact_sets": "4pc Thợ Săn Marechaussee, 1pc Vầng Sáng Vourukasha",
       "artifacts": [
         {
           "slot": "Hoa Sự Sống",
@@ -5959,35 +5959,35 @@
         },
         {
           "slot": "Ly Không Gian",
-          "name": "Niềm Kiêu Hãnh Băng Giá",
-          "set": "Dũng Sĩ Trong Băng Giá",
+          "name": "Bữa Tiệc Vui Vô Bờ",
+          "set": "Vầng Sáng Vourukasha",
           "rarity": 5,
           "level": 20,
-          "main_stat": "Tăng Sát Thương Nguyên Tố Thủy",
+          "main_stat": "Tỷ Lệ HP",
           "main_val": "46.6%",
           "substats": [
             {
+              "name": "Tỷ Lệ Bạo Kích",
+              "value": "6.2%",
+              "rolls": 1
+            },
+            {
               "name": "Tấn Công",
-              "value": "29",
+              "value": "47",
+              "rolls": 2
+            },
+            {
+              "name": "Sát Thương Bạo Kích",
+              "value": "14.0%",
               "rolls": 1
             },
             {
               "name": "HP",
-              "value": "508",
-              "rolls": 1
-            },
-            {
-              "name": "Sát Thương Bạo Kích",
-              "value": "21.0%",
-              "rolls": 2
-            },
-            {
-              "name": "Tỷ Lệ HP",
-              "value": "9.9%",
-              "rolls": 1
+              "value": "239",
+              "rolls": 0
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/01cec5c9e1de97af4f4d2a0638fb1aae.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a773f40f5edfe1e1ee710d929a6a7c45.png"
         },
         {
           "slot": "Nón Lý Trí",

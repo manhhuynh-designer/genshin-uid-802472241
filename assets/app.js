@@ -1,4 +1,4 @@
-const DATA_URL = "./data/genshin_uid_802472241_data.json?v=45";
+const DATA_URL = "./data/genshin_uid_802472241_data.json?v=46";
 const STORAGE_KEY = "genshin_uid_802472241_done_v4";
 
 const SET_META = {
@@ -18,7 +18,7 @@ const SET_META = {
   hp2: { name: "2pc Thiên Nham + 2pc Vầng Sáng (HP%)", short: "2+2 HP%", where: "Tráp Thánh Thiên Nham / Bí cảnh Sumeru", icon: "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/e52f0d8928f3982864ecc8ea13165ebf.png" },
 };
 
-// Unified per-character action dossier (synced with crawl 29/11/2026 11:10 — Neuv 4pc Thợ Săn 62.9/224.8, Mitya Ly EM +20 675 EM 74.6/238.7, Nhà Hát Màn 6, Snezhnaya 20%)
+// Unified per-character action dossier (synced with crawl 29/11/2026 18:28 — Neuv 4pc Thợ Săn 39.2k HP 69.2/217.8, Mitya Ly EM +20 675 EM 74.6/238.7, Nhà Hát Màn 6, Snezhnaya 20%)
 const ACTIONS = [
   // Bucket 1: Do now in-game (0 Resin or quick swap / artifact mainstat fix)
   { id: "a_ning", bucket: "now", tag: "Nhà Hát", shortFix: "Nâng Ly Nham +20 · Đổi Nón CR%", name: "Ningguang", swapFrom: null, swapNote: "✓ Đã gắn Quyển Thiên Không R2 (2,501 ATK)", fixTitle: "Nâng Ly Nham (+0 → +20) & đổi Nón → CR%", fixSub: "CR đang 14.7% / 169.7% CD · Chỉnh xong sẵn sàng Nhà Hát Màn 8", setKey: null },
@@ -37,7 +37,7 @@ const ACTIONS = [
 
   // Bucket 2: Farm in unlocked regions (Fontaine 64%, Inazuma 100%, Sumeru 100%)
   { id: "a_furina", bucket: "farm", tag: "Fontaine", shortFix: "✓ Đã Lv.90 4/9/9 · Q10 & 4pc Đoàn Kịch", name: "Furina", swapFrom: null, swapNote: "✓ Đã lên Lv.90 (4/9/9 · 39.7k HP · 151.8% ER · 46.4/180.6) · Răng Nanh R5", fixTitle: "Nâng Q (9 → 10) · Farm 4pc Đoàn Kịch", fixSub: "✓ Đã lên Lv.90 (39,678 HP) & Răng Nanh R5 (+32% ST E, +12% CR E) · Farm chung Neuvillette", setKey: "gt" },
-  { id: "a_neuv", bucket: "farm", tag: "Fontaine", shortFix: "✓ Đã đủ 4pc Thợ Săn Marechaussee", name: "Neuvillette", swapFrom: null, swapNote: "✓ Đã sang 4pc Thợ Săn Marechaussee (62.9/224.8 · 98.9% CR thực · Clear Boss 2 34s)", fixTitle: "✓ Đã chốt 4pc Thợ Săn Marechaussee (98.9% CR thực chiến)", fixSub: "34.1k HP · 62.9% CR (+36% Thợ Săn = 98.9%) / 224.8% CD · Tối ưu thêm HP (~38k) chung bí cảnh với Furina", setKey: "mh" },
+  { id: "a_neuv", bucket: "farm", tag: "Fontaine", shortFix: "✓ Đã đủ 4pc Thợ Săn Marechaussee", name: "Neuvillette", swapFrom: null, swapNote: "✓ Đã sang 4pc Thợ Săn + Ly HP% (39.2k HP · 69.2/217.8 · Clear Boss 2 34s)", fixTitle: "✓ Đã chốt 4pc Thợ Săn Marechaussee (đang tràn nhẹ +5.2% CR)", fixSub: "39.2k HP · 69.2% CR (+36% Thợ Săn = 105.2% → tràn 5.2% CR) / 217.8% CD · Chỉ đeo Ly HP% này khi đổi sang Nón STBK, còn giữ Nón CR% thì Ly Thủy cũ nhỉnh hơn +3.8%", setKey: "mh" },
   { id: "a_chiori", bucket: "farm", tag: "Inazuma", shortFix: "Nâng E 1→8–9 · Ly Nham +20", name: "Chiori", swapFrom: null, swapNote: "✓ Đã đủ Cát DEF% (2,163 DEF · 60.2/71.0)", fixTitle: "Nâng E từ 1 → 8–9 · Nâng Ly Nham (+14 → +20)", fixSub: "Sách Ánh Sáng (Inazuma T4/T7) + tìm thêm dòng phụ STBK", setKey: "gt" },
   { id: "a_jean", bucket: "farm", tag: "Tráp TDV", shortFix: "Nâng Ống Đồng 90 · Ly ATK +20 · VV", name: "Jean", swapFrom: null, swapNote: "✓ Đã nhận Ống Đồng Lv.50 R2 (189.3% ER) · Trả Tây Phong R5 cho Layla", fixTitle: "Nâng Ống Đồng 50 → 90 · Ly ATK +20 · Ép 4pc Bóng Hình", fixSub: "Hoàn thiện bộ 4pc VV trừ 40% kháng & lên Ống Đồng đủ Nạp >200%", setKey: "vv" },
   { id: "a_venti", bucket: "farm", tag: "Cường hóa", shortFix: "Nâng 4 món TDV +0 → +20", name: "Venti", swapFrom: null, swapNote: "Giữ Trấn Tiếng Thở Dài Vô Tận R1 (196.6% ER)", fixTitle: "4 món TDV trên HoYoLAB vẫn ở +0", fixSub: "Nâng Lông/Cát EM/Ly Phong/Nón lên +20 (đã đủ 4pc Bóng Hình)", setKey: "vv" },
@@ -157,11 +157,11 @@ const CHAR_GUIDES = {
   },
   Neuvillette: {
     mainStats: "Cát HP% · Ly ST Thủy hoặc HP% · Nón CR%/STBK (4pc Thợ Săn Marechaussee)",
-    targets: "✓ Đã đủ 4pc Thợ Săn (62.9/224.8 · 98.9% CR thực chiến) · Cần đẩy HP 34.1k → ~38k+",
+    targets: "Hiện tại: 39,241 HP · 69.2/217.8 (4pc Thợ Săn · tràn 5.2% CR) · 127.2% ER",
     steps: [
-      "✓ Đã hoàn tất 4pc Thợ Săn Marechaussee + Ly Thủy (62.9% CR + 36% = 98.9% CR thực chiến · 224.8% CD).",
-      "Ưu tiên giữ Nhựa farm chung bí cảnh Kết Cục Của Tội Lỗi (Fontaine) lấy 4pc Đoàn Kịch cho Furina; nếu rơi Nón STBK nhiều CR%/HP% hoặc Hoa/Nón giàu HP% có thể đẩy Neuvillette lên ~38k HP.",
-      "Giữ nguyên Nghi Thức Dòng Chảy Vĩnh Hằng Lv.90 R1 & 127.2% ER (ổn định khi đi cùng Furina).",
+      "✓ Đã đủ 4pc Thợ Săn Marechaussee + Ly HP% Vầng Sáng (69.2% CR + 36% = 105.2% → tràn nhẹ 5.2% CR · 39,241 HP · 217.8% CD).",
+      "Nếu chưa đổi sang Nón STBK: Ly Thủy cũ (62.9/224.8 · 34.1k HP) thực tế đang nhỉnh hơn ~3.8% sát thương trong đội Furina + Kazuha vì không bị tràn CR và giữ 46.6% ST Thủy.",
+      "Farm chung bí cảnh Tội Lỗi lấy 4pc Đoàn Kịch cho Furina; khi rơi Nón STBK giàu CR%/HP% hoặc Nón CR% giàu CD% thì chốt hẳn.",
     ],
   },
   Chiori: {
@@ -529,16 +529,16 @@ const MODES = {
     items: [
       {
         title: "Neuvillette + Furina",
-        sub: "✓ Neuv 4pc Thợ Săn (98.9% CR) · Furina 90 · 80k → 92k (S+)",
-        note: "Neuv đã xong 4pc Thợ Săn (62.9/224.8 · 98.9% CR thực) · Còn Furina Q9→10 & 4pc Đoàn Kịch (chung 1 bí cảnh Fontaine)",
+        sub: "✓ Neuv 4pc Thợ Săn · 39.2k HP · 69.2/217.8 · Furina 90",
+        note: "Neuv 4pc Thợ Săn + Ly HP% (39,241 HP · 69.2/217.8 · tràn 5.2% CR) · Còn Furina Q9→10 & 4pc Đoàn Kịch",
         status: "ok",
         members: ["Neuvillette", "Furina", "Kaedehara Kazuha", "Zhongli"],
         power: {
-          cur: 80, proj: 92, curTier: "S", projTier: "S+",
+          cur: 83, proj: 92, curTier: "S", projTier: "S+",
           role: "AOE · Đơn", tags: ["st", "aoe", "upgrade"], badge: "✓ 4pc Thợ Săn · 34s",
           short: "Neuv+Furina", labelPos: "left", cost: "1 bí cảnh",
           chips: ["Furina Q9→10 · 4pc Đoàn Kịch"],
-          upgrade: "✓ Neuv đã chốt 4pc Thợ Săn (98.9% CR thực) · Còn Furina Q9→10 & 4pc Đoàn Kịch",
+          upgrade: "✓ Neuv đã chốt 4pc Thợ Săn (39.2k HP · 100% CR thực) · Còn Furina Q9→10 & 4pc Đoàn Kịch",
         },
       },
       {
