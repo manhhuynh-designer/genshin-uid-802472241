@@ -1,10 +1,18 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **28/11/2026 (`16:57`)** & lịch sử roll mới nhất (**151** lượt, Version **7.2**, **74 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **29/11/2026 (`11:10`)** & lịch sử roll mới nhất (**151** lượt, Version **7.2**, **74 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25–28/11/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25–29/11/2026
+
+- **Cập nhật sáng `29/11 11:10` (`Neuvillette 4pc Thợ Săn · Mitya Ly EM +20 · Nhà Hát Màn 6 · Snezhnaya 20%`):**
+  - `Neuvillette`: **✓ Đã lên đủ `4pc Thợ Săn Marechaussee + Ly Thủy (Dũng Sĩ)`** (`62.9% CR / 224.8% CD`, **`98.9%` CR thực chiến** khi đủ 3 stack · `34,119 HP · 127.2% ER · 10/10/10`) — giảm tải hẳn bí cảnh Fontaine chỉ còn tập trung lấy `4pc Đoàn Kịch` cho `Furina` (`Friendship 1 → 2`).
+  - `Mitya`: **✓ Đã nâng Ly EM (`Niềm Kiêu Hãnh Băng Giá`) `+0 → +20`** (nổ 2 roll CR lên **`11.3%`**!) & nâng Đánh Thường **`7/7/7 → 8/7/7`** (`Friendship 1 → 2`) — **EM tăng `516 → 675`**, **CR tăng `67.2% → 74.6%`** (`238.7% CD · 1,368 ATK`).
+  - `Nhà Lữ Hành (Băng)`: **✓ Đã mở `C3 → C4`** & lắp lại đủ 5 TDV (`2pc Đoàn Hát + 2pc Giác Đấu + 1pc Dũng Sĩ`, `2,238 ATK · 61.0/166.6`).
+  - `Ganyu`: Khớp chính xác live Cát `Thời Gian Bế Mạc` (`7.4% CR · 10.9% CD · 65 DEF · 538 HP`, `0` món trùng giữa 74 nhân vật).
+  - **Nhà Hát Giả Tưởng (`01.11 – 01.12`):** Vừa clear **Màn 6** Chế Độ Thường (`5/6` sao · `760` Hoa, đội chốt Màn 6: `Flins Trial · Aino · Neuvillette · Mitya`).
+  - **Bản đồ & Tài khoản (`29/11`):** Snezhnaya **`14% → 20%`** (Thần Tượng Lv. **`2 → 3`**, *Thung Lũng Lông Vũ Lửa* `5.0% → 59.9%`, *Đỉnh Băng Giá* `25% → 39.8%`), Băng Thần Đồng **`37 → 54`** (`+17`), Điểm dịch chuyển **`538 → 551`** (`+13`), Rương **`+1` Hiếm / `+4` Siêu Cấp / `+13` Cao Cấp / `+7` Thường / `+2` Kỳ Dị**, Thành tựu **`1,136 → 1,145`** (`+9`), Ngày hoạt động **`1,315 → 1,316`**.
 
 - **Cập nhật chiều `28/11 16:57` (`Xianyun · Heizou`) & `16:21` (`Ganyu · Diona Ma Nữ ✓`) & sáng `12:58 / 10:55`:**
   - `Xianyun`: **✓ Đã tráo Nón Thợ Săn (`Bóng Hình`)** từ `Shikanoin Heizou` (`Tăng Trị Liệu 35.9% → Tỷ Lệ Bạo Kích 31.1%` với **`17.5% ER · 14.0% ATK% · 5.4% CD`**) — ATK tăng **`2,647 → 2,751`**, ER tăng **`122.7% → 140.2%`**, CRIT **`31.8/95.9 → 62.9/78.8`**, giữ nguyên `4pc Bóng Hình Màu Xanh` & `Quyển Thiên Không Lv.90 R1`. (`Shikanoin Heizou` nhận lại Nón Tăng Trị Liệu `35.9%`, thành `758 ATK · 38.4/134.7 · 111.7% ER`.)
@@ -95,7 +103,7 @@ Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle cr
   - Thêm đội **`Hu Tao Đánh Đáp`** (`Hu Tao + Furina + Yelan + Xianyun`, trần `82k S`): hiện **chưa farm 4pc Thợ Săn** nên **đánh tạm 4pc Hồi Ức** + chỉnh tiếp 0 nhựa `Xianyun` (`140.2% → 160%+ ER`, Ly/Nón ATK%); khi farm bí cảnh Fontaine cho `Neuvillette + Furina` mới giữ mảnh `4pc Thợ Săn` + Cát EM dư cho Hu Tao.
   - Dọn toàn bộ ghi chú tĩnh cũ (`Yelan` đã Tây Phong 90, `Furina` đã Lv.90, `Mitya` đã Lv.80 + Trấn 70, `Snezhnaya` đã 10%).
   - **Thiết kế lại Tab TDV (4 mục thực chiến):** `Tráo Đồ 0 Nhựa` (quét mảnh +20 trên dự bị lắp được ngay cho nhân vật chính), `Lỗi Build & Khe Yếu` (bắt sai dòng chính + thiếu/chưa +20 + khoanh khe yếu nhất), `Bí Cảnh & Khóa Đồ` (bảng khóa/đốt theo từng bí cảnh), và `Kho & Bụi Khai Sáng` (gộp nút lọc Bụi + tính `Dòng Tốt` theo vai trò Support/Crit).
-- **Nhà Hát (`01.11 – 01.12`, Thủy · Lôi · Nham — đang ở Màn 3, Độ khó 3 · khóa chuẩn 6 nguyên tắc):**
+- **Nhà Hát (`01.11 – 01.12`, Thủy · Lôi · Nham — vừa clear Màn 6 Chế độ Thường `5/6★`, khóa chuẩn 6 nguyên tắc):**
   - **Chế độ Khó · 8 Màn (`16/16` NV đã pick — mỗi NV dùng đúng `2/2` lượt):** Mở màn `Yelan · Aino · Fischl · Zhongli · Flins (Trial) · Kachina (Trial)` + 10 Thay thế `Neuvillette · Furina · Kokomi · Xingqiu · Yae Miko · Raiden · Mitya · Kuki · Navia · Odette (Mượn)`.
     - **8 Màn chuẩn:** M1 (`Flins · Aino · Fischl · Kachina`), M2 (`Neuv · Furina · Fischl · Yae`), M3 Boss (`Mitya · Odette · Yae · Kuki`), M4 (`Navia · Kachina · Yelan · Xingqiu`), M5 (`Mitya · Odette · Raiden E · Kuki`), M6 Boss (`Flins · Aino · Yelan · Kokomi`), M7 (`Neuv · Furina · Raiden E · Zhongli`), M8 Boss (`Navia · Zhongli · Xingqiu · Kokomi`). *(M1 100% Mở màn · Mitya+Odette `0` Thủy · Neuv `≤2` Thủy · Navia luôn `2` Nham · Flins+Aino luôn đi chung · Mọi Boss có Heal/Khiên).*
   - **Chế độ Tầm Nhìn · 10 Màn (`26/26` NV, đã làm sạch lỗi 3 Thủy & thiếu Heal):** Bổ sung `Keqing · Ayato · Mona · Barbara · Sara · Lisa · Chiori · Ningguang · Noelle · Qiqi` (bỏ ngoài `Nilou · Candace · Beidou · Yun Jin · Gorou`), chốt M10 Boss Bướm bằng `Neuvillette · Furina · Qiqi · Zhongli` (2 Thủy + Băng hồi 100% HP phá Kén). Trám nhanh `Beidou`, `Gorou`, `Ningguang` (CR%) nếu cần dự bị trước **01/12**.
