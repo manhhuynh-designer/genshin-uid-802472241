@@ -1,10 +1,19 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **29/11/2026 (`18:28`)** & lịch sử roll mới nhất (**151** lượt, Version **7.2**, **74 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **30/11/2026 (`09:12`)** & lịch sử roll mới nhất (**151** lượt, Version **7.2**, **74 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25–29/11/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25–30/11/2026
+
+- **Cập nhật sáng `30/11 09:12` (`Furina 59.2/185.2 · Yae 75.1/209.4 · Neuvillette Ly Thủy 62.9/224.8 · Xianyun 161.5% ER · La Hoàn 12-1 · Nhà Hát Màn 8 · Snezhnaya 26%`):**
+  - `Furina`: **✓ Đã tráo Lông Thiên Nham (`Thoma`)** — **`46.4% → 59.2% CR`** (**`71.2% CR` thực trên E**), **`180.6% → 185.2% CD`**, **`151.8% → 157.6% ER`** (`37,415 HP`).
+  - `Yae Miko`: **✓ Đã tráo Nón CR% (`Faruzan`)** — **`51.0/252.2 → 75.1/209.4`** (`2,144 ATK · 191 EM`).
+  - `Neuvillette`: **✓ Đã chuyển lại Ly ST Thủy (`Dũng Sĩ Trong Băng Giá`)** trên `4pc Thợ Săn Marechaussee` — **`62.9% CR / 224.8% CD`** (**`98.9% CR`** thực trong trận, hết tràn CR, `34,119 HP`).
+  - `Xianyun`: **✓ Đã đổi Lông off-set (`Phiến Đá Lâu Đời`)** — **`140.2% → 161.5% ER`** (`2,651 ATK · 58.7/67.1`, đủ ngưỡng ER xoay Nộ!).
+  - `Yelan`: **✓ Đã tráo Hoa Dấu Ấn (`Chongyun`)** — **`28,836 → 30,437 HP`**, **`152.6% → 167.4% CD`**, `196.1% ER` (`68.1% CR`).
+  - `Ganyu`: **`162.2% → 177.8% CD`** (`60.2% CR · 161.0% ER` · `Lạc Hà Lv.90 R5`), `Mitya` E **`8/7/7 → 8/8/7`**, `Chiori` **`1/1/1 → 4/6/6`**, `Nhà Lữ Hành` **`Exaiphanes R4 → R5`**, `Layla` lên **`4pc Thiên Nham Vững Chắc`** (`45.8% CR · 30,978 HP`), `Valeriy` `Lv.20 → 40`, `Kachina` `Lv.20 → 40`, `Illuga` `Lv.1 C0 → Lv.20 C1`, `Aino` `C1 → C2`, `Yaoyao` `Đối Thoại R1 → R5`.
+  - **Thành tích & Bản đồ (`30/11`):** La Hoàn **`11-3 → 12-1 (28★)`**, Nhà Hát **`Màn 6 (Độ khó 2) → Màn 8 (Độ khó 3)`**, Snezhnaya **`20% → 26%`** (`54 → 76` Băng Thần Đồng `+22`), Điểm dịch chuyển **`551 → 562`** (`+11`), Rương **`+1` Siêu Cấp / `+1` Kỳ Dị / `+6` Hiếm / `+13` Cao Cấp / `+11` Thường**, Thành tựu **`1,145 → 1,153`** (`+8`), Ngày hoạt động **`1,316 → 1,317`**.
 
 - **Cập nhật tối/sáng `29/11 18:28 · 11:10` (`Neuvillette 4pc Thợ Săn · Ly HP% · Mitya Ly EM +20 · Nhà Hát Màn 6 · Snezhnaya 20%`):**
   - `Neuvillette` (`18:28`): **✓ Đã lên `4pc Thợ Săn Marechaussee`** và thử đổi Ly Thủy → **Ly HP% `Bữa Tiệc Vui Vô Bờ` (`Vầng Sáng Vourukasha`)** (`34,119 → 39,241 HP`, `62.9/224.8 → 69.2/217.8` — **`105.2%` CR thực = tràn `5.2% CR`**, mất `46.6%` ST Thủy nên trong đội `Furina + Kazuha` giảm nhẹ `-3.8%` so với Ly Thủy `21% CD`; chỉ nên đeo Ly HP% này khi chuyển sang **Nón STBK**).

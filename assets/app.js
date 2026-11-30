@@ -18,7 +18,7 @@ const SET_META = {
   hp2: { name: "2pc Thiên Nham + 2pc Vầng Sáng (HP%)", short: "2+2 HP%", where: "Tráp Thánh Thiên Nham / Bí cảnh Sumeru", icon: "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/e52f0d8928f3982864ecc8ea13165ebf.png" },
 };
 
-// Unified per-character action dossier (synced with crawl 29/11/2026 18:28 — Neuv 4pc Thợ Săn 39.2k HP 69.2/217.8, Mitya Ly EM +20 675 EM 74.6/238.7, Nhà Hát Màn 6, Snezhnaya 20%)
+// Unified per-character action dossier (synced with crawl 30/11/2026 09:12 — Neuv 4pc Thợ Săn Ly Thủy 62.9/224.8, Furina 59.2/185.2, Yae 75.1/209.4, Mitya 8/8/7, Nhà Hát Màn 8, Snezhnaya 26%)
 const ACTIONS = [
   // Bucket 1: Do now in-game (0 Resin or quick swap / artifact mainstat fix)
   { id: "a_ning", bucket: "now", tag: "Nhà Hát", shortFix: "Nâng Ly Nham +20 · Đổi Nón CR%", name: "Ningguang", swapFrom: null, swapNote: "✓ Đã gắn Quyển Thiên Không R2 (2,501 ATK)", fixTitle: "Nâng Ly Nham (+0 → +20) & đổi Nón → CR%", fixSub: "CR đang 14.7% / 169.7% CD · Chỉnh xong sẵn sàng Nhà Hát Màn 8", setKey: null },
@@ -26,7 +26,7 @@ const ACTIONS = [
   { id: "a_fischl", bucket: "now", tag: "0 Nhựa", shortFix: "Đổi Nón STBK → Nón CR%", name: "Fischl", swapFrom: null, swapNote: "✓ Đã gắn Tuyệt Huyền R5 (224 EM · +48% ST Oz)", fixTitle: "Đổi Nón STBK → Nón CR% (đang 31.8% CR)", fixSub: "Giữ 2 Lôi 2 ATK tạm rồi farm dần 4pc Đoàn Kịch ở Fontaine", setKey: "gt" },
   { id: "a_kuki", bucket: "now", tag: "0 Nhựa", shortFix: "Đổi 3 món EM · Kéo Lv.90 (900+ EM)", name: "Kuki Shinobu", swapFrom: null, swapNote: "✓ Đã gắn Thiết Phong Kích R3 (EM lên 483)", fixTitle: "Đổi Cát ATK / Ly HP / Nón CR → 3 món EM", fixSub: "Kéo từ 483 → ~900+ EM & nâng Lv.80 → 90 tối ưu Nở Rộ", setKey: "gd" },
   { id: "a_raiden", bucket: "now", tag: "Ổn định", shortFix: "✓ Đã chốt (Bennett đã Kiếm Gỗ)", name: "Raiden Shogun", swapFrom: null, swapNote: "✓ Đã đổi Nón CR% (69.9/132.4 · 258.9% ER) & Bennett đã gắn Kiếm Gỗ", fixTitle: "✓ Đã hoàn thiện (Trấn Đoạn Thảo R1 · 69.9/132.4)", fixSub: "Sẵn sàng hoàn toàn cho cả La Hoàn & Ảo Cảnh", setKey: null },
-  { id: "a_yae", bucket: "now", tag: "Ma Nữ ✓", shortFix: "Đổi Nón CR% (~75/204)", name: "Yae Miko", swapFrom: null, swapNote: "✓ Đã mở Ma Nữ (Edict of Cleansing) · Giữ Trấn Kagura R1 · 2,238 ATK · 51.0/252.2", fixTitle: "Đổi Nón STBK → Nón CR% (51/252 → ~75/204)", fixSub: "✓ Đã có trụ 24s, Q không phá trụ, +80%/200% ATK · Đổi Nón CR% ổn định CRIT rồi farm 4pc Ảo Tưởng chung Mitya", setKey: "dids" },
+  { id: "a_yae", bucket: "now", tag: "Ma Nữ ✓", shortFix: "✓ Đã đổi Nón CR% (75.1/209.4) · 4pc Ảo Tưởng", name: "Yae Miko", swapFrom: null, swapNote: "✓ Đã mở Ma Nữ & đổi Nón CR% (2,144 ATK · 75.1/209.4 · 191 EM) · Trấn Kagura R1", fixTitle: "✓ Đã đổi Nón CR% (75.1/209.4) · Farm 4pc Ảo Tưởng chung Mitya", fixSub: "✓ Đã chốt CRIT ổn định cho đòn Tinh-Siêu Dẫn +200% ATK · Còn farm 4pc Ảo Tưởng chung Mitya", setKey: "dids" },
   { id: "a_keqing", bucket: "now", tag: "Ổn định", shortFix: "✓ Đã trả Bàn Nham (70.1/231.4)", name: "Keqing", swapFrom: null, swapNote: "✓ Đã lắp lại Bàn Nham Kết Lục Lv.90 R1 (1,800 ATK · 70.1/231.4) & đưa Bến Tàu → Nilou", fixTitle: "✓ Đã trả Bàn Nham Kết Lục R1 (70.1% CR / 231.4% CD)", fixSub: "Hoàn tất 0 Nhựa · Sẵn sàng đi Nhà Hát & Tăng Cường", setKey: null },
   { id: "a_nilou", bucket: "now", tag: "0 Nhựa", shortFix: "✓ Đeo Bến Tàu · Kéo 90 & 2+2 HP%", name: "Nilou", swapFrom: null, swapNote: "✓ Đã nhận Kiếm Bến Tàu Lv.60 (56.2k HP) & chuyển Kiếm Gỗ → Bennett", fixTitle: "Nâng Kiếm Bến Tàu 60 → 90 (41.3% HP) · Đổi 2+2 HP%", fixSub: "HP đã tăng 51.5k → 56.2k · Kéo kiếm lên 90 + 2pc+2pc HP% để chạm 68k+ HP", setKey: "hp2" },
   { id: "a_yelan", bucket: "now", tag: "Ổn định", shortFix: "✓ Đã chốt Tây Phong Lv.90 R5 (202% ER)", name: "Yelan", swapFrom: null, swapNote: "✓ Đã nâng Cung Tây Phong Lv.90 R5 (202.0% ER · 68.9/152.6)", fixTitle: "✓ Đã hoàn thiện Yelan (Tây Phong Lv.90 R5 · 202% ER)", fixSub: "Đã đạt trọn ngưỡng ER + Crit · Sẵn sàng mọi đội hình", setKey: null },
@@ -36,15 +36,15 @@ const ACTIONS = [
   { id: "a_diona", bucket: "now", tag: "Ma Nữ ✓", shortFix: "✓ Đã Ma Nữ · Đổi 4pc Thiên Nham / Tông Thất", name: "Diona", swapFrom: null, swapNote: "✓ Đã mở Ma Nữ (+3 Trảo Băng · +40% ST Tinh-Siêu Dẫn · +200 EM) · Cung Tế Lễ R3 · 24.4k HP · 199.8% ER", fixTitle: "Thay 2pc Thiếu Nữ (Hoa/Lông) → đủ 4pc Thiên Nham hoặc 4pc Tông Thất", fixSub: "Trảo Băng Ma Nữ tự bắn mỗi 3.5s ngoài sân kích 4pc Thiên Nham liên tục & kích 2 Ma Nữ cùng Yae Miko", setKey: "totm" },
 
   // Bucket 2: Farm in unlocked regions (Fontaine 64%, Inazuma 100%, Sumeru 100%)
-  { id: "a_furina", bucket: "farm", tag: "Fontaine", shortFix: "✓ Đã Lv.90 4/9/9 · Q10 & 4pc Đoàn Kịch", name: "Furina", swapFrom: null, swapNote: "✓ Đã lên Lv.90 (4/9/9 · 39.7k HP · 151.8% ER · 46.4/180.6) · Răng Nanh R5", fixTitle: "Nâng Q (9 → 10) · Farm 4pc Đoàn Kịch", fixSub: "✓ Đã lên Lv.90 (39,678 HP) & Răng Nanh R5 (+32% ST E, +12% CR E) · Farm chung Neuvillette", setKey: "gt" },
-  { id: "a_neuv", bucket: "farm", tag: "Fontaine", shortFix: "✓ Đã đủ 4pc Thợ Săn Marechaussee", name: "Neuvillette", swapFrom: null, swapNote: "✓ Đã sang 4pc Thợ Săn + Ly HP% (39.2k HP · 69.2/217.8 · Clear Boss 2 34s)", fixTitle: "✓ Đã chốt 4pc Thợ Săn Marechaussee (đang tràn nhẹ +5.2% CR)", fixSub: "39.2k HP · 69.2% CR (+36% Thợ Săn = 105.2% → tràn 5.2% CR) / 217.8% CD · Chỉ đeo Ly HP% này khi đổi sang Nón STBK, còn giữ Nón CR% thì Ly Thủy cũ nhỉnh hơn +3.8%", setKey: "mh" },
+  { id: "a_furina", bucket: "farm", tag: "Fontaine", shortFix: "✓ 59.2/185.2 (71% E) · Q10 & 4pc Đoàn Kịch", name: "Furina", swapFrom: null, swapNote: "✓ Đã Lv.90 (4/9/9 · 37.4k HP · 157.6% ER · 59.2/185.2 = 71.2% CR E) · Răng Nanh R5", fixTitle: "Nâng Q (9 → 10) · Farm 4pc Đoàn Kịch", fixSub: "✓ Đã tráo Lông Thiên Nham (71.2% CR E) · Farm 4pc Đoàn Kịch chung Fischl/Chiori & Thợ Săn cho Hu Tao", setKey: "gt" },
+  { id: "a_neuv", bucket: "farm", tag: "Fontaine", shortFix: "✓ Đã chốt 4pc Thợ Săn (62.9/224.8)", name: "Neuvillette", swapFrom: null, swapNote: "✓ Đã sang 4pc Thợ Săn + Ly ST Thủy (34.1k HP · 62.9/224.8 = 98.9% CR thực)", fixTitle: "✓ Đã chốt 4pc Thợ Săn Marechaussee + Ly ST Thủy (98.9% CR thực)", fixSub: "34.1k HP · 62.9% CR (+36% Thợ Săn = 98.9% CR) / 224.8% CD · Chốt rất đẹp, chuyển nhựa sang 4pc Đoàn Kịch cho Furina", setKey: "mh" },
   { id: "a_chiori", bucket: "farm", tag: "Inazuma", shortFix: "Nâng E 1→8–9 · Ly Nham +20", name: "Chiori", swapFrom: null, swapNote: "✓ Đã đủ Cát DEF% (2,163 DEF · 60.2/71.0)", fixTitle: "Nâng E từ 1 → 8–9 · Nâng Ly Nham (+14 → +20)", fixSub: "Sách Ánh Sáng (Inazuma T4/T7) + tìm thêm dòng phụ STBK", setKey: "gt" },
   { id: "a_jean", bucket: "farm", tag: "Tráp TDV", shortFix: "Nâng Ống Đồng 90 · Ly ATK +20 · VV", name: "Jean", swapFrom: null, swapNote: "✓ Đã nhận Ống Đồng Lv.50 R2 (189.3% ER) · Trả Tây Phong R5 cho Layla", fixTitle: "Nâng Ống Đồng 50 → 90 · Ly ATK +20 · Ép 4pc Bóng Hình", fixSub: "Hoàn thiện bộ 4pc VV trừ 40% kháng & lên Ống Đồng đủ Nạp >200%", setKey: "vv" },
   { id: "a_venti", bucket: "farm", tag: "Cường hóa", shortFix: "Nâng 4 món TDV +0 → +20", name: "Venti", swapFrom: null, swapNote: "Giữ Trấn Tiếng Thở Dài Vô Tận R1 (196.6% ER)", fixTitle: "4 món TDV trên HoYoLAB vẫn ở +0", fixSub: "Nâng Lông/Cát EM/Ly Phong/Nón lên +20 (đã đủ 4pc Bóng Hình)", setKey: "vv" },
   { id: "a_navia", bucket: "farm", tag: "Tối ưu", shortFix: "✓ 6/10/10 · Đẩy lại CR ~70%+ (56.7%)", name: "Navia", swapFrom: null, swapNote: "✓ Đã vương miện Q10 (6/10/10 · Kiếm Li Cốt R1 · 1,980 ATK · 142.7% ER)", fixTitle: "Kéo lại CR 56.7% → 70%+ (đổi lại Nón/mảnh 4pc)", fixSub: "Vừa chuyển 2 Phiến Đá + 2 Giác Đấu nên ER lên 142.7% nhưng CR tụt từ 80% → 56.7%", setKey: "nw" },
 
-  // Bucket 3: Snezhnaya unlocked (20%, 54 Iceculus) — start farming!
-  { id: "a_mitya", bucket: "later", tag: "Snezhnaya", shortFix: "✓ Ly EM +20 (675 EM) · 4pc Ảo Tưởng", name: "Mitya", swapFrom: null, swapNote: "✓ Đã lên 8/7/7 · Ly EM +20 (675 EM · 74.6/238.7 · 1,368 ATK) · Trấn Lv.90 · 2pc Giấc Mộng + 2pc Đoàn Hát", fixTitle: "Farm 4pc Ảo Tưởng & kéo thiên phú 8/7/7 → 9–10", fixSub: "✓ Đã nâng Ly EM +20 (516 → 675 EM · CR 67.2% → 74.6%) · Còn farm 4pc Ảo Tưởng chung Yae (Ma Nữ)", setKey: "dids" },
+  // Bucket 3: Snezhnaya unlocked (26%, 76 Iceculus) — start farming!
+  { id: "a_mitya", bucket: "later", tag: "Snezhnaya", shortFix: "✓ 8/8/7 · Ly EM +20 (675 EM) · 4pc Ảo Tưởng", name: "Mitya", swapFrom: null, swapNote: "✓ Đã lên 8/8/7 · Ly EM +20 (675 EM · 74.6/238.7 · 1,368 ATK) · Trấn Lv.90 · 2pc Giấc Mộng + 2pc Đoàn Hát", fixTitle: "Farm 4pc Ảo Tưởng & kéo thiên phú 8/8/7 → 9–10", fixSub: "✓ Đã nâng Ly EM +20 (516 → 675 EM · CR 67.2% → 74.6%) · Còn farm 4pc Ảo Tưởng chung Yae (Ma Nữ)", setKey: "dids" },
   { id: "a_valeriy", bucket: "later", tag: "Snezhnaya", shortFix: "✓ Lv.20 · Đeo Isshin 80 · Sau Mitya", name: "Valeriy", swapFrom: null, swapNote: "✓ Đã lên Lv.20 C3 (+100 EM từ C2) · Đã gắn Isshin Lv.80 R1 (693 ATK)", fixTitle: "Build gọn Lv.70/80 (sau Mitya 90) · E6–8 · Full ATK%", fixSub: "C3 đã mở C2 +100 EM & khiên giữ nhịp Mitya; trần thật nằm ở C6 nên ưu tiên Mitya & Yae trước", setKey: "furnace" },
   { id: "a_alyosha", bucket: "later", tag: "Snezhnaya", shortFix: "✓ Đeo Mũi Nhọn 70 · Kéo Lv / Xương Sống", name: "Alyosha", swapFrom: null, swapNote: "✓ Đã gắn Mũi Nhọn Của Gió Lv.70 R5 (550 ATK) · Hoặc lấy Xương Sống 5★ Lv.90 đang rảnh", fixTitle: "Kéo Lv.1 → 80 · Nâng E > Q · Dùng Mũi Nhọn R5 hoặc Xương Sống 90", fixSub: "Healer + Buff ATK team Tinh-Siêu Dẫn · Cân nhắc chuyển Xương Sống 5★ (Yaoyao vừa trả)", setKey: "no" },
 ];
@@ -108,7 +108,7 @@ const CHAR_GUIDES = {
     targets: "✓ Đã mở Ma Nữ (Edict of Cleansing) · Mục tiêu: ~75%+ CR / ~190–205% CD (90%+ CR với 4pc Ảo Tưởng) · ≥2,200 ATK",
     steps: [
       "✓ Đã hoàn thành quest Chỉ Dụ Của Ma Nữ (Edict of Cleansing): trụ Sesshou Sakura 14s → 24s, Q không phá trụ, kích Siêu Dẫn/Tinh-Siêu Dẫn cộng +80% ATK (CD 2.5s) và trong Polestar Field nổ thêm +200% ATK Sát Thương Tinh-Siêu Dẫn (CRIT được).",
-      "Đổi Nón STBK 62.2% hiện tại sang Nón CR% (51.0/252.2 → ~75/204, +10.8% DPS trung bình) để ổn định bạo kích cho đòn +200% ATK.",
+      "✓ Đã đổi Nón STBK 62.2% → Nón CR% (51.0/252.2 → 75.1/209.4 · 2,144 ATK) giúp ổn định bạo kích cho đòn +200% ATK.",
       "Đi đội Tinh-Siêu Dẫn với Mitya: farm chung 4pc Ảo Tưởng Vụn Vỡ (Thorny Crown — Mondstadt, +ATK%, +ST Tinh-Siêu Dẫn, +16% CR) & cân nhắc Ly ATK% (vì ST Tinh-Siêu Dẫn không ăn %ST Lôi hay 4pc Đoàn Kịch).",
       "Cung Mệnh sau nâng cấp (nếu roll thêm): C1 +50% DMG Lôi/Tinh-Siêu Dẫn toàn đội 10s; C2 +60/90/120/200 EM; C4 hồi 8 Năng lượng/5s & +100% Burst DMG; C6 +200% CRIT DMG Tinh-Siêu Dẫn.",
     ],
@@ -123,11 +123,11 @@ const CHAR_GUIDES = {
   },
   Furina: {
     mainStats: "Cát HP% (hoặc ER% khi đi 1 Thủy) · Ly HP% · Nón STBK/CR%",
-    targets: "✓ Đã Lv.90 · 4/9/9 · Răng Nanh R5 (39,678 HP · 46.4/180.6 · 151.8% ER) · Mục tiêu: Q10 & 4pc Đoàn Kịch",
+    targets: "✓ Đã Lv.90 · 4/9/9 · Răng Nanh R5 (37,415 HP · 59.2/185.2 · 157.6% ER) · Mục tiêu: Q10 & 4pc Đoàn Kịch",
     steps: [
-      "✓ Đã nâng Furina lên Lv.90 (39,678 HP, 46.4% CR) và nâng thiên phú lên 4/9/9.",
+      "✓ Đã nâng Furina lên Lv.90 (4/9/9) và tráo Lông Thiên Nham từ Thoma (46.4% → 59.2% CR = 71.2% CR E · 157.6% ER).",
       "Vương miện Q (9 → 10) vào T3/T6/CN để tối đa % tăng sát thương cả đội.",
-      "Farm dần bộ 4pc Đoàn Kịch Hoàng Kim chung bí cảnh với Neuvillette (hiện vẫn đeo 4pc Thiên Nham; giữ Cát ER dự phòng nếu đi 1 Thủy).",
+      "Farm dần bộ 4pc Đoàn Kịch Hoàng Kim chung bí cảnh với Fischl/Chiori & nhặt ké Thợ Săn cho Hu Tao.",
     ],
   },
   Nilou: {
@@ -157,20 +157,20 @@ const CHAR_GUIDES = {
   },
   Neuvillette: {
     mainStats: "Cát HP% · Ly ST Thủy hoặc HP% · Nón CR%/STBK (4pc Thợ Săn Marechaussee)",
-    targets: "Hiện tại: 39,241 HP · 69.2/217.8 (4pc Thợ Săn · tràn 5.2% CR) · 127.2% ER",
+    targets: "✓ Đã chốt: 34,119 HP · 62.9/224.8 (98.9% CR thực · 4pc Thợ Săn) · 127.2% ER",
     steps: [
-      "✓ Đã đủ 4pc Thợ Săn Marechaussee + Ly HP% Vầng Sáng (69.2% CR + 36% = 105.2% → tràn nhẹ 5.2% CR · 39,241 HP · 217.8% CD).",
-      "Nếu chưa đổi sang Nón STBK: Ly Thủy cũ (62.9/224.8 · 34.1k HP) thực tế đang nhỉnh hơn ~3.8% sát thương trong đội Furina + Kazuha vì không bị tràn CR và giữ 46.6% ST Thủy.",
-      "Farm chung bí cảnh Tội Lỗi lấy 4pc Đoàn Kịch cho Furina; khi rơi Nón STBK giàu CR%/HP% hoặc Nón CR% giàu CD% thì chốt hẳn.",
+      "✓ Đã hoàn thiện 4pc Thợ Săn Marechaussee + Ly ST Thủy Dũng Sĩ (62.9% CR + 36% = 98.9% CR thực · 224.8% CD · 34,119 HP).",
+      "Đã đổi lại Ly ST Thủy để hết tràn CR; chuyển nhựa sang farm 4pc Đoàn Kịch cho Furina.",
+      "Với bộ hiện tại đã đủ gánh mọi ải La Hoàn 12 & Ảo Cảnh 34s.",
     ],
   },
   Chiori: {
     mainStats: "Cát DEF% · Ly ST Nham · Nón CR%/CD%",
-    targets: "Mục tiêu: E Lv.8–9 · ≥60% CR / ≥120% CD · >2,000 DEF",
+    targets: "✓ Đã nâng 4/6/6 · Mục tiêu: E Lv.8–9 · ≥60% CR / ≥120% CD · >2,000 DEF",
     steps: [
-      "Cát DEF% đã chuẩn (2,163 DEF) và đang cầm Con Thoi Chu Sa R5 Lv.90.",
-      "Ưu tiên nâng Thiên phú E (Búp Bê Tamoto) từ Lv.1 → Lv.8–9 bằng Sách Ánh Sáng (Inazuma T4/T7).",
-      "Nâng Ly Nham từ +14 → +20 và tìm dần mảnh hoa/lông/nón có dòng phụ STBK (hiện mới 71.0% CD).",
+      "✓ Đã kéo thiên phú từ 1/1/1 → 4/6/6, Cát DEF% chuẩn (2,163 DEF) và cầm Con Thoi Chu Sa R5 Lv.90.",
+      "Ưu tiên nâng tiếp E (Búp Bê Tamoto) từ Lv.6 → Lv.8–9 bằng Sách Ánh Sáng (Inazuma T4/T7).",
+      "Nâng Ly Nham từ +14 → +20 và tìm dần mảnh 4pc Đoàn Kịch có dòng phụ STBK (hiện mới 71.0% CD).",
     ],
   },
   Aino: {
@@ -210,11 +210,11 @@ const CHAR_GUIDES = {
   },
   Mitya: {
     mainStats: "Cát EM · Ly EM hoặc ST Lôi · Nón CR/CD",
-    targets: "✓ Đã chốt Lv.90 · Trấn 90 · Ly EM +20 (8/7/7 · 675 EM · 74.6/238.7 · 1,368 ATK) · Còn 4pc Ảo Tưởng",
+    targets: "✓ Đã chốt Lv.90 · Trấn 90 · Ly EM +20 (8/8/7 · 675 EM · 74.6/238.7 · 1,368 ATK) · Còn 4pc Ảo Tưởng",
     steps: [
-      "✓ Đã lên Lv.90 + Trấn Lv.90 + Đánh Thường Lv.8 (8/7/7) & nâng xong Ly EM +20 (EM 516 → 675 · CR 67.2% → 74.6%).",
-      "Kéo tiếp thiên phú lõi E/Q từ 7 → 9–10 bằng sách Charity tại Snezhnaya (T7/CN) khi dư Nhựa.",
-      "Farm chung bộ 4pc Ảo Tưởng Vụn Vỡ cho cả Mitya lẫn Yae Miko (Ma Nữ); bắt đầu kéo Valeriy C3 lên Lv.70/80 khi có nhựa dư.",
+      "✓ Đã lên Lv.90 + Trấn Lv.90 + nâng thiên phú 8/8/7 & nâng xong Ly EM +20 (EM 516 → 675 · CR 67.2% → 74.6%).",
+      "Kéo tiếp thiên phú lõi E/Q từ 8/7 → 9–10 bằng sách Charity tại Snezhnaya (T7/CN) khi dư Nhựa.",
+      "Farm chung bộ 4pc Ảo Tưởng Vụn Vỡ cho cả Mitya lẫn Yae Miko (Ma Nữ · 75.1/209.4); Valeriy C3 đã lên Lv.40.",
     ],
   },
   Valeriy: {
@@ -245,11 +245,11 @@ const CHAR_GUIDES = {
     ],
   },
   Xianyun: {
-    mainStats: "Cát ER% (160–180% ER) · Ly ATK% · Nón ATK% (4pc Bóng Hình Màu Xanh)",
-    targets: "Hiện tại: 2,751 ATK · 140.2% ER · 62.9/78.8 · Quyển Thiên Không Lv.90 · Cần kéo ER ≥160% & 3,000+ ATK",
+    mainStats: "Cát ER% (≥160% ER) · Ly ATK% · Nón ATK% (4pc Bóng Hình Màu Xanh)",
+    targets: "✓ Đã đạt 161.5% ER · 2,651 ATK · 58.7/67.1 · Quyển Thiên Không Lv.90 · Kéo ATK lên 3,000+",
     steps: [
-      "✓ Vừa đổi Nón CR% (+17.5% ER · +14.0% ATK% từ Heizou) đẩy 122.7% → 140.2% ER & 2,647 → 2,751 ATK; đổi thêm Cát ATK% → Cát ER% để chạm ≥160% ER.",
-      "Đổi Ly ST Phong & Nón CR% hiện tại sang Ly ATK% + Nón ATK% (giữ dòng phụ ER) vì cả buff Đánh Đáp (A4) lẫn hồi máu toàn đội đều scale theo ATK.",
+      "✓ Đã kéo ER từ 122.7% → 161.5% ER (đủ xoay Nộ đều mỗi vòng cùng Furina).",
+      "Đổi dần Ly ST Phong & Nón CR% hiện tại sang Ly ATK% + Nón ATK% (giữ dòng phụ ER) vì cả buff Đánh Đáp (A4) lẫn hồi máu toàn đội đều scale theo ATK.",
       "Giữ nguyên Quyển Thiên Không Lv.90 R1 và bộ 4pc Bóng Hình Màu Xanh (-40% kháng Thủy/Hỏa).",
     ],
   },
@@ -529,8 +529,8 @@ const MODES = {
     items: [
       {
         title: "Neuvillette + Furina",
-        sub: "✓ Neuv 4pc Thợ Săn · 39.2k HP · 69.2/217.8 · Furina 90",
-        note: "Neuv 4pc Thợ Săn + Ly HP% (39,241 HP · 69.2/217.8 · tràn 5.2% CR) · Còn Furina Q9→10 & 4pc Đoàn Kịch",
+        sub: "✓ Neuv 4pc Thợ Săn · 62.9/224.8 (98.9% CR thực) · Furina 59.2/185.2",
+        note: "✓ Neuv 4pc Thợ Săn + Ly ST Thủy (34.1k HP · 98.9% CR thực) · Furina 59.2/185.2 (157.6% ER) — còn Q9→10 & 4pc Đoàn Kịch",
         status: "ok",
         members: ["Neuvillette", "Furina", "Kaedehara Kazuha", "Zhongli"],
         power: {
@@ -538,7 +538,7 @@ const MODES = {
           role: "AOE · Đơn", tags: ["st", "aoe", "upgrade"], badge: "✓ 4pc Thợ Săn · 34s",
           short: "Neuv+Furina", labelPos: "left", cost: "1 bí cảnh",
           chips: ["Furina Q9→10 · 4pc Đoàn Kịch"],
-          upgrade: "✓ Neuv đã chốt 4pc Thợ Săn (39.2k HP · 100% CR thực) · Còn Furina Q9→10 & 4pc Đoàn Kịch",
+          upgrade: "✓ Neuv đã chốt 4pc Thợ Săn + Ly Thủy (98.9% CR thực) · Còn Furina Q9→10 & 4pc Đoàn Kịch",
         },
       },
       {
@@ -614,7 +614,7 @@ const MODES = {
       {
         title: "Hu Tao Đánh Đáp",
         sub: "Tạm 4pc Hồi Ức · 62k → 82k (S)",
-        note: "Chưa farm Thợ Săn vẫn đánh tạm 4pc Hồi Ức được · Xianyun đã lên 2,751 ATK / 140.2% ER (đổi thêm Cát ER + Ly/Nón ATK%) & farm ké Thợ Săn sau",
+        note: "Chưa farm Thợ Săn vẫn đánh tạm 4pc Hồi Ức được · ✓ Xianyun đã đạt 161.5% ER (đổi dần Ly/Nón ATK%) & farm ké Thợ Săn sau",
         status: "warn",
         members: ["Hu Tao", "Furina", "Yelan", "Xianyun"],
         power: {
@@ -743,7 +743,7 @@ const MODES = {
     label: "Meta 7.2",
     items: [
       { title: "Build Ngay (Vùng Mở)", sub: "Fontaine 64% · Inazuma 100%", note: "✓ Furina đã lên Lv.90 (4/9/9) · Farm bí cảnh Tội Lỗi (Thợ Săn + Đoàn Kịch) · Aino dừng ở Lv.80", status: "ok", members: ["Furina", "Neuvillette", "Chiori", "Nilou"] },
-      { title: "Snezhnaya (20%)", sub: "Lõi Tinh-Siêu Dẫn 7.2", note: "✓ Mitya 8/7/7 + Trấn 90 + Ly EM +20 (675 EM · 74.6/238.7) · Valeriy Lv.20 Isshin 80 · Alyosha Mũi Nhọn 70 · Illuga C0", status: "warn", members: ["Mitya", "Yae Miko", "Valeriy", "Alyosha"] },
+      { title: "Snezhnaya (26% · 76 Băng Đồng)", sub: "Lõi Tinh-Siêu Dẫn 7.2", note: "✓ Mitya 8/8/7 + Trấn 90 (675 EM · 74.6/238.7) · Yae 75/209 · Valeriy Lv.40 · Illuga Lv.20 C1", status: "warn", members: ["Mitya", "Yae Miko", "Valeriy", "Alyosha"] },
       { title: "Mục Tiêu Roll Tiếp", sub: "Pity 5★: 10 (50/50) · Thường: 8 (Jean C3 @12)", note: "151 roll (26/11 ra Illuga C0 ở 301 · Jean C3 & Charlotte C3 ở 200) · Chờ Băng Thần Anastasya (7.3) · Xilonen · Odette", status: "ok", members: ["Furina", "Xilonen", "Odette", "Columbina"] },
     ],
   },
