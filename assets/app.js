@@ -456,12 +456,48 @@ const THEATER_RULES = [
   "Mọi Boss có Heal/Khiên",
 ];
 
+const THEATER_ROLE_MAP = {
+  Flins: "Main DPS · Nguyệt-Điện Cảm",
+  Aino: "Cấp Thủy · Kích Nguyệt C1",
+  Fischl: "Sub-DPS Lôi · Nạp Lôi",
+  Kachina: "Hỗ trợ Nham · Cuộn Giấy",
+  Yelan: "Sub-DPS Thủy · Buff DMG",
+  Zhongli: "Khiên Nham · -20% Kháng",
+  Neuvillette: "Main DPS Thủy · Trọng Kích",
+  Furina: "Buff Toàn Đội · Sub Thủy",
+  "Sangonomiya Kokomi": "Hồi Máu · Cấp Thủy Diện Rộng",
+  Xingqiu: "Sub Thủy · Chống Ngắt",
+  "Kamisato Ayato": "Main DPS Thủy · Điện Cảm",
+  Mona: "Khiêu Khích E · Buff Omen",
+  Barbara: "Hồi Máu · Chống Chết Boss",
+  "Yae Miko": "Sub-DPS Lôi · Ma Nữ",
+  "Raiden Shogun": "Sub Lôi E Off-Field / Nạp",
+  Mitya: "Main DPS · Tinh-Siêu Dẫn",
+  "Kuki Shinobu": "Hồi Máu · Cấp Lôi 100%",
+  Keqing: "Main DPS Lôi · Đạp Thanh Nấm",
+  Lisa: "Phụ Trợ Lôi · Giảm DEF Q",
+  "Kujou Sara": "Buff ATK / CD Lôi · Nạp Thanh",
+  Navia: "Main DPS Nham · Phá Nồi/Khiên",
+  Chiori: "Sub-DPS Nham · Dự Bị",
+  Ningguang: "Chắn Đạn E · Đánh Tầm Xa",
+  Noelle: "Khiên Nham + Hồi Máu Thủ Trụ",
+  Qiqi: "Khách Mời Băng · Heal 100% Kén",
+  Odette: "Mượn Bạn · Cặp Mitya 0 Thủy",
+  Nilou: "Không đủ Băng/Thảo · Bỏ ngoài",
+  Candace: "Thủy phụ · Dễ loãng thẻ",
+  Beidou: "Lôi 80 nộ · Chậm xoay",
+  "Yun Jin": "Không hợp team · Bỏ ngoài",
+  Gorou: "Thiếu Noelle Carry · Bỏ ngoài",
+};
+
 const THEATER_PLANS = {
   hard8: {
     label: "Khó · 8 Màn (16 NV)",
     short: "Khó · 8 Màn (16/16 NV đã pick)",
     season: "01.11 – 01.12 · Thủy · Lôi · Nham",
     pickCount: 16,
+    focusLabel: "Màn 6–8 Trọng Tâm",
+    focusFrom: 6,
     groups: [
       { label: "6 Mở Màn (4 acc + 2 Trial)", members: ["Yelan", "Aino", "Fischl", "Zhongli", "Flins", "Kachina"] },
       { label: "Thủy đã pick (4)", members: ["Neuvillette", "Furina", "Sangonomiya Kokomi", "Xingqiu"] },
@@ -471,6 +507,22 @@ const THEATER_PLANS = {
     extraLabel: "+4 NV thưởng buff tùy chọn (nếu mở ô thêm ở Khó): Keqing · Ayato · Mona · Chiori",
     extraMembers: ["Keqing", "Kamisato Ayato", "Mona", "Chiori"],
     extraIsBonus: true,
+    buffPriority: [
+      { tier: "S", tag: "Ưu tiên số 1", title: "Chúc Phúc Điện Cảm / Nguyệt-Điện Cảm", subtitle: "Tăng DMG chuỗi sét, cộng hưởng +ATK/EM & hồi năng lượng", note: "Nuôi thẳng M1 (Flins+Aino), M2 (Neuv+Fischl+Yae) và M6 Boss Kẻ Thì Thầm. Lấy ngay Lv.1–2 càng sớm càng tốt." },
+      { tier: "S", tag: "Chống dồn BOSS", title: "Chúc Phúc Kết Tinh (Thủy + Nham)", subtitle: "Nhặt mảnh Kết Tinh tăng DMG Nham/Thủy & dày khiên", note: "Biến M4 Thủ Trụ và M8 Boss Samachurl (Navia + Zhongli + Xingqiu) thành 1 rotation bay nồi & bay máu." },
+      { tier: "A", tag: "Giữ nhịp M3 & M5", title: "Buff Tấn Công / Tinh Thông / Sát Thương Nguyên Tố", subtitle: "Cộng chỉ số chung thay vì ép phản ứng có Thủy", note: "Cặp Mitya + Odette ở M3 & M5 đánh Tinh-Siêu Dẫn 0 Thủy — buff chung ATK/CR/CD giúp sạch thanh Nấm Khổng Lồ cực nhanh." },
+      { tier: "B", tag: "Tình huống", title: "Thẻ Bí Ẩn Hồi 1 Sức Bền / Giảm Giá Hoa", subtitle: "Chỉ lấy khi thiếu đúng 1 lượt cho Key Carry", note: "Chế độ Khó chỉ có 16 NV cho 32 lượt (khít 100%), tránh mua Bí Ẩn tốn Hoa nếu chưa rút đủ người cho M6 & M8." },
+    ],
+    flowerBudget: [
+      { phase: "Màn 1–2", title: "Dồn 100% Hoa mở Đồng Hành", spend: "Mua Sự Kiện Đồng Hành Thủy/Lôi + Làm mới thẻ để gom Neuvillette, Furina, Yae, Mitya, Odette, Kuki.", skip: "Chưa mua Chúc Phúc đắt hoặc Thẻ Bí Ẩn ngẫu nhiên." },
+      { phase: "Màn 3–5", title: "Khóa khung Boss 6 & M8", spend: "Rút nốt Kokomi, Raiden, Navia, Xingqiu. Dư Hoa bắt đầu nâng Chúc Phúc Điện Cảm Lv.2.", skip: "Không xả sớm lượt cuối của Flins, Aino, Zhongli, Navia." },
+      { phase: "Màn 6–8", title: "All-in Chúc Phúc cấp cao", spend: "Đội hình đã đủ 16/16 → dồn sạch Hoa còn lại nâng Chúc Phúc Điện Cảm & Kết Tinh lên tối đa.", skip: "Không mua thêm Thẻ Đồng Hành khi 16 người đã ra đủ." },
+    ],
+    draftPhases: [
+      { phase: "Trước Màn 2–3", goal: "Gom cặp Neuv & bộ Nấm M3", targetChars: ["Neuvillette", "Furina", "Yae Miko", "Mitya", "Odette", "Kuki Shinobu"], companionPriority: "Ưu tiên Thủy & Lôi", note: "M1 xài 100% Mở Màn để tiết kiệm thẻ. M2 cần Neuv+Furina+Yae; M3 Boss Nấm cần Mitya+Odette+Yae+Kuki." },
+      { phase: "Trước Màn 4–6", goal: "Khóa Navia Thủ Trụ & Boss 6", targetChars: ["Navia", "Xingqiu", "Raiden Shogun", "Sangonomiya Kokomi"], companionPriority: "Ưu tiên Nham & Thủy", note: "Giữ Yelan + Flins + Aino đủ 1 lượt cuối cho M6 Boss Kẻ Thì Thầm; cặp cùng Kokomi để bất tử." },
+      { phase: "Trước Màn 7–8", goal: "Chốt 4 thẻ M8 Samachurl", targetChars: ["Navia", "Zhongli", "Xingqiu", "Sangonomiya Kokomi"], companionPriority: "Dồn Buff Kết Tinh", note: "Zhongli & Neuv giữ 1 lượt M7; M8 dập lửa bằng Xingqiu + Kokomi, phá nồi bằng Navia + Zhongli." },
+    ],
     items: [
       { title: "Màn 1 · Quái thường", sub: "100% Mở Màn · Nguyệt-Điện Cảm", note: "100% dùng NV Mở Màn · Flins + Aino kích Nguyệt-Điện Cảm, Kachina Cuộn Giấy buff 40% & khiên Kết Tinh", status: "ok", members: ["Flins", "Aino", "Fischl", "Kachina"] },
       { title: "Màn 2 · Quái thường", sub: "Neuv ≤2 Thủy · Tự hồi máu", note: "2 Thủy + 2 Lôi (không 3 Thủy) · Neuvillette tự hồi máu kéo Fanfare Furina · Xả hết Fischl", status: "ok", members: ["Neuvillette", "Furina", "Fischl", "Yae Miko"] },
@@ -492,6 +544,8 @@ const THEATER_PLANS = {
     short: "Tầm Nhìn · 10 Màn (26/26 NV)",
     season: "01.11 – 01.12 · Thủy · Lôi · Nham",
     pickCount: 26,
+    focusLabel: "Màn 8–10 Trọng Tâm",
+    focusFrom: 8,
     groups: [
       { label: "6 Mở Màn (4 acc + 2 Trial)", members: ["Yelan", "Aino", "Fischl", "Zhongli", "Flins", "Kachina"] },
       { label: "Thủy (7)", members: ["Neuvillette", "Furina", "Kamisato Ayato", "Sangonomiya Kokomi", "Xingqiu", "Mona", "Barbara"] },
@@ -502,6 +556,22 @@ const THEATER_PLANS = {
     extraLabel: "5 NV bỏ ngoài (tránh loãng thẻ — chỉ tick nếu đi Ánh Trăng 12 Màn)",
     extraMembers: ["Nilou", "Candace", "Beidou", "Yun Jin", "Gorou"],
     extraIsBonus: false,
+    buffPriority: [
+      { tier: "S", tag: "Lấy sớm M1–M6", title: "Chúc Phúc Điện Cảm / Nguyệt-Điện Cảm", subtitle: "Tăng DMG chuỗi sét, nổ AoE & giảm CD/hồi năng lượng", note: "Gánh trọn 5 màn đầu (Flins+Aino, Keqing+Fischl, Ayato+Yae) và bẻ khiên Boss 6 Kẻ Thì Thầm cực nhanh." },
+      { tier: "S", tag: "Bắt buộc cho M8 & M10", title: "Chúc Phúc Kết Tinh (Thủy + Nham)", subtitle: "Tăng DMG Nham/Thủy khi có Khiên Kết Tinh", note: "Giúp M8 Navia 3 Nham đập nát nồi/khiên Samachurl và buff thẳng sát thương Neuvillette + Zhongli ở Boss 10 Bướm Ánh Trăng." },
+      { tier: "A", tag: "Cho M7 & M9", title: "Chúc Phúc Chung (+ATK% / DMG Nguyên Tố / Nộ)", subtitle: "Không phụ thuộc Thủy — giữ nguyên sức mạnh 0 Thủy", note: "M7 & M9 dùng cặp Mitya + Odette (Tinh-Siêu Dẫn). Ưu tiên buff chỉ số thẳng thay vì nâng nhầm nhánh Thủy+Nham cấp thấp." },
+      { tier: "B", tag: "Kiểm soát RNG", title: "Thẻ Bí Ẩn Hồi Sức Bền / Đổi Nhân Vật", subtitle: "Giữ 1 lượt Quay Lại Màn cho đoạn M6–M9", note: "Tuyệt đối không đốt Hoa vào Thẻ Bí Ẩn ngẫu nhiên ở M1–M5 trừ khi thẻ miễn phí hoặc cho phép chọn đúng Mitya/Odette/Neuv/Qiqi." },
+    ],
+    flowerBudget: [
+      { phase: "Màn 1–3", title: "Mua Sự Kiện Đồng Hành Lôi/Thủy", spend: "Rút bằng được Keqing, Kujou Sara, Xingqiu, Barbara trước Boss 3 Nấm Khổng Lồ; chọn phòng quái thường dễ ăn Hoa.", skip: "Cấm mua Thẻ Bí Ẩn; chưa vội tiêu Hoa nâng Buff Lv.3 nếu tay chưa có đội Boss 3." },
+      { phase: "Màn 4–6", title: "Đốt NV phụ & Khóa Boss 6", spend: "M4 Thủ Trụ dùng Ningguang + Noelle + Mona + Lisa để giữ sạch 4 chủ lực. Gom Ayato, Yae, Kokomi; khóa lượt 2 của Flins+Aino+Yelan cho M6.", skip: "Tuyệt đối KHÔNG dùng Mitya, Odette, Neuvillette, Furina hay Qiqi trước Màn 7." },
+      { phase: "Màn 7–10", title: "Làm Mới Thẻ + Max Chúc Phúc", spend: "Dùng lượt Làm Mới để kéo đủ cặp Mitya + Odette (đi cả M7 & M9) và bộ tứ chốt sổ M10: Neuvillette + Furina + Qiqi + Zhongli.", skip: "Chừa lại 0 lượt cho Chiori/Lisa thừa — dồn toàn bộ Hoa dư vào Chúc Phúc Điện Cảm & Kết Tinh." },
+    ],
+    draftPhases: [
+      { phase: "M1–M3 · Khai cuộc & Boss Nấm", goal: "Không chạm chủ lực M7–M10", targetChars: ["Keqing", "Kujou Sara", "Xingqiu", "Barbara"], companionPriority: "Lôi + Thủy (1 thẻ Hồi máu)", note: "M1 xài 100% Mở Màn. M2–M3 dùng Keqing + Fischl/Sara + Xingqiu/Yelan + Barbara. Rút thiếu Sara có thể thế bằng Lisa/Yae nếu cần, nhưng giữ Mitya sạch 2 lượt." },
+      { phase: "M4–M6 · Thủ Trụ & Boss Kẻ Thì Thầm", goal: "Đốt bài rác ở M4, chốt Flins M6", targetChars: ["Ningguang", "Noelle", "Mona", "Lisa", "Kamisato Ayato", "Yae Miko", "Sangonomiya Kokomi"], companionPriority: "Nham (lấy Thủ Trụ) → Thủy/Lôi", note: "M4 chọn phòng quái đi bộ chậm để Ningguang+Mona+Noelle câu giờ. M6 bắt buộc Flins + Aino + Yelan + Kokomi (hoặc Kuki nếu thiếu Kokomi)." },
+      { phase: "M7–M10 · Đích ngắm M9–10", goal: "Khóa 2 cặp bất bại: Mitya & Neuv", targetChars: ["Mitya", "Odette", "Navia", "Raiden Shogun", "Neuvillette", "Furina", "Qiqi"], companionPriority: "Dùng Làm Mới săn đúng tên", note: "M7 & M9: Mitya + Odette 0 Thủy (tuyệt đối không nhét nhân vật Thủy). M8: Navia + Zhongli + Kachina + Xingqiu. M10: Neuvillette + Furina + Qiqi (full heal phá Kén) + Zhongli." },
+    ],
     items: [
       { title: "Màn 1 · Quái thường", sub: "100% Mở Màn · Nguyệt-Điện Cảm", note: "100% dùng NV Mở Màn · Flins + Aino kích Nguyệt-Điện Cảm dọn nhanh · Giữ 1 lượt Flins+Aino cho Màn 6", status: "ok", members: ["Flins", "Aino", "Fischl", "Kachina"] },
       { title: "Màn 2 · Quái thường", sub: "Keqing Điện Cảm + Heal", note: "Keqing Bàn Nham (70/231) + Fischl + Xingqiu + Barbara (hồi máu) dọn mượt · Xả hết Fischl", status: "ok", members: ["Keqing", "Fischl", "Xingqiu", "Barbara"] },
@@ -802,6 +872,8 @@ const CHAR_BENCHMARKS = {
   Gorou: { role: "Buffer Nham", group: "support", stats: [{ key: "Hiệu Quả Nạp Nguyên Tố", label: "ER", target: 180, unit: "%" }, { key: "Tỷ Lệ Bạo Kích", label: "CR", target: 45, unit: "%" }] },
 };
 
+const THEATER_PICK_STORAGE_KEY = "genshin_uid_802472241_theater_pick_v1";
+
 let APP = {
   data: null,
   view: "tracker",      // tracker | bench | artifacts | stage | power | week
@@ -820,7 +892,10 @@ let APP = {
   artSort: "cv_desc",   // cv_desc | rv_desc | rolls_desc | lvl_asc
   artLimit: 36,
   mode: "teams",
-  theaterTier: "hard8",
+  theaterTier: "vis10", // vis10 | hard8
+  theaterTab: "pick",   // pick | draft | acts
+  theaterActFilter: "all", // all | boss | focus
+  theaterPicked: loadTheaterPicked(),
   index: 0,
   powerTab: "chart",    // chart | matrix | vs
   powerSort: "proj",    // proj | cur | gain
@@ -831,6 +906,13 @@ let APP = {
   modalChar: null,
   done: loadDone(),
 };
+
+function loadTheaterPicked() {
+  try { return JSON.parse(localStorage.getItem(THEATER_PICK_STORAGE_KEY) || "{}"); } catch { return {}; }
+}
+function saveTheaterPicked() {
+  try { localStorage.setItem(THEATER_PICK_STORAGE_KEY, JSON.stringify(APP.theaterPicked)); } catch {}
+}
 
 function loadDone() {
   try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); } catch { return {}; }
@@ -2552,8 +2634,396 @@ function renderFoot() {
   return "";
 }
 
+function getTheaterCharMeta(name, needGear) {
+  const c = byName(name);
+  const sp = THEATER_SPECIAL[name];
+  const el = c?.element || sp?.element || "Electro";
+  const role = THEATER_ROLE_MAP[name] || sp?.sub || "Linh hoạt";
+  const subTag = c ? `Lv.${c.level ?? 1} · C${c.constellation ?? 0}` : (sp?.tag || "Đặc biệt");
+  return {
+    name,
+    c,
+    sp,
+    el,
+    role,
+    subTag,
+    icon: c?.icon || "",
+    gearWarn: Boolean(c && needGear.has(name)),
+  };
+}
+
+function renderTheaterAvatar(meta, cls = "th-ava") {
+  if (meta.icon) {
+    return `<img class="${cls}" src="${esc(meta.icon)}" alt="${esc(meta.name)}" referrerpolicy="no-referrer" />`;
+  }
+  const elShort = meta.el === "Cryo" ? "Băng" : meta.el === "Geo" ? "Nham" : meta.el === "Hydro" ? "Thủy" : "Lôi";
+  return `<span class="${cls} th-ava-ghost" data-el="${esc(meta.el)}">${esc(meta.name.slice(0, 2).toUpperCase())}<small>${esc(elShort)}</small></span>`;
+}
+
+function renderTheaterView() {
+  const tier = APP.theaterTier === "hard8" ? "hard8" : "vis10";
+  const plan = THEATER_PLANS[tier] || THEATER_PLANS.vis10;
+  const { needGear } = evalTheaterStatus();
+  const thData = APP.data?.imaginarium_theater || {};
+  const roundDone = Number(thData.max_round_id ?? 0);
+  const roundMax = plan.items.length;
+
+  const allPickNames = plan.groups.flatMap((g) => g.members);
+  const uniquePickCount = new Set(allPickNames).size;
+  const pickedInTier = allPickNames.filter((n) => APP.theaterPicked[`${tier}:${n}`]).length;
+  const pickPct = Math.round((pickedInTier / Math.max(uniquePickCount, 1)) * 100);
+  const gearIssues = allPickNames.filter((n) => needGear.has(n));
+
+  // Precompute per-character act usage & cumulative vigor for every act
+  const usageTotal = {};
+  const actsWithVigor = plan.items.map((it, idx) => {
+    const actNum = idx + 1;
+    const isBoss = /BOSS/i.test(it.title);
+    const isPillar = /Thủ Trụ/i.test(it.title);
+    const actType = isBoss ? "boss" : isPillar ? "pillar" : actNum >= (plan.focusFrom || 8) ? "elite" : "normal";
+    const members = it.members.map((n) => {
+      usageTotal[n] = (usageTotal[n] || 0) + 1;
+      const used = usageTotal[n];
+      return { name: n, used, isFinal: used >= 2 };
+    });
+    return { ...it, actNum, isBoss, isPillar, actType, members };
+  });
+
+  const charActsMap = {};
+  actsWithVigor.forEach((act) => {
+    act.members.forEach((m) => {
+      if (!charActsMap[m.name]) charActsMap[m.name] = [];
+      charActsMap[m.name].push(`M${act.actNum}`);
+    });
+  });
+
+  const modeNavHtml = Object.entries(MODES)
+    .map(([k, m]) => `<button class="mode-tab ${APP.mode === k ? "active" : ""}" data-mode="${k}">${esc(m.label)}</button>`)
+    .join("");
+
+  const tierBtnsHtml = Object.entries(THEATER_PLANS)
+    .map(
+      ([k, p]) =>
+        `<button class="th-tier-btn ${tier === k ? "active" : ""}" data-theater-tier="${k}">${esc(p.label)}</button>`
+    )
+    .join("");
+
+  const activeTab = ["pick", "draft", "acts"].includes(APP.theaterTab) ? APP.theaterTab : "pick";
+  const tabsHtml = [
+    { id: "pick", label: `Bước 1 · Pick ${plan.pickCount} NV Trước` },
+    { id: "draft", label: "Bước 2 · Chọn Thẻ & Pick Buff" },
+    { id: "acts", label: `Bước 3 · Lộ Trình ${plan.items.length} Màn` },
+  ]
+    .map(
+      (t) =>
+        `<button class="th-step-tab ${activeTab === t.id ? "active" : ""}" data-th-tab="${t.id}">${esc(t.label)}</button>`
+    )
+    .join("");
+
+  let bodyHtml = "";
+
+  if (activeTab === "pick") {
+    const groupsHtml = plan.groups
+      .map((g) => {
+        const gPicked = g.members.filter((n) => APP.theaterPicked[`${tier}:${n}`]).length;
+        const cardsHtml = g.members
+          .map((n) => {
+            const meta = getTheaterCharMeta(n, needGear);
+            const pickKey = `${tier}:${n}`;
+            const checked = Boolean(APP.theaterPicked[pickKey]);
+            const assignedActs = (charActsMap[n] || []).join(" · ") || "Dự bị xoay RNG";
+            const openAttr = meta.c ? ` data-open-char="${esc(n)}"` : "";
+            const clickCls = meta.c ? " is-clickable" : "";
+            return `
+              <article class="th-pick-card ${checked ? "is-picked" : ""}${meta.gearWarn ? " has-warn" : ""}${clickCls}" data-el="${esc(meta.el)}"${openAttr}>
+                <label class="th-pick-check" title="Tick đã pick vào đội hình chờ">
+                  <input type="checkbox" data-th-pick="${esc(pickKey)}" ${checked ? "checked" : ""} />
+                </label>
+                <div class="th-pick-ava-wrap" data-el="${esc(meta.el)}">
+                  ${renderTheaterAvatar(meta, "th-ava")}
+                </div>
+                <div class="th-pick-info">
+                  <div class="th-pick-top">
+                    <strong>${esc(n)}</strong>
+                    <span class="th-tag ${meta.sp ? "is-special" : ""}">${esc(meta.subTag)}</span>
+                  </div>
+                  <div class="th-pick-role">${esc(meta.role)}</div>
+                  <div class="th-pick-foot">
+                    <span class="th-act-chip">${esc(assignedActs)}</span>
+                    ${
+                      meta.gearWarn
+                        ? `<span class="kpi-pill kpi-warn">Thiếu đồ · Xem build</span>`
+                        : `<span class="kpi-pill kpi-ok">Sẵn sàng</span>`
+                    }
+                  </div>
+                </div>
+              </article>
+            `;
+          })
+          .join("");
+        return `
+          <section class="th-group-block">
+            <header class="th-group-head">
+              <h3>${esc(g.label)}</h3>
+              <span class="th-group-stat">${gPicked}/${g.members.length} đã tick</span>
+            </header>
+            <div class="th-pick-grid">${cardsHtml}</div>
+          </section>
+        `;
+      })
+      .join("");
+
+    const extraChipsHtml = (plan.extraMembers || [])
+      .map((n) => {
+        const meta = getTheaterCharMeta(n, needGear);
+        const openAttr = meta.c ? ` data-open-char="${esc(n)}"` : "";
+        return `
+          <div class="th-extra-chip ${meta.c ? "is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
+            ${renderTheaterAvatar(meta, "th-ava-sm")}
+            <div>
+              <strong>${esc(n)}</strong>
+              <span>${esc(meta.role)}</span>
+            </div>
+          </div>
+        `;
+      })
+      .join("");
+
+    bodyHtml = `
+      <div class="th-pick-toolbar">
+        <div class="th-pick-progress">
+          <div class="th-pick-progress-meta">
+            <span>Checklist trước khi bấm Bắt Đầu</span>
+            <strong>${pickedInTier} / ${uniquePickCount} nhân vật (${pickPct}%)</strong>
+          </div>
+          <div class="th-bar"><i style="width:${pickPct}%"></i></div>
+        </div>
+        <div class="th-pick-actions">
+          ${
+            gearIssues.length
+              ? `<span class="kpi-pill kpi-warn">Lưu ý: ${esc(gearIssues.join(", "))} cần kiểm tra đồ trước khi vào</span>`
+              : `<span class="kpi-pill kpi-ok">100% đội hình đã đủ đồ chiến đấu</span>`
+          }
+          <button class="filter-pill" data-th-pick-reset="${esc(tier)}">Reset tick ${esc(tier === "vis10" ? "26 NV" : "16 NV")}</button>
+        </div>
+      </div>
+      ${groupsHtml}
+      <section class="th-extra-panel ${plan.extraIsBonus ? "is-bonus" : "is-exclude"}">
+        <div class="th-extra-head">${esc(plan.extraLabel)}</div>
+        <div class="th-extra-grid">${extraChipsHtml}</div>
+      </section>
+    `;
+  } else if (activeTab === "draft") {
+    const phasesHtml = (plan.draftPhases || [])
+      .map((ph) => {
+        const chips = (ph.targetChars || [])
+          .map((n) => {
+            const meta = getTheaterCharMeta(n, needGear);
+            const openAttr = meta.c ? ` data-open-char="${esc(n)}"` : "";
+            return `
+              <span class="th-mini-char ${meta.c ? "is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
+                ${renderTheaterAvatar(meta, "th-ava-xs")}
+                <span>${esc(n)}</span>
+              </span>
+            `;
+          })
+          .join("");
+        return `
+          <article class="th-phase-card">
+            <div class="th-phase-top">
+              <span class="th-phase-badge">${esc(ph.phase)}</span>
+              <span class="kpi-pill kpi-gold">${esc(ph.companionPriority)}</span>
+            </div>
+            <h4>${esc(ph.goal)}</h4>
+            <p class="th-phase-note">${esc(ph.note)}</p>
+            <div class="th-phase-targets">${chips}</div>
+          </article>
+        `;
+      })
+      .join("");
+
+    const buffsHtml = (plan.buffPriority || [])
+      .map((b) => {
+        const tierCls = b.tier === "S" ? "kpi-gold" : b.tier === "A" ? "kpi-ok" : "kpi-warn";
+        return `
+          <article class="th-buff-card tier-${esc(b.tier)}">
+            <div class="th-buff-head">
+              <span class="th-tier-badge tier-${esc(b.tier)}">Tier ${esc(b.tier)}</span>
+              <span class="kpi-pill ${tierCls}">${esc(b.tag)}</span>
+            </div>
+            <h4>${esc(b.title)}</h4>
+            <div class="th-buff-sub">${esc(b.subtitle)}</div>
+            <p>${esc(b.note)}</p>
+          </article>
+        `;
+      })
+      .join("");
+
+    const budgetHtml = (plan.flowerBudget || [])
+      .map(
+        (fb) => `
+        <article class="th-budget-card">
+          <div class="th-budget-phase">${esc(fb.phase)} · ${esc(fb.title)}</div>
+          <div class="th-budget-row is-do"><strong>Nên mua:</strong> ${esc(fb.spend)}</div>
+          <div class="th-budget-row is-skip"><strong>Tránh:</strong> ${esc(fb.skip)}</div>
+        </article>
+      `
+      )
+      .join("");
+
+    const tipsHtml = (plan.flowerTips || []).map((t) => `<li>${esc(t)}</li>`).join("");
+
+    bodyHtml = `
+      <div class="th-strategy-grid">
+        <section class="th-strategy-col">
+          <div class="th-sec-head">
+            <h3>1. Chiến thuật chọn thẻ nhân vật theo giai đoạn</h3>
+            <span>Ưu tiên đúng tên cho Boss — tránh rút lệch</span>
+          </div>
+          <div class="th-phase-list">${phasesHtml}</div>
+          <div class="th-sec-head" style="margin-top:16px">
+            <h3>2. Chia ngân sách Hoa Ảo Kịch</h3>
+            <span>Tiêu Hoa đúng thời điểm</span>
+          </div>
+          <div class="th-budget-list">${budgetHtml}</div>
+        </section>
+        <section class="th-strategy-col">
+          <div class="th-sec-head">
+            <h3>3. Thứ tự ưu tiên Pick Buff (Chúc Phúc Huy Hoàng)</h3>
+            <span>S → A → B cho Thủy · Lôi · Nham</span>
+          </div>
+          <div class="th-buff-list">${buffsHtml}</div>
+          <div class="th-tips-box">
+            <h4>Mẹo xử lý RNG &amp; Quay Lại Màn</h4>
+            <ul>${tipsHtml}</ul>
+          </div>
+        </section>
+      </div>
+    `;
+  } else {
+    const actFilter = ["all", "boss", "focus"].includes(APP.theaterActFilter) ? APP.theaterActFilter : "all";
+    const filteredActs = actsWithVigor.filter((act) => {
+      if (actFilter === "boss") return act.isBoss;
+      if (actFilter === "focus") return act.actNum >= (plan.focusFrom || 8);
+      return true;
+    });
+
+    const actsHtml = filteredActs
+      .map((act) => {
+        const badgeText = act.isBoss
+          ? "BOSS CHỐT"
+          : act.isPillar
+          ? "THỦ TRỤ"
+          : act.actNum >= (plan.focusFrom || 8)
+          ? "TRỌNG TÂM"
+          : "MỞ ĐƯỜNG";
+        const badgeCls = act.isBoss ? "kpi-bad" : act.isPillar ? "kpi-warn" : act.actNum >= (plan.focusFrom || 8) ? "kpi-gold" : "kpi-ok";
+        const memsHtml = act.members
+          .map((m) => {
+            const meta = getTheaterCharMeta(m.name, needGear);
+            const openAttr = meta.c ? ` data-open-char="${esc(m.name)}"` : "";
+            return `
+              <div class="th-act-member ${m.isFinal ? "is-spent" : ""}${meta.c ? " is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
+                ${renderTheaterAvatar(meta, "th-ava-sm")}
+                <div class="th-act-mem-body">
+                  <div class="th-act-mem-top">
+                    <strong>${esc(m.name)}</strong>
+                    <span class="th-vigor ${m.isFinal ? "is-final" : ""}">${m.isFinal ? "Xả 2/2" : "Lượt 1/2"}</span>
+                  </div>
+                  <div class="th-act-mem-role">${esc(meta.role)}</div>
+                </div>
+              </div>
+            `;
+          })
+          .join("");
+
+        return `
+          <article class="th-act-card ${act.isBoss ? "is-boss" : ""}">
+            <div class="th-act-head">
+              <div class="th-act-title-wrap">
+                <span class="th-act-num">M${act.actNum}</span>
+                <div>
+                  <h4>${esc(act.title)}</h4>
+                  <div class="th-act-sub">${esc(act.sub)}</div>
+                </div>
+              </div>
+              <span class="kpi-pill ${badgeCls}">${esc(badgeText)}</span>
+            </div>
+            <div class="th-act-members">${memsHtml}</div>
+            <div class="th-act-note">${esc(act.note)}</div>
+          </article>
+        `;
+      })
+      .join("");
+
+    const filterBtnsHtml = [
+      { id: "all", label: `Tất cả (${actsWithVigor.length} Màn)` },
+      { id: "boss", label: `Chỉ Màn Boss (${actsWithVigor.filter((a) => a.isBoss).length})` },
+      { id: "focus", label: plan.focusLabel || "Màn Cuối" },
+    ]
+      .map(
+        (f) =>
+          `<button class="filter-pill ${actFilter === f.id ? "active" : ""}" data-th-act-filter="${f.id}">${esc(f.label)}</button>`
+      )
+      .join("");
+
+    bodyHtml = `
+      <div class="th-acts-bar">
+        <div class="th-act-filters">${filterBtnsHtml}</div>
+        <div class="th-vigor-legend">
+          <span><i class="th-dot is-fresh"></i> Lượt 1/2 (còn giữ lại)</span>
+          <span><i class="th-dot is-final"></i> Xả 2/2 (hết Sức Bền sau màn này)</span>
+        </div>
+      </div>
+      <div class="th-acts-grid">${actsHtml}</div>
+    `;
+  }
+
+  const rulesChips = THEATER_RULES.map((r) => `<span class="th-rule-chip">${esc(r)}</span>`).join("");
+
+  return `
+    <section class="theater-shell">
+      <div class="th-top-bar">
+        <nav class="mode-nav">${modeNavHtml}</nav>
+        <div class="th-tier-switch">${tierBtnsHtml}</div>
+      </div>
+
+      <header class="th-hero">
+        <div class="th-hero-main">
+          <div class="th-hero-eyebrow">${esc(plan.season)}</div>
+          <h2>Nhà Hát Giả Tưởng · ${esc(plan.label)}</h2>
+          <p>Chuẩn bị đúng <strong>${plan.pickCount} nhân vật</strong>, rút thẻ đúng nhịp Boss 3/6/8/10 và dồn Hoa cho Chúc Phúc mạnh nhất.</p>
+        </div>
+        <div class="th-hero-kpis">
+          <div class="th-kpi">
+            <span>Tiến độ crawl</span>
+            <strong>Màn ${roundDone}/${roundMax}</strong>
+          </div>
+          <div class="th-kpi">
+            <span>Danh sách pick</span>
+            <strong>${pickedInTier}/${uniquePickCount} NV</strong>
+          </div>
+          <div class="th-kpi">
+            <span>Tổng lượt đội hình</span>
+            <strong>${plan.items.length * 4} lượt</strong>
+          </div>
+        </div>
+      </header>
+
+      <div class="th-rules-strip">
+        <span class="th-rules-label">Nguyên tắc sống còn</span>
+        ${rulesChips}
+      </div>
+
+      <nav class="th-step-tabs">${tabsHtml}</nav>
+      <div class="th-body">${bodyHtml}</div>
+    </section>
+  `;
+}
+
 function renderStageView() {
-  let items = APP.mode === "teams" ? getDynamicTeams() : APP.mode === "theater" ? (THEATER_PLANS[APP.theaterTier] || THEATER_PLANS.hard8).items : MODES[APP.mode].items;
+  if (APP.mode === "theater") return renderTheaterView();
+  let items = APP.mode === "teams" ? getDynamicTeams() : MODES[APP.mode].items;
   if (APP.mode === "meta" && APP.data) {
     items = items.map((it) => {
       if (it.title.startsWith("Build Ngay")) return { ...it, sub: `Fontaine ${regionPct("Fontaine")}% · Nod-Krai ${regionPct("Nod-Krai")}%` };
@@ -4095,7 +4565,45 @@ function render() {
   document.querySelectorAll("[data-theater-tier]").forEach((b) => {
     b.addEventListener("click", () => {
       APP.theaterTier = b.getAttribute("data-theater-tier");
+      APP.theaterActFilter = "all";
       APP.index = 0;
+      render();
+    });
+  });
+
+  document.querySelectorAll("[data-th-tab]").forEach((b) => {
+    b.addEventListener("click", () => {
+      APP.theaterTab = b.getAttribute("data-th-tab") || "pick";
+      render();
+    });
+  });
+
+  document.querySelectorAll("[data-th-act-filter]").forEach((b) => {
+    b.addEventListener("click", () => {
+      APP.theaterActFilter = b.getAttribute("data-th-act-filter") || "all";
+      render();
+    });
+  });
+
+  document.querySelectorAll("[data-th-pick]").forEach((cb) => {
+    cb.addEventListener("change", () => {
+      const key = cb.getAttribute("data-th-pick");
+      if (!key) return;
+      if (cb.checked) APP.theaterPicked[key] = true;
+      else delete APP.theaterPicked[key];
+      saveTheaterPicked();
+      render();
+    });
+  });
+
+  document.querySelectorAll("[data-th-pick-reset]").forEach((b) => {
+    b.addEventListener("click", () => {
+      const t = b.getAttribute("data-th-pick-reset");
+      if (!t) return;
+      Object.keys(APP.theaterPicked).forEach((k) => {
+        if (k.startsWith(`${t}:`)) delete APP.theaterPicked[k];
+      });
+      saveTheaterPicked();
       render();
     });
   });
