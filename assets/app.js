@@ -36,7 +36,7 @@ const ACTIONS = [
   { id: "a_diona", bucket: "now", tag: "Ma Nữ ✓", shortFix: "✓ Đã Ma Nữ · Đổi 4pc Thiên Nham / Tông Thất", name: "Diona", swapFrom: null, swapNote: "✓ Đã mở Ma Nữ (+3 Trảo Băng · +40% ST Tinh-Siêu Dẫn · +200 EM) · Cung Tế Lễ R3 · 24.4k HP · 199.8% ER", fixTitle: "Thay 2pc Thiếu Nữ (Hoa/Lông) → đủ 4pc Thiên Nham hoặc 4pc Tông Thất", fixSub: "Trảo Băng Ma Nữ tự bắn mỗi 3.5s ngoài sân kích 4pc Thiên Nham liên tục & kích 2 Ma Nữ cùng Yae Miko", setKey: "totm" },
 
   // Bucket 2: Farm in unlocked regions (Fontaine 64%, Inazuma 100%, Sumeru 100%)
-  { id: "a_furina", bucket: "farm", tag: "Fontaine", shortFix: "✓ 4/10/9 · 59.2/185.2 · Q10 & 4pc Đoàn Kịch", name: "Furina", swapFrom: null, swapNote: "✓ Đã Lv.90 · 4/10/9 (vương miện E10) · 37.4k HP · 157.6% ER · 59.2/185.2 = 71.2% CR E · Răng Nanh R5", fixTitle: "Nâng Q (9 → 10) · Farm 4pc Đoàn Kịch", fixSub: "✓ Đã vương miện E10 & tráo Lông Thiên Nham (71.2% CR E) · Farm 4pc Đoàn Kịch chung Fischl/Chiori & Thợ Săn cho Hu Tao", setKey: "gt" },
+  { id: "a_furina", bucket: "farm", tag: "Fontaine", shortFix: "✓ Đủ sách Q10 (chờ Narwhal) · 4pc Đoàn Kịch", name: "Furina", swapFrom: null, swapNote: "✓ Đã Lv.90 · 4/10/9 (vương miện E10 · đủ Sách Chính Nghĩa cho Q10) · 37.4k HP · 157.6% ER · 59.2/185.2", fixTitle: "Chờ Boss Tuần Narwhal chốt Q10 · Dồn Nhựa 4pc Đoàn Kịch", fixSub: "✓ Đã farm đủ Sách Chính Nghĩa (không cần T3/T6) — chỉ thiếu Vô Quang Khối từ Narwhal · Dồn hết Nhựa sang Bí cảnh Tội Lỗi", setKey: "gt" },
   { id: "a_neuv", bucket: "farm", tag: "Fontaine", shortFix: "✓ Đã chốt 4pc Thợ Săn (62.9/224.8)", name: "Neuvillette", swapFrom: null, swapNote: "✓ Đã sang 4pc Thợ Săn + Ly ST Thủy (34.1k HP · 62.9/224.8 = 98.9% CR thực)", fixTitle: "✓ Đã chốt 4pc Thợ Săn Marechaussee + Ly ST Thủy (98.9% CR thực)", fixSub: "34.1k HP · 62.9% CR (+36% Thợ Săn = 98.9% CR) / 224.8% CD · Chốt rất đẹp, chuyển nhựa sang 4pc Đoàn Kịch cho Furina", setKey: "mh" },
   { id: "a_chiori", bucket: "farm", tag: "Inazuma", shortFix: "Nâng E 1→8–9 · Ly Nham +20", name: "Chiori", swapFrom: null, swapNote: "✓ Đã đủ Cát DEF% (2,163 DEF · 60.2/71.0)", fixTitle: "Nâng E từ 1 → 8–9 · Nâng Ly Nham (+14 → +20)", fixSub: "Sách Ánh Sáng (Inazuma T4/T7) + tìm thêm dòng phụ STBK", setKey: "gt" },
   { id: "a_jean", bucket: "farm", tag: "Tráp TDV", shortFix: "Nâng Ống Đồng 90 · Ly ATK +20 · VV", name: "Jean", swapFrom: null, swapNote: "✓ Đã nhận Ống Đồng Lv.50 R2 (189.3% ER) · Trả Tây Phong R5 cho Layla", fixTitle: "Nâng Ống Đồng 50 → 90 · Ly ATK +20 · Ép 4pc Bóng Hình", fixSub: "Hoàn thiện bộ 4pc VV trừ 40% kháng & lên Ống Đồng đủ Nạp >200%", setKey: "vv" },
@@ -123,11 +123,11 @@ const CHAR_GUIDES = {
   },
   Furina: {
     mainStats: "Cát HP% (hoặc ER% khi đi 1 Thủy) · Ly HP% · Nón STBK/CR%",
-    targets: "✓ Đã Lv.90 · 4/10/9 (E10) · Răng Nanh R5 (37,415 HP · 59.2/185.2 · 157.6% ER) · Mục tiêu: Q10 & 4pc Đoàn Kịch",
+    targets: "✓ Đã Lv.90 · 4/10/9 (E10 · đủ sách Q10) · Răng Nanh R5 (37,415 HP · 59.2/185.2 · 157.6% ER) · Mục tiêu: Narwhal Q10 & 4pc Đoàn Kịch",
     steps: [
       "✓ Đã nâng Furina lên Lv.90, vương miện E10 (4/10/9) và tráo Lông Thiên Nham từ Thoma (46.4% → 59.2% CR = 71.2% CR E · 157.6% ER).",
-      "Vương miện Q (9 → 10) vào T3/T6/CN để tối đa % tăng sát thương cả đội.",
-      "Farm dần bộ 4pc Đoàn Kịch Hoàng Kim chung bí cảnh với Fischl/Chiori & nhặt ké Thợ Săn cho Hu Tao.",
+      "✓ Đã đủ Sách Chính Nghĩa cho Q10 — chỉ cần đánh Boss Tuần Narwhal (Thứ 2) lấy Vô Quang Khối để chốt vương miện Q10.",
+      "Giải phóng toàn bộ Nhựa T3/T6/CN để farm 4pc Đoàn Kịch Hoàng Kim chung Fischl/Chiori & nhặt ké Thợ Săn cho Hu Tao.",
     ],
   },
   Nilou: {
@@ -431,11 +431,11 @@ const COLLECT_WEAPONS = [
 ];
 
 const FARM_DAYS = [
-  { key: 1, short: "T2", title: "Thứ 2", chars: ["Furina", "Mitya", "Chiori"], resinChips: ["3× Boss Tuần", "Narwhal (Furina)", "Boss Snezhnaya (Mitya)"], extra: "Đặt lịch tuần · Nhặt đặc sản hồi 48h" },
-  { key: 2, short: "T3", title: "Thứ 3", chars: ["Furina", "Nilou", "Neuvillette"], resinChips: ["Sách Chính Nghĩa (Furina Q10)", "Kiếm Bến Tàu 60→90 (Nilou)"], extra: "Dư nhựa → Bí cảnh Tội Lỗi (Fontaine)" },
+  { key: 1, short: "T2", title: "Thứ 2", chars: ["Furina", "Mitya", "Chiori"], resinChips: ["3× Boss Tuần", "Narwhal (Furina Q10 · đủ sách)", "Boss Snezhnaya (Mitya)"], extra: "Đặt lịch tuần · Nhặt đặc sản hồi 48h" },
+  { key: 2, short: "T3", title: "Thứ 3", chars: ["Furina", "Nilou", "Neuvillette"], resinChips: ["4pc Đoàn Kịch (Furina · đủ sách)", "Kiếm Bến Tàu 60→90 (Nilou)"], extra: "Không cần farm sách Furina nữa → dồn Nhựa Bí cảnh Tội Lỗi (Fontaine)" },
   { key: 3, short: "T4", title: "Thứ 4", chars: ["Chiori", "Mitya", "Neuvillette"], resinChips: ["Sách Ánh Sáng (Chiori E)", "4pc Ảo Tưởng (Mitya)", "TDV Fontaine"], extra: "Ép Tráp: 4pc Tông Thất / Dấu Ấn / Tiếng Đêm" },
   { key: 4, short: "T5", title: "Thứ 5", chars: ["Neuvillette", "Furina", "Fischl"], resinChips: ["Bí cảnh Tội Lỗi (Fontaine)", "4pc Thợ Săn & Đoàn Kịch"], extra: "1 bí cảnh nuôi chung Neuv + Furina + Fischl" },
-  { key: 5, short: "T6", title: "Thứ 6", chars: ["Furina", "Neuvillette", "Nilou"], resinChips: ["Sách Chính Nghĩa (Furina Q10)", "Chốt Bến Tàu 90 / TDV Fontaine"], extra: "Chốt Beidou / Gorou / Ningguang trước hạn Nhà Hát 01/12" },
+  { key: 5, short: "T6", title: "Thứ 6", chars: ["Furina", "Neuvillette", "Nilou"], resinChips: ["4pc Đoàn Kịch (Furina / Chiori)", "Chốt Bến Tàu 90 / TDV Fontaine"], extra: "Bí cảnh Tội Lỗi & chuẩn bị Nhà Hát Kỳ 30 (Hỏa · Thủy · Nham)" },
   { key: 6, short: "T7", title: "Thứ 7", chars: ["Chiori", "Mitya", "Yae Miko"], resinChips: ["Sách Ánh Sáng (Chiori E)", "4pc Ảo Tưởng (Mitya + Yae)"], extra: "Leo lại La Hoàn 11-3 & 12" },
   { key: 0, short: "CN", title: "Chủ Nhật", chars: ["Mitya", "Yae Miko", "Valeriy"], resinChips: ["Sách Charity (Mitya E/Q)", "4pc Ảo Tưởng (Mitya + Yae)"], extra: "Mitya Lv.90 + Trấn 90 đã xong — bắt đầu kẹp Valeriy Lv.70/80" },
 ];
