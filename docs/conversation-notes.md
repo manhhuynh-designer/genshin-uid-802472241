@@ -156,3 +156,17 @@ Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle cr
 | **Yoimiya Đánh Thường** (`Yoimiya · Yelan · Yun Jin · Zhongli`) | Boss bay · Đơn | ~58k (`A+`) | ~62k (`A+`) | +7% | Bổ sung EM (63→100+) *(Yelan ✓ Tây Phong 90)* |
 | **Ganyu Thả Nộ · 2 Băng** (`Ayaka · Ganyu · Kazuha · Kokomi`) | AOE · Quickswap | **~64k** (`A+`) | ~68k (`A+`) | +6% | ✓ Đã sang `Lạc Hà R5` (`161.0% ER`) + `2pc Dấu Ấn` · Thay nốt 3 mảnh Đoàn Hát → `4pc Dấu Ấn / Tông Thất` |
 | **Eula Vật Lý** (`Eula · Raiden · Rosaria · Zhongli`) | Nuke Vật Lý | ~50k (`A`) | ~56k (`A`) | +12% | Đẩy CR 51.7%→70%+ · Thử Furina + Mika C4 |
+
+---
+
+## 5. Chiến thuật Nhà Hát Kỳ 30 (`01.12 – 01.01`) & La Hoàn (`01/12/2026`)
+
+- **Nhà Hát Giả Tưởng Kỳ 30 (`01.12 – 01.01` · Hỏa · Thủy · Nham):**
+  - **6 Mở Màn:** `Arlecchino (Trial) · Bennett · Furina · Xingqiu · Navia · Illuga (Trial)` | **Khách mời đặc biệt:** `Chasca · Varesa · Kinich · Iansan` | **Mượn bạn đề xuất:** `Xilonen`.
+  - **4 Boss Cột mốc:** `M3 Cỗ Máy Trường Lực Thực Nghiệm` (Nhảy Đánh Đáp + Furina Pneuma tắt trường lực), `M6 Cỗ Máy Số Học Cựu Binh` (3 Nham phá khiên +200% all RES), `M8 Thằn Lằn Ánh Trăng Rực Rỡ` (2 Nham phá khiên + Heal 100% HP giải Kén bằng Kokomi/Xilonen), `M10 Vua Núi Yumkasaur Tham Ăn` (Arlecchino + Bennett đốt Hỏa Lưu Lựu).
+  - **Chế độ Khó (`16/16` NV · mỗi NV đúng `2/2` lượt):** Mở Màn (6) + Hỏa (`Hu Tao · Xiangling · Dehya`) + Thủy (`Neuvillette · Yelan · Kokomi · Barbara`) + Nham/Mượn (`Zhongli · Chiori · Xilonen`).
+  - **Chế độ Tầm Nhìn (`26/26` NV):** Mở Màn (6) + Hỏa (`Hu Tao · Yoimiya · Diluc · Xiangling · Dehya · Yanfei · Thoma`) + Thủy (`Neuvillette · Yelan · Ayato · Kokomi · Mona · Barbara · Aino`) + Nham/Mượn (`Zhongli · Chiori · Ningguang · Noelle · Yun Jin · Xilonen`). Bỏ ngoài 5 NV tránh loãng thẻ: `Nilou · Candace · Xinyan · Chevreuse · Gorou`.
+  - **Chúc Phúc Ưu Tiên:** `Tier S` Bốc Hơi (Hỏa+Thủy) & Kết Tinh (Nham+Thủy/Hỏa) → `Tier A` Buff Chỉ Số Chung (+ATK%/HP%/Nộ) → `Tier B` Thẻ Bí Ẩn hồi Sức Bền / Làm Mới Thẻ đoạn M6–M9.
+- **La Hoàn Thâm Cảnh (Tầng 12):**
+  - **Kỳ hiện tại (`16/11–16/12` · 7.2 — đang `12-1 28★`):** Nửa 1 (`+75% Nguyệt-Kết Tinh`) dùng `Navia · Zhongli · Chiori · Bennett` hoặc `Neuvillette · Furina · Zhongli · Jean` (Jean đẩy Slime `12-1` + Heal 100% giải Kén `12-3 Moongecko`); Nửa 2 (`+200 EM` · Uyên Nguyệt Siêu Dẫn) dùng `Mitya · Yae Miko · Ganyu · Diona/Layla` (hoặc `Raiden · Bennett · Xiangling · Yelan`) để xả thanh Dũng Khí `Wavebinder 12-1` và dọn `PMA 12-3`.
+  - **Chuẩn bị kỳ kế tiếp (`16/12` · 7.3):** Nửa 1 (`+75% ST Tinh Quang`: Sư Tử / Cỗ Máy / Volkodlak) giữ `Mitya · Yae Miko · Ganyu · Layla`; Nửa 2 (`+75% ST Phong`: Fallen Vigil / Sói Băng / Rồng Đất Cổ) dùng `Neuvillette · Furina · Kazuha · Zhongli` hoặc `Diluc · Furina · Xianyun · Bennett`.

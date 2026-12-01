@@ -441,154 +441,153 @@ const FARM_DAYS = [
 ];
 
 const THEATER_SPECIAL = {
-  Flins: { element: "Electro", tag: "Dùng thử", sub: "Trial · Mở màn" },
-  Kachina: { element: "Geo", tag: "Dùng thử", sub: "Trial · Mở màn" },
-  Odette: { element: "Cryo", tag: "Mượn bạn", sub: "Mượn · Cặp Mitya" },
-  Qiqi: { element: "Cryo", tag: "Khách mời", sub: "Khách mời Băng" },
+  Arlecchino: { element: "Pyro", tag: "Dùng thử", sub: "Trial · Mở màn", forceTrial: true },
+  Illuga: { element: "Geo", tag: "Dùng thử", sub: "Trial · Mở màn", forceTrial: true },
+  Xilonen: { element: "Geo", tag: "Mượn bạn", sub: "Mượn · -36% Kháng & Heal", forceTrial: true },
 };
 
 const THEATER_RULES = [
   "M1 chỉ Mở Màn",
-  "Mitya + Odette = 0 Thủy",
+  "M6 & M8 cần Nham phá khiên",
+  "M8 cần Heal 100% HP giải Kén",
+  "M10 cần Hỏa đốt Hỏa Lưu Lựu",
   "Neuvillette ≤ 2 Thủy",
-  "Navia luôn 2 Nham",
-  "Flins + Aino luôn đi chung",
-  "Mọi Boss có Heal/Khiên",
+  "Arlecchino không nhận Heal đồng đội",
 ];
 
 const THEATER_ROLE_MAP = {
-  Flins: "Main DPS · Nguyệt-Điện Cảm",
-  Aino: "Cấp Thủy · Kích Nguyệt C1",
-  Fischl: "Sub-DPS Lôi · Nạp Lôi",
-  Kachina: "Hỗ trợ Nham · Cuộn Giấy",
+  Arlecchino: "Main DPS Hỏa · Trial Mở Màn",
+  Bennett: "Buff ATK + Heal · Hỏa Mở Màn",
+  Furina: "Buff Toàn Đội + Pneuma M3",
+  Xingqiu: "Cấp Thủy + Chống Ngắt M1/M2",
+  Navia: "Main DPS Nham · Phá Khiên M6/M8",
+  Illuga: "Hỗ Trợ Nham · Trial Mở Màn",
+  "Hu Tao": "Main DPS Hỏa · Bốc Hơi",
+  Yoimiya: "Main DPS Hỏa · Điền Đánh Thường",
+  Diluc: "Main DPS Hỏa · Đánh Đáp M3",
+  Xiangling: "Sub-DPS Hỏa · Phá Quái/Đốt Lựu",
+  Dehya: "Kháng Gián Đoạn + Đốt Lửa phụ",
+  Yanfei: "DPS Hỏa tầm xa · Dự bị RNG",
+  Thoma: "Khiên Hỏa · Giữ nhịp Hu Tao/Yoimiya",
+  Neuvillette: "Main DPS Thủy · ≤ 2 Thủy",
   Yelan: "Sub-DPS Thủy · Buff DMG",
-  Zhongli: "Khiên Nham · -20% Kháng",
-  Neuvillette: "Main DPS Thủy · Trọng Kích",
-  Furina: "Buff Toàn Đội · Sub Thủy",
-  "Sangonomiya Kokomi": "Hồi Máu · Cấp Thủy Diện Rộng",
-  Xingqiu: "Sub Thủy · Chống Ngắt",
-  "Kamisato Ayato": "Main DPS Thủy · Điện Cảm",
-  Mona: "Khiêu Khích E · Buff Omen",
-  Barbara: "Hồi Máu · Chống Chết Boss",
-  "Yae Miko": "Sub-DPS Lôi · Ma Nữ",
-  "Raiden Shogun": "Sub Lôi E Off-Field / Nạp",
-  Mitya: "Main DPS · Tinh-Siêu Dẫn",
-  "Kuki Shinobu": "Hồi Máu · Cấp Lôi 100%",
-  Keqing: "Main DPS Lôi · Đạp Thanh Nấm",
-  Lisa: "Phụ Trợ Lôi · Giảm DEF Q",
-  "Kujou Sara": "Buff ATK / CD Lôi · Nạp Thanh",
-  Navia: "Main DPS Nham · Phá Nồi/Khiên",
-  Chiori: "Sub-DPS Nham · Dự Bị",
-  Ningguang: "Chắn Đạn E · Đánh Tầm Xa",
-  Noelle: "Khiên Nham + Hồi Máu Thủ Trụ",
-  Qiqi: "Khách Mời Băng · Heal 100% Kén",
-  Odette: "Mượn Bạn · Cặp Mitya 0 Thủy",
-  Nilou: "Không đủ Băng/Thảo · Bỏ ngoài",
+  "Kamisato Ayato": "Sub/Main Thủy · Diện rộng",
+  "Sangonomiya Kokomi": "Heal 100% Giải Kén M8 · Cấp Thủy",
+  Mona: "Khiêu Khích Thủ Trụ M4 · Buff Omen",
+  Barbara: "Heal Giải Debuff · Cấp Thủy M3/M5",
+  Aino: "Cấp Thủy C2 · Kết Tinh M6",
+  Zhongli: "Khiên Nham · -20% Kháng & Phá Khiên",
+  Chiori: "Sub-DPS Nham · Búp Bê M6",
+  Ningguang: "Chắn Đạn E · Thủ Trụ M4",
+  Noelle: "Khiên Nham + Heal Thủ Trụ M4",
+  "Yun Jin": "Buff Đánh Thường · Yoimiya/Ayato",
+  Xilonen: "Mượn Bạn · Giảm 36% Kháng + Heal M8",
+  Nilou: "Thiếu Thảo · Bỏ ngoài",
   Candace: "Thủy phụ · Dễ loãng thẻ",
-  Beidou: "Lôi 80 nộ · Chậm xoay",
-  "Yun Jin": "Không hợp team · Bỏ ngoài",
-  Gorou: "Thiếu Noelle Carry · Bỏ ngoài",
+  Xinyan: "Cầm đồ 1★ · Bỏ ngoài",
+  Chevreuse: "Thiếu Lôi · Bỏ ngoài",
+  Gorou: "Cầm cung 1★ · Bỏ ngoài",
 };
 
 const THEATER_PLANS = {
   hard8: {
     label: "Khó · 8 Màn (16 NV)",
     short: "Khó · 8 Màn (16/16 NV đã pick)",
-    season: "01.11 – 01.12 · Thủy · Lôi · Nham",
+    season: "01.12 – 01.01 · Hỏa · Thủy · Nham (Kỳ 30)",
     pickCount: 16,
     focusLabel: "Màn 6–8 Trọng Tâm",
     focusFrom: 6,
     groups: [
-      { label: "6 Mở Màn (4 acc + 2 Trial)", members: ["Yelan", "Aino", "Fischl", "Zhongli", "Flins", "Kachina"] },
-      { label: "Thủy đã pick (4)", members: ["Neuvillette", "Furina", "Sangonomiya Kokomi", "Xingqiu"] },
-      { label: "Lôi đã pick (4)", members: ["Yae Miko", "Raiden Shogun", "Mitya", "Kuki Shinobu"] },
-      { label: "Nham (1) & Mượn bạn (1)", members: ["Navia", "Odette"] },
+      { label: "6 Mở Màn (4 acc + 2 Trial)", members: ["Arlecchino", "Bennett", "Furina", "Xingqiu", "Navia", "Illuga"] },
+      { label: "Hỏa đã pick (3)", members: ["Hu Tao", "Xiangling", "Dehya"] },
+      { label: "Thủy đã pick (4)", members: ["Neuvillette", "Yelan", "Sangonomiya Kokomi", "Barbara"] },
+      { label: "Nham (2) & Mượn bạn (1)", members: ["Zhongli", "Chiori", "Xilonen"] },
     ],
-    extraLabel: "+4 NV thưởng buff tùy chọn (nếu mở ô thêm ở Khó): Keqing · Ayato · Mona · Chiori",
-    extraMembers: ["Keqing", "Kamisato Ayato", "Mona", "Chiori"],
+    extraLabel: "+4 NV thưởng buff tùy chọn (nếu mở ô thêm ở Khó): Diluc · Yoimiya · Ayato · Mona",
+    extraMembers: ["Diluc", "Yoimiya", "Kamisato Ayato", "Mona"],
     extraIsBonus: true,
     buffPriority: [
-      { tier: "S", tag: "Ưu tiên số 1", title: "Chúc Phúc Điện Cảm / Nguyệt-Điện Cảm", subtitle: "Tăng DMG chuỗi sét, cộng hưởng +ATK/EM & hồi năng lượng", note: "Nuôi thẳng M1 (Flins+Aino), M2 (Neuv+Fischl+Yae) và M6 Boss Kẻ Thì Thầm. Lấy ngay Lv.1–2 càng sớm càng tốt." },
-      { tier: "S", tag: "Chống dồn BOSS", title: "Chúc Phúc Kết Tinh (Thủy + Nham)", subtitle: "Nhặt mảnh Kết Tinh tăng DMG Nham/Thủy & dày khiên", note: "Biến M4 Thủ Trụ và M8 Boss Samachurl (Navia + Zhongli + Xingqiu) thành 1 rotation bay nồi & bay máu." },
-      { tier: "A", tag: "Giữ nhịp M3 & M5", title: "Buff Tấn Công / Tinh Thông / Sát Thương Nguyên Tố", subtitle: "Cộng chỉ số chung thay vì ép phản ứng có Thủy", note: "Cặp Mitya + Odette ở M3 & M5 đánh Tinh-Siêu Dẫn 0 Thủy — buff chung ATK/CR/CD giúp sạch thanh Nấm Khổng Lồ cực nhanh." },
-      { tier: "B", tag: "Tình huống", title: "Thẻ Bí Ẩn Hồi 1 Sức Bền / Giảm Giá Hoa", subtitle: "Chỉ lấy khi thiếu đúng 1 lượt cho Key Carry", note: "Chế độ Khó chỉ có 16 NV cho 32 lượt (khít 100%), tránh mua Bí Ẩn tốn Hoa nếu chưa rút đủ người cho M6 & M8." },
+      { tier: "S", tag: "Ưu tiên số 1", title: "Chúc Phúc Bốc Hơi (Hỏa + Thủy)", subtitle: "Khuếch đại DMG Bốc Hơi, +ATK/EM & giảm kháng Hỏa/Thủy", note: "Gánh trọn M1 (Arlecchino+XQ), M2–M3 (Hu Tao+Yelan+Furina) và M4–M5. Nâng Lv.1–2 ngay khi đủ khung." },
+      { tier: "S", tag: "Phá khiên M6 & M8", title: "Chúc Phúc Kết Tinh (Nham + Thủy/Hỏa)", subtitle: "Tạo xung chấn & tăng mạnh DMG Nham khi nhặt mảnh Kết Tinh", note: "Bắt buộc cho Boss 6 Cỗ Máy Số Học (+200% kháng, khiên Nham dày) và Boss 8 Thằn Lằn Ánh Trăng." },
+      { tier: "A", tag: "Đa dụng cả run", title: "Chúc Phúc Chỉ Số Chung (+ATK% / +HP% / DMG Nguyên Tố)", subtitle: "Buff đồng thời cả Hu Tao/Neuvillette (HP%) lẫn Arlecchino/Navia (ATK%)", note: "Rất giá trị từ M4 trở đi vì nửa sau vừa đánh Bốc Hơi vừa đánh Nham." },
+      { tier: "B", tag: "Giữ Hoa thông minh", title: "Thẻ Bí Ẩn Hồi 1 Sức Bền / Giảm Giá Hoa", subtitle: "Chỉ lấy nếu kẹt RNG thiếu lượt cho Navia / Furina / Xilonen", note: "Khó 8 Màn dùng đúng 16 NV cho 32 lượt (2/2 đều nhau), tránh đốt Hoa vào Bí Ẩn ngẫu nhiên trước M6." },
     ],
     flowerBudget: [
-      { phase: "Màn 1–2", title: "Dồn 100% Hoa mở Đồng Hành", spend: "Mua Sự Kiện Đồng Hành Thủy/Lôi + Làm mới thẻ để gom Neuvillette, Furina, Yae, Mitya, Odette, Kuki.", skip: "Chưa mua Chúc Phúc đắt hoặc Thẻ Bí Ẩn ngẫu nhiên." },
-      { phase: "Màn 3–5", title: "Khóa khung Boss 6 & M8", spend: "Rút nốt Kokomi, Raiden, Navia, Xingqiu. Dư Hoa bắt đầu nâng Chúc Phúc Điện Cảm Lv.2.", skip: "Không xả sớm lượt cuối của Flins, Aino, Zhongli, Navia." },
-      { phase: "Màn 6–8", title: "All-in Chúc Phúc cấp cao", spend: "Đội hình đã đủ 16/16 → dồn sạch Hoa còn lại nâng Chúc Phúc Điện Cảm & Kết Tinh lên tối đa.", skip: "Không mua thêm Thẻ Đồng Hành khi 16 người đã ra đủ." },
+      { phase: "Màn 1–3", title: "Dồn Hoa mở Đồng Hành Hỏa/Thủy", spend: "Rút đủ Hu Tao, Yelan, Barbara, Zhongli trước Boss 3 Cỗ Máy Trường Lực; tận dụng Furina E/Trọng Kích Pneuma tắt trường lực.", skip: "Chưa mua Thẻ Bí Ẩn đắt tiền; không xả lượt cuối của Navia & Furina trước Boss 6–8." },
+      { phase: "Màn 4–6", title: "Khóa 3 Nham + Kokomi cho Boss 6", spend: "Rút nốt Neuvillette, Chiori, Xiangling, Kokomi. Bắt đầu nâng Chúc Phúc Bốc Hơi & Kết Tinh lên Lv.2.", skip: "Tuyệt đối giữ lượt 2/2 của Navia, Chiori, Illuga, Kokomi để phá khiên Cỗ Máy M6." },
+      { phase: "Màn 7–8", title: "All-in Chúc Phúc & Dứt điểm M8", spend: "Đội hình 16/16 đã mở hết → dồn sạch Hoa còn lại vào Kết Tinh + Bốc Hơi; chốt Navia + Xilonen + Kokomi ở M8.", skip: "Không mua thêm Thẻ Đồng Hành khi 16 người đã ra đủ." },
     ],
     draftPhases: [
-      { phase: "Trước Màn 2–3", goal: "Gom cặp Neuv & bộ Nấm M3", targetChars: ["Neuvillette", "Furina", "Yae Miko", "Mitya", "Odette", "Kuki Shinobu"], companionPriority: "Ưu tiên Thủy & Lôi", note: "M1 xài 100% Mở Màn để tiết kiệm thẻ. M2 cần Neuv+Furina+Yae; M3 Boss Nấm cần Mitya+Odette+Yae+Kuki." },
-      { phase: "Trước Màn 4–6", goal: "Khóa Navia Thủ Trụ & Boss 6", targetChars: ["Navia", "Xingqiu", "Raiden Shogun", "Sangonomiya Kokomi"], companionPriority: "Ưu tiên Nham & Thủy", note: "Giữ Yelan + Flins + Aino đủ 1 lượt cuối cho M6 Boss Kẻ Thì Thầm; cặp cùng Kokomi để bất tử." },
-      { phase: "Trước Màn 7–8", goal: "Chốt 4 thẻ M8 Samachurl", targetChars: ["Navia", "Zhongli", "Xingqiu", "Sangonomiya Kokomi"], companionPriority: "Dồn Buff Kết Tinh", note: "Zhongli & Neuv giữ 1 lượt M7; M8 dập lửa bằng Xingqiu + Kokomi, phá nồi bằng Navia + Zhongli." },
+      { phase: "Trước Màn 2–3", goal: "Gom Hu Tao + Yelan + Barbara + Zhongli", targetChars: ["Hu Tao", "Yelan", "Barbara", "Zhongli"], companionPriority: "Thủy & Hỏa", note: "M1 xài 100% Mở Màn. M2: Hu Tao+XQ+Yelan+Zhongli. M3 Boss Trường Lực: Hu Tao nhảy đánh đáp trong trường lực + Furina Trọng Kích Pneuma tắt khiên." },
+      { phase: "Trước Màn 4–6", goal: "Khóa Neuvillette & 3 Nham Boss 6", targetChars: ["Neuvillette", "Chiori", "Xiangling", "Sangonomiya Kokomi"], companionPriority: "Nham → Thủy", note: "M4 dùng Neuv+Chiori+XL+Barbara (nhớ giữ Neuv ≤2 Thủy). M5 Mono Hỏa Arle+Bennett+Zhongli+XL. M6: Navia+Chiori+Illuga+Kokomi đập nát khiên Nham." },
+      { phase: "Trước Màn 7–8", goal: "Chốt cặp Neuv M7 & Navia+Xilonen M8", targetChars: ["Xilonen", "Dehya", "Navia", "Sangonomiya Kokomi"], companionPriority: "Làm Mới săn Xilonen", note: "M7: Neuv+Furina+Xilonen+Dehya. M8 Boss Thằn Lằn Ánh Trăng: Navia+Xilonen+Kokomi+Dehya — Kokomi+Xilonen heal 100% HP giải Kén & phá khiên Nham." },
     ],
     items: [
-      { title: "Màn 1 · Quái thường", sub: "100% Mở Màn · Nguyệt-Điện Cảm", note: "100% dùng NV Mở Màn · Flins + Aino kích Nguyệt-Điện Cảm, Kachina Cuộn Giấy buff 40% & khiên Kết Tinh", status: "ok", members: ["Flins", "Aino", "Fischl", "Kachina"] },
-      { title: "Màn 2 · Quái thường", sub: "Neuv ≤2 Thủy · Tự hồi máu", note: "2 Thủy + 2 Lôi (không 3 Thủy) · Neuvillette tự hồi máu kéo Fanfare Furina · Xả hết Fischl", status: "ok", members: ["Neuvillette", "Furina", "Fischl", "Yae Miko"] },
-      { title: "Màn 3 · BOSS Nấm Khổng Lồ", sub: "0 Thủy · 3 Lôi đạp thanh kích hoạt", note: "Tinh-Siêu Dẫn 0 Thủy · Mitya + Yae Ma Nữ + Kuki nạp thanh Lôi cực nhanh làm Nấm ngã gục + Kuki hồi máu", status: "ok", members: ["Mitya", "Odette", "Yae Miko", "Kuki Shinobu"] },
-      { title: "Màn 4 · Thủ Trụ Địa Mạch", sub: "Navia 2 Nham + 2 Thủy", note: "2 Nham (Cuộn Giấy +40% DMG) + 2 Thủy Kết Tinh liên tục, Xingqiu chống ngắt · Xả hết Kachina", status: "ok", members: ["Navia", "Kachina", "Yelan", "Xingqiu"] },
-      { title: "Màn 5 · Quái tinh anh", sub: "0 Thủy · Xả Mitya + Odette", note: "Tinh-Siêu Dẫn 0 Thủy · Raiden E off-field 25s (không tranh sân) + Kuki hồi máu · Xả hết Mitya, Odette, Kuki", status: "ok", members: ["Mitya", "Odette", "Raiden Shogun", "Kuki Shinobu"] },
-      { title: "Màn 6 · BOSS Kẻ Thì Thầm Ác Mộng", sub: "Nguyệt-Điện Cảm + Kokomi Heal", note: "Flins + Aino C1 phá khiên Nguyệt siêu tốc · Yelan buff DMG + Kokomi hồi máu bất tử · Xả Flins, Aino, Yelan", status: "ok", members: ["Flins", "Aino", "Yelan", "Sangonomiya Kokomi"] },
-      { title: "Màn 7 · Quái tinh anh nặng", sub: "Neuv 2 Thủy + Lôi + Nham", note: "2 Thủy + 1 Lôi (Raiden E off-field · không tranh sân) + 1 Nham (Khiên Zhongli -20% kháng) = 2 tầng Rồng, sống khỏe", status: "ok", members: ["Neuvillette", "Furina", "Raiden Shogun", "Zhongli"] },
-      { title: "Màn 8 · BOSS Samachurl Bách Chiến", sub: "2 Nham phá nồi · 2 Thủy dập lửa", note: "2 Nham (Navia 6/10/10 + Zhongli) phá nồi/khiên · 2 Thủy (Xingqiu + Kokomi) dập lửa trại ngay + Khiên & Heal chốt sổ", status: "ok", members: ["Navia", "Zhongli", "Xingqiu", "Sangonomiya Kokomi"] },
+      { title: "Màn 1 · Quái thường", sub: "100% Mở Màn · Bốc Hơi + Nham", note: "100% dùng NV Mở Màn · Arlecchino + Xingqiu + Bennett Bốc Hơi dọn nhanh (nhớ Arle không nhận Heal Nộ Bennett, giữ khiên Kết Tinh Illuga)", status: "ok", members: ["Arlecchino", "Bennett", "Xingqiu", "Illuga"] },
+      { title: "Màn 2 · Quái thường", sub: "Hu Tao 2 Thủy · Khiên Zhongli", note: "Hu Tao + Xingqiu + Yelan + Zhongli trừ 20% kháng — xả nốt lượt 2/2 Xingqiu, giữ 1 lượt Hu Tao & Yelan cho Boss 3", status: "ok", members: ["Hu Tao", "Xingqiu", "Yelan", "Zhongli"] },
+      { title: "Màn 3 · BOSS Cỗ Máy Trường Lực Thực Nghiệm", sub: "Nhảy Đánh Đáp + Furina Pneuma", note: "Hu Tao nhảy cao Đánh Đáp trong trường lực + Yelan/Furina Bốc Hơi · Dùng Furina Trọng Kích Pneuma tắt trường lực, Barbara hồi HP · Xả Hu Tao & Yelan", status: "ok", members: ["Hu Tao", "Furina", "Yelan", "Barbara"] },
+      { title: "Màn 4 · Thủ Trụ Địa Mạch", sub: "Neuv ≤2 Thủy · Chiori + XL", note: "Neuvillette xoay tia AOE dọn quái xa trụ + Chiori off-field + XL Bốc Hơi phụ · Xả lượt 2/2 Barbara", status: "ok", members: ["Neuvillette", "Chiori", "Xiangling", "Barbara"] },
+      { title: "Màn 5 · Quái tinh anh", sub: "Mono Hỏa · Khiên Zhongli", note: "Arlecchino + Bennett + Xiangling (+Nạp & Sức mạnh Hỏa) + Khiên Zhongli bảo kê không cần Heal · Xả lượt 2/2 Arlecchino, Bennett, Zhongli, Xiangling", status: "ok", members: ["Arlecchino", "Bennett", "Zhongli", "Xiangling"] },
+      { title: "Màn 6 · BOSS Cỗ Máy Số Học Cựu Binh", sub: "3 Nham phá khiên +200% kháng", note: "Navia + Chiori + Illuga phá vỡ lớp khiên Nham (+200% all RES) siêu tốc + Kokomi Kết Tinh giữ máu · Xả Chiori & Illuga", status: "ok", members: ["Navia", "Chiori", "Illuga", "Sangonomiya Kokomi"] },
+      { title: "Màn 7 · Quái tinh anh nặng", sub: "Neuv + Furina + Xilonen", note: "2 Thủy chuẩn + Xilonen E -36% kháng Thủy + Dehya kháng gián đoạn · Xả lượt 2/2 Neuvillette & Furina", status: "ok", members: ["Neuvillette", "Furina", "Xilonen", "Dehya"] },
+      { title: "Màn 8 · BOSS Thằn Lằn Ánh Trăng Rực Rỡ", sub: "2 Nham phá khiên + Heal 100% Giải Kén", note: "Navia (Trọng Kiếm + Nham) & Xilonen phá lớp khiên Mỏ Neo Nguyệt Thạch · Kokomi + Xilonen hồi đầy 100% HP cả đội giải debuff Kén ngay lập tức", status: "ok", members: ["Navia", "Xilonen", "Sangonomiya Kokomi", "Dehya"] },
     ],
     flowerTips: [
-      "Màn 1–2 (Gom quân sớm): Ưu tiên mua Sự kiện Đồng Hành (Thủy/Lôi) để rút sẵn Neuvillette, Furina, Yae Miko (M2) và bộ Mitya + Odette + Kuki (M3).",
-      "Màn 3–5 (Khóa cặp Mitya & Navia): Chỉ cần rút đủ 16 NV đã chọn (tổng đúng 32 lượt = 8×4); không rút lệch nhân vật ngoài bộ khung.",
-      "Màn 6–8 (Dồn Chúc Phúc): Chốt xong Flins+Aino+Kokomi (M6), Neuvillette+Zhongli (M7), Navia+Zhongli+Xingqiu+Kokomi (M8) rồi dồn hết Hoa vào Điện Cảm & Kết Tinh.",
+      "Màn 1–3 (Gom quân Bốc Hơi): Ưu tiên Đồng Hành Hỏa/Thủy rút Hu Tao, Yelan, Zhongli, Barbara trước Boss 3; dùng Furina Pneuma tắt Trường Lực.",
+      "Màn 4–6 (Khóa 3 Nham Boss 6): Cỗ Máy Số Học M6 có khiên Nham +200% kháng — bắt buộc giữ lượt Navia + Chiori + Illuga.",
+      "Màn 7–8 (Khóa Heal Boss 8): Luôn giữ Kokomi + Xilonen cho M8 Thằn Lằn Ánh Trăng để xóa debuff khóa Crit Rate bằng Full Heal 100%.",
     ],
   },
   vis10: {
     label: "Tầm Nhìn · 10 Màn (26 NV)",
     short: "Tầm Nhìn · 10 Màn (26/26 NV)",
-    season: "01.11 – 01.12 · Thủy · Lôi · Nham",
+    season: "01.12 – 01.01 · Hỏa · Thủy · Nham (Kỳ 30)",
     pickCount: 26,
     focusLabel: "Màn 8–10 Trọng Tâm",
     focusFrom: 8,
     groups: [
-      { label: "6 Mở Màn (4 acc + 2 Trial)", members: ["Yelan", "Aino", "Fischl", "Zhongli", "Flins", "Kachina"] },
-      { label: "Thủy (7)", members: ["Neuvillette", "Furina", "Kamisato Ayato", "Sangonomiya Kokomi", "Xingqiu", "Mona", "Barbara"] },
-      { label: "Lôi (7)", members: ["Raiden Shogun", "Yae Miko", "Keqing", "Mitya", "Kuki Shinobu", "Lisa", "Kujou Sara"] },
-      { label: "Nham (4)", members: ["Navia", "Chiori", "Ningguang", "Noelle"] },
-      { label: "Khách mời & Mượn bạn (2)", members: ["Qiqi", "Odette"] },
+      { label: "6 Mở Màn (4 acc + 2 Trial)", members: ["Arlecchino", "Bennett", "Furina", "Xingqiu", "Navia", "Illuga"] },
+      { label: "Hỏa (7)", members: ["Hu Tao", "Yoimiya", "Diluc", "Xiangling", "Dehya", "Yanfei", "Thoma"] },
+      { label: "Thủy (7)", members: ["Neuvillette", "Yelan", "Kamisato Ayato", "Sangonomiya Kokomi", "Mona", "Barbara", "Aino"] },
+      { label: "Nham (5)", members: ["Zhongli", "Chiori", "Ningguang", "Noelle", "Yun Jin"] },
+      { label: "Mượn bạn (1)", members: ["Xilonen"] },
     ],
-    extraLabel: "5 NV bỏ ngoài (tránh loãng thẻ — chỉ tick nếu đi Ánh Trăng 12 Màn)",
-    extraMembers: ["Nilou", "Candace", "Beidou", "Yun Jin", "Gorou"],
+    extraLabel: "5 NV bỏ ngoài (tránh loãng thẻ — Nilou thiếu Thảo, Chevreuse thiếu Lôi, Xinyan/Gorou cầm đồ 1★)",
+    extraMembers: ["Nilou", "Candace", "Xinyan", "Chevreuse", "Gorou"],
     extraIsBonus: false,
     buffPriority: [
-      { tier: "S", tag: "Lấy sớm M1–M6", title: "Chúc Phúc Điện Cảm / Nguyệt-Điện Cảm", subtitle: "Tăng DMG chuỗi sét, nổ AoE & giảm CD/hồi năng lượng", note: "Gánh trọn 5 màn đầu (Flins+Aino, Keqing+Fischl, Ayato+Yae) và bẻ khiên Boss 6 Kẻ Thì Thầm cực nhanh." },
-      { tier: "S", tag: "Bắt buộc cho M8 & M10", title: "Chúc Phúc Kết Tinh (Thủy + Nham)", subtitle: "Tăng DMG Nham/Thủy khi có Khiên Kết Tinh", note: "Giúp M8 Navia 3 Nham đập nát nồi/khiên Samachurl và buff thẳng sát thương Neuvillette + Zhongli ở Boss 10 Bướm Ánh Trăng." },
-      { tier: "A", tag: "Cho M7 & M9", title: "Chúc Phúc Chung (+ATK% / DMG Nguyên Tố / Nộ)", subtitle: "Không phụ thuộc Thủy — giữ nguyên sức mạnh 0 Thủy", note: "M7 & M9 dùng cặp Mitya + Odette (Tinh-Siêu Dẫn). Ưu tiên buff chỉ số thẳng thay vì nâng nhầm nhánh Thủy+Nham cấp thấp." },
-      { tier: "B", tag: "Kiểm soát RNG", title: "Thẻ Bí Ẩn Hồi Sức Bền / Đổi Nhân Vật", subtitle: "Giữ 1 lượt Quay Lại Màn cho đoạn M6–M9", note: "Tuyệt đối không đốt Hoa vào Thẻ Bí Ẩn ngẫu nhiên ở M1–M5 trừ khi thẻ miễn phí hoặc cho phép chọn đúng Mitya/Odette/Neuv/Qiqi." },
+      { tier: "S", tag: "Lấy sớm M1–M7", title: "Chúc Phúc Bốc Hơi (Hỏa + Thủy)", subtitle: "Tăng DMG Bốc Hơi, +EM/ATK & giảm kháng Hỏa/Thủy", note: "Nuôi trọn M1 (Arle), M2 (Yoimiya), M3 Boss (Diluc Đánh Đáp + Furina), M5 (Ayato+XL) và M7 (Hu Tao+Yelan)." },
+      { tier: "S", tag: "Bắt buộc M6 & M8", title: "Chúc Phúc Kết Tinh (Nham + Thủy/Hỏa)", subtitle: "Kích sóng nổ Kết Tinh + dày khiên + khuếch đại DMG Nham", note: "Cực quan trọng để Navia 2–3 Nham bóc giáp Cỗ Máy Số Học (M6) và Thằn Lằn Ánh Trăng (M8) dưới 45s." },
+      { tier: "A", tag: "Chốt M9 & M10", title: "Chúc Phúc Chỉ Số Chung (+ATK% / +HP% / Nộ)", subtitle: "Tối đa trần sát thương cho Neuvillette M9 & Arlecchino M10", note: "Boss 10 Vua Núi Yumkasaur máu cực trâu — buff +ATK% & DMG Hỏa kết hợp kích nổ Hỏa Lưu Lựu sẽ kết thúc nhanh." },
+      { tier: "B", tag: "Kiểm soát RNG", title: "Thẻ Bí Ẩn Hồi Sức Bền / Chọn Hệ Đồng Hành", subtitle: "Giữ 1 lượt Quay Lại Màn cho đoạn M6–M9", note: "Không mua Bí Ẩn ngẫu nhiên ở M1–M5 trừ thẻ miễn phí; ưu tiên Làm Mới Thẻ ở M7–M9 để đủ Neuvillette + Furina + Xilonen + Arlecchino." },
     ],
     flowerBudget: [
-      { phase: "Màn 1–3", title: "Mua Sự Kiện Đồng Hành Lôi/Thủy", spend: "Rút bằng được Keqing, Kujou Sara, Xingqiu, Barbara trước Boss 3 Nấm Khổng Lồ; chọn phòng quái thường dễ ăn Hoa.", skip: "Cấm mua Thẻ Bí Ẩn; chưa vội tiêu Hoa nâng Buff Lv.3 nếu tay chưa có đội Boss 3." },
-      { phase: "Màn 4–6", title: "Đốt NV phụ & Khóa Boss 6", spend: "M4 Thủ Trụ dùng Ningguang + Noelle + Mona + Lisa để giữ sạch 4 chủ lực. Gom Ayato, Yae, Kokomi; khóa lượt 2 của Flins+Aino+Yelan cho M6.", skip: "Tuyệt đối KHÔNG dùng Mitya, Odette, Neuvillette, Furina hay Qiqi trước Màn 7." },
-      { phase: "Màn 7–10", title: "Làm Mới Thẻ + Max Chúc Phúc", spend: "Dùng lượt Làm Mới để kéo đủ cặp Mitya + Odette (đi cả M7 & M9) và bộ tứ chốt sổ M10: Neuvillette + Furina + Qiqi + Zhongli.", skip: "Chừa lại 0 lượt cho Chiori/Lisa thừa — dồn toàn bộ Hoa dư vào Chúc Phúc Điện Cảm & Kết Tinh." },
+      { phase: "Màn 1–3", title: "Mua Sự Kiện Đồng Hành Hỏa/Thủy", spend: "Rút Yoimiya, Yun Jin, Thoma, Diluc, Yelan, Barbara trước Boss 3; chọn phòng quái thường gom nhiều Hoa.", skip: "Cấm đụng vào Arlecchino lượt 2, Navia, Neuvillette, Xilonen hay Kokomi ở giai đoạn đầu." },
+      { phase: "Màn 4–6", title: "Đốt NV phụ Thủ Trụ + Khóa Boss 6", spend: "M4 đốt Mona + Ningguang + Noelle + Dehya. Gom Ayato, XL, Zhongli, Chiori, Aino; nâng Chúc Phúc Kết Tinh trước Boss 6.", skip: "Giữ sạch ít nhất 1 lượt của Furina, Navia, Arlecchino, Bennett và toàn bộ 2 lượt Neuvillette/Xilonen." },
+      { phase: "Màn 7–10", title: "Làm Mới Thẻ + Max Buff Boss 8–10", spend: "Chốt Hu Tao+Yelan (M7), Navia+Xilonen+Kokomi (M8), Neuv+Furina+Xilonen (M9), Arlecchino+Bennett+Zhongli+Ayato (M10); dồn hết Hoa nâng Buff.", skip: "Bỏ qua Yanfei/thẻ dư thừa khi khung M8–M10 đã đủ người." },
     ],
     draftPhases: [
-      { phase: "M1–M3 · Khai cuộc & Boss Nấm", goal: "Không chạm chủ lực M7–M10", targetChars: ["Keqing", "Kujou Sara", "Xingqiu", "Barbara"], companionPriority: "Lôi + Thủy (1 thẻ Hồi máu)", note: "M1 xài 100% Mở Màn. M2–M3 dùng Keqing + Fischl/Sara + Xingqiu/Yelan + Barbara. Rút thiếu Sara có thể thế bằng Lisa/Yae nếu cần, nhưng giữ Mitya sạch 2 lượt." },
-      { phase: "M4–M6 · Thủ Trụ & Boss Kẻ Thì Thầm", goal: "Đốt bài rác ở M4, chốt Flins M6", targetChars: ["Ningguang", "Noelle", "Mona", "Lisa", "Kamisato Ayato", "Yae Miko", "Sangonomiya Kokomi"], companionPriority: "Nham (lấy Thủ Trụ) → Thủy/Lôi", note: "M4 chọn phòng quái đi bộ chậm để Ningguang+Mona+Noelle câu giờ. M6 bắt buộc Flins + Aino + Yelan + Kokomi (hoặc Kuki nếu thiếu Kokomi)." },
-      { phase: "M7–M10 · Đích ngắm M9–10", goal: "Khóa 2 cặp bất bại: Mitya & Neuv", targetChars: ["Mitya", "Odette", "Navia", "Raiden Shogun", "Neuvillette", "Furina", "Qiqi"], companionPriority: "Dùng Làm Mới săn đúng tên", note: "M7 & M9: Mitya + Odette 0 Thủy (tuyệt đối không nhét nhân vật Thủy). M8: Navia + Zhongli + Kachina + Xingqiu. M10: Neuvillette + Furina + Qiqi (full heal phá Kén) + Zhongli." },
+      { phase: "M1–M3 · Khai cuộc & Boss Trường Lực", goal: "Diluc Đánh Đáp + Furina tắt khiên M3", targetChars: ["Yoimiya", "Yun Jin", "Thoma", "Diluc", "Yelan", "Barbara"], companionPriority: "Hỏa + Thủy (giữ 1 Heal)", note: "M1: 100% Mở Màn. M2: Yoimiya+XQ+Yun Jin+Thoma. M3 Boss 3: Diluc hệ số Đánh Đáp cao nhất game + Đường Cùng Của Sói + Furina Pneuma & Yelan Bốc Hơi cực mạnh." },
+      { phase: "M4–M6 · Thủ Trụ & Boss Số Học M6", goal: "Đốt bài phụ M4, khóa 3 Nham Boss 6", targetChars: ["Mona", "Ningguang", "Noelle", "Dehya", "Kamisato Ayato", "Xiangling", "Zhongli", "Chiori", "Aino"], companionPriority: "Nham (cho M4 & M6) → Thủy", note: "M4 câu giờ bằng Khiêu Khích Mona + Chắn Đạn Ningguang + Khiên Noelle. M6 Boss Cỗ Máy (+200% kháng): Navia + Zhongli + Chiori phá khiên siêu tốc." },
+      { phase: "M7–M10 · Chốt Boss 8 Moongecko & Boss 10 Yumkasaur", goal: "Khóa Kokomi/Xilonen M8, Arle+Bennett M10", targetChars: ["Hu Tao", "Sangonomiya Kokomi", "Xilonen", "Neuvillette", "Arlecchino", "Bennett"], companionPriority: "Dùng Làm Mới săn đúng cặp cuối", note: "M8 Thằn Lằn Ánh Trăng: Navia+Xilonen+Kokomi (Heal 100% giải Kén) + XL. M9: Neuv+Furina+Xilonen+Dehya. M10 Vua Núi: Arlecchino+Bennett (đốt sạch Hỏa Lưu Lựu) + Zhongli + Ayato." },
     ],
     items: [
-      { title: "Màn 1 · Quái thường", sub: "100% Mở Màn · Nguyệt-Điện Cảm", note: "100% dùng NV Mở Màn · Flins + Aino kích Nguyệt-Điện Cảm dọn nhanh · Giữ 1 lượt Flins+Aino cho Màn 6", status: "ok", members: ["Flins", "Aino", "Fischl", "Kachina"] },
-      { title: "Màn 2 · Quái thường", sub: "Keqing Điện Cảm + Heal", note: "Keqing Bàn Nham (70/231) + Fischl + Xingqiu + Barbara (hồi máu) dọn mượt · Xả hết Fischl", status: "ok", members: ["Keqing", "Fischl", "Xingqiu", "Barbara"] },
-      { title: "Màn 3 · BOSS Nấm Khổng Lồ", sub: "2 Lôi đạp thanh + Heal", note: "Keqing + Sara đạp thanh Lôi làm boss ngã gục · Yelan buff DMG + Barbara hồi máu · Xả Keqing & Barbara", status: "ok", members: ["Keqing", "Kujou Sara", "Yelan", "Barbara"] },
-      { title: "Màn 4 · Thủ Trụ Địa Mạch", sub: "Câu giờ · Đốt 4 NV phụ", note: "Chọn phòng quái đi chậm · E Mona khiêu khích + E Ningguang chắn đạn + Noelle khiên & hồi máu câu hết giờ", status: "ok", members: ["Ningguang", "Noelle", "Mona", "Lisa"] },
-      { title: "Màn 5 · Quái tinh anh", sub: "Ayato Điện Cảm + Kuki Heal", note: "Ưu tiên phòng đông quái ăn Chúc Phúc Điện Cảm · Ayato + Yae Ma Nữ + Kuki hồi máu · Xả hết Mona", status: "ok", members: ["Kamisato Ayato", "Yae Miko", "Mona", "Kuki Shinobu"] },
-      { title: "Màn 6 · BOSS Kẻ Thì Thầm Ác Mộng", sub: "Nguyệt-Điện Cảm + Kokomi Heal", note: "Flins + Aino C1 kích Nguyệt-Điện Cảm phá khiên cực nhanh · Yelan buff DMG + Kokomi hồi máu bất tử · Xả Flins, Aino, Yelan", status: "ok", members: ["Flins", "Aino", "Yelan", "Sangonomiya Kokomi"] },
-      { title: "Màn 7 · Tinh anh (Mitya + Odette)", sub: "0 Thủy · Lượt 1/2", note: "Tinh-Siêu Dẫn 0 Thủy giữ sạch ấn Băng · Mitya + Odette + Yae Ma Nữ + Kuki hồi máu · Xả Yae & Kuki", status: "ok", members: ["Mitya", "Odette", "Yae Miko", "Kuki Shinobu"] },
-      { title: "Màn 8 · BOSS Samachurl Bách Chiến", sub: "Navia 2+ Nham · XQ dập lửa", note: "3 Nham (Navia 6/10/10 + Zhongli khiên + Kachina Cuộn Giấy) phá nồi/khiên + XQ dập lửa & chống ngắt", status: "ok", members: ["Navia", "Zhongli", "Kachina", "Xingqiu"] },
-      { title: "Màn 9 · Tinh anh nặng", sub: "0 Thủy · Xả Mitya + Odette", note: "Tinh-Siêu Dẫn 0 Thủy · Raiden E off-field (không tranh sân) + Noelle khiên & heal · Xả lượt 2/2 Mitya + Odette", status: "ok", members: ["Mitya", "Odette", "Raiden Shogun", "Noelle"] },
-      { title: "Màn 10 · BOSS Bướm Ánh Trăng", sub: "Neuv 2 Thủy + Qiqi Full Heal", note: "2 Thủy (Neuv + Furina) + Qiqi (Băng hồi 100% HP phá Kén & kích tầng Rồng) + Zhongli (khiên -20% kháng) — đủ chuẩn 100%", status: "ok", members: ["Neuvillette", "Furina", "Qiqi", "Zhongli"] },
+      { title: "Màn 1 · Quái thường", sub: "100% Mở Màn · Arlecchino Bốc Hơi", note: "100% dùng NV Mở Màn · Arlecchino + Xingqiu + Bennett dọn cực nhanh, Illuga cấp Kết Tinh · Giữ lượt 2/2 Arlecchino & Bennett cho Boss 10", status: "ok", members: ["Arlecchino", "Xingqiu", "Bennett", "Illuga"] },
+      { title: "Màn 2 · Quái thường", sub: "Yoimiya + Yun Jin · Bốc Hơi", note: "Yoimiya bắn tay hưởng buff tốc & DMG Yun Jin C6 + Xingqiu Bốc Hơi + Thoma khiên · Xả lượt 2/2 Xingqiu", status: "ok", members: ["Yoimiya", "Xingqiu", "Yun Jin", "Thoma"] },
+      { title: "Màn 3 · BOSS Cỗ Máy Trường Lực Thực Nghiệm", sub: "Diluc Đánh Đáp + Furina Pneuma", note: "Tận dụng Trường Lực nhảy cao để Diluc (Đường Cùng Của Sói · 4pc Ma Nữ) Đánh Đáp Bốc Hơi với Yelan + Furina; Trọng Kích Furina Pneuma tắt trường lực, Barbara Heal · Giữ 1 lượt Furina cho M9", status: "ok", members: ["Diluc", "Furina", "Yelan", "Barbara"] },
+      { title: "Màn 4 · Thủ Trụ Địa Mạch", sub: "Câu giờ · Đốt 4 NV phụ", note: "Chọn phòng quái đi bộ chậm · E Mona khiêu khích + E Ningguang chắn đạn + Khiên Noelle + Dehya giảm sát thương câu hết giờ", status: "ok", members: ["Mona", "Ningguang", "Noelle", "Dehya"] },
+      { title: "Màn 5 · Quái tinh anh", sub: "Ayato + XL + Yun Jin Bốc Hơi", note: "Ayato chém nhanh (buff Yun Jin C6) kết hợp Nộ Xiangling ăn Chúc Phúc Bốc Hơi + Barbara hồi máu · Xả lượt 2/2 Yun Jin & Barbara", status: "ok", members: ["Kamisato Ayato", "Xiangling", "Yun Jin", "Barbara"] },
+      { title: "Màn 6 · BOSS Cỗ Máy Số Học Cựu Binh", sub: "3 Nham phá khiên +200% kháng", note: "Navia + Zhongli + Chiori (2 búp bê) bóc sạch khiên Nham +200% kháng của boss siêu tốc, Aino C2 kích Kết Tinh · Giữ 1 lượt Navia cho M8 & Zhongli cho M10", status: "ok", members: ["Navia", "Zhongli", "Chiori", "Aino"] },
+      { title: "Màn 7 · Quái tinh anh", sub: "Hu Tao 2 Thủy · Yelan + Mona", note: "Hu Tao (Hòa Phác Diên · 54/221) + Yelan + Mona Omen kích Bốc Hơi dồn sát thương, Thoma khiên · Xả Yelan, Mona, Thoma", status: "ok", members: ["Hu Tao", "Yelan", "Mona", "Thoma"] },
+      { title: "Màn 8 · BOSS Thằn Lằn Ánh Trăng Rực Rỡ", sub: "2 Nham phá khiên + Heal 100% Giải Kén", note: "Navia + Xilonen phá khiên Mỏ Neo Nguyệt Thạch · Kokomi + Xilonen hồi đầy 100% HP giải debuff khóa Crit của Kén ngay · Xả Navia & XL", status: "ok", members: ["Navia", "Xilonen", "Sangonomiya Kokomi", "Xiangling"] },
+      { title: "Màn 9 · Quái tinh anh nặng", sub: "Neuv + Furina + Xilonen · ≤2 Thủy", note: "Đội hình 2 Thủy mạnh nhất acc: Neuvillette (62.9/224.8 Thợ Săn) + Furina E10 + Xilonen -36% kháng + Dehya kháng gián đoạn · Xả Furina & Xilonen", status: "ok", members: ["Neuvillette", "Furina", "Xilonen", "Dehya"] },
+      { title: "Màn 10 · BOSS Vua Núi Yumkasaur Tham Ăn", sub: "Arlecchino + Bennett đốt Hỏa Lưu Lựu", note: "Khi Boss nhả Hỏa Lưu Lựu, dùng Arlecchino/Bennett châm lửa đốt nổ trừ máu cực lớn · Khiên Zhongli bảo kê + Ayato Bốc Hơi kết sổ 10/10", status: "ok", members: ["Arlecchino", "Bennett", "Zhongli", "Kamisato Ayato"] },
     ],
     flowerTips: [
-      "Màn 1–3 (Gom quân): Mua Sự kiện Đồng Hành (Lôi/Thủy) sớm để rút Keqing, Sara, Xingqiu, Barbara trước Boss 3.",
-      "Màn 4–6 (Khóa Boss 6): Giữ lượt 2/2 của Flins + Aino + Yelan và gom Yae Miko + Kokomi để dọn Boss 6 nhẹ nhàng.",
-      "Màn 7–10 (Chốt cặp Mitya & Neuv): Dùng Làm mới thẻ tìm đủ Mitya + Odette (M7 & M9) và Neuvillette + Furina + Qiqi + Zhongli (M10).",
-      "Thẻ Bí Ẩn & Quay Lại: Tránh mua Bí Ẩn ở Màn 1–6 (trừ thẻ miễn phí/hồi Sức Bền); giữ lượt Quay Lại Màn cho đoạn M6–8.",
+      "Màn 1–3 (Gom bài Bốc Hơi): Ưu tiên Đồng Hành Hỏa/Thủy để lấy Yoimiya/Thoma (M2) và Diluc + Yelan + Barbara cho Boss 3 (Diluc Đánh Đáp rất hợp Boss Trường Lực).",
+      "Màn 4–6 (Khóa 3 Nham Boss 6): M4 đốt sạch Mona + Ningguang + Noelle; M6 bắt buộc có Navia + Zhongli + Chiori phá khiên Nham +200% kháng.",
+      "Màn 7–8 (Giải Kén Moongecko): M7 xả Hu Tao+Yelan; M8 giữ Kokomi + Xilonen hồi 100% HP xóa debuff Kén của Thằn Lằn Ánh Trăng.",
+      "Màn 9–10 (Chốt Boss Yumkasaur): Giữ lượt 2/2 Arlecchino + Bennett + Zhongli cho M10 để đốt Hỏa Lưu Lựu và dọn boss trâu HP an toàn.",
     ],
   },
 };
@@ -798,16 +797,53 @@ const MODES = {
   abyss: {
     label: "La Hoàn",
     items: [
-      { title: "12 · Nửa 1 — Navia", sub: "+75% Lunar-Crystallize", note: "Navia 6/10/10 + Zhongli kích đủ 2 búp bê Chiori C0 · Bennett cấp Hỏa Kết Tinh & buff ATK", status: "warn", members: ["Navia", "Zhongli", "Chiori", "Bennett"] },
-      { title: "12 · Nửa 2 — Neuv + Furina", sub: "+200 EM · Ảo Cảnh 34s", note: "Furina đã Lv.90 Răng Nanh R5 — đội hình Ảo Cảnh 34s mạnh nhất hiện tại (cùng Mitya + Ganyu + Diona ở nửa kia không trùng người)", status: "ok", members: ["Neuvillette", "Furina", "Kaedehara Kazuha", "Zhongli"] },
-      { title: "12 · Nửa 2 — Mitya 2 Băng", sub: "+200 EM · 2 Ma Nữ Tinh-Siêu Dẫn", note: "✓ Mitya Lv.90 + Yae Ma Nữ + Ganyu Lạc Hà (161% ER) + Diona C6 Ma Nữ — đổi sang Layla nếu gặp boss nhảy xa / đánh vỡ khiên", status: "ok", members: ["Mitya", "Yae Miko", "Ganyu", "Diona"] },
-      { title: "12 · Nửa 2 — National", sub: "+200 EM · Wavebinder", note: "Raiden 69.9/132.4 + Bennett Kiếm Gỗ + Yelan Tây Phong 90 sẵn sàng đánh ngay", status: "ok", members: ["Raiden Shogun", "Bennett", "Xiangling", "Yelan"] },
-      { title: "12 · Nửa 1 — Eula", sub: "12-2 Frostnight Herra", note: "Rosaria C6 bù CR · Có thể thay Raiden bằng Yae Ma Nữ", status: "warn", members: ["Eula", "Raiden Shogun", "Rosaria", "Zhongli"] },
+      {
+        title: "12 Nửa 1 · Navia 3 Nham (Kỳ 16/11–16/12)",
+        sub: "+75% Nguyệt-Kết Tinh · Phá khiên 12-3 Moongecko",
+        note: "Navia 6/10/10 + Zhongli C1 mở 2 búp bê Chiori C0; Bennett hồi máu giải debuff Kén 12-3 & cấp Hỏa Kết Tinh · Ưu tiên đẩy CR Navia 56.7% → 70%+",
+        status: "warn",
+        members: ["Navia", "Zhongli", "Chiori", "Bennett"],
+      },
+      {
+        title: "12 Nửa 1 · Neuv + Furina + Jean (Kỳ 16/11–16/12)",
+        sub: "Khống chế 12-1 · Full Heal giải Kén 12-3",
+        note: "Jean C3 (4pc VV) đẩy Slime 12-1 & hồi 100% HP giải Kén Moongecko 12-3; Zhongli khiên & phá khiên Nham 12-3 — không tranh người với Mitya ở Nửa 2",
+        status: "ok",
+        members: ["Neuvillette", "Furina", "Zhongli", "Jean"],
+      },
+      {
+        title: "12 Nửa 2 · Mitya 2 Băng Ma Nữ (Kỳ 16/11–16/12)",
+        sub: "+200 EM (Mitya 875 EM) · Trọn Uyên Nguyệt",
+        note: "Mitya 8/8/8 + Yae Ma Nữ xả thanh Dũng Khí Wavebinder 12-1, phá thế Kiếm Tuyết 12-2 & dồn sát thương PMA 12-3 · Đổi Diona → Layla nếu cần khiên cơ động",
+        status: "ok",
+        members: ["Mitya", "Yae Miko", "Ganyu", "Diona"],
+      },
+      {
+        title: "12 Nửa 2 · Raiden Quốc Dân (Kỳ 16/11–16/12)",
+        sub: "+200 EM · Phá Wavebinder & Kiếm Tuyết",
+        note: "Phương án dự phòng cực mạnh cho Nửa 2 khi Nửa 1 dùng Neuvillette + Furina + Zhongli + Jean (không tranh Bennett)",
+        status: "ok",
+        members: ["Raiden Shogun", "Bennett", "Xiangling", "Yelan"],
+      },
+      {
+        title: "Chuẩn bị 16/12 (7.3) · Nửa 1 Mitya Tinh-Siêu Dẫn",
+        sub: "+75% ST Tinh Quang (12-1 Sư Tử · 12-3 Volkodlak)",
+        note: "Đội lõi Snezhnaya (Mitya 8/8/8 Trấn 90 + Yae Ma Nữ 75/209) hưởng trọn +75% ST Tinh Quang & giữ nguyên ngôi vương Nửa 1 kỳ 16/12",
+        status: "ok",
+        members: ["Mitya", "Yae Miko", "Ganyu", "Layla"],
+      },
+      {
+        title: "Chuẩn bị 16/12 (7.3) · Nửa 2 Neuv + Kazuha / Đánh Đáp",
+        sub: "+75% ST Phong (12-2 Sói Băng · 12-3 Rồng Đất)",
+        note: "Kazuha hưởng +75% ST Phong + Zhongli khiên phản đòn Rồng Đất Cổ 12-3 (hoặc đổi Diluc + Furina + Xianyun + Bennett phá khiên Sói Băng 12-2)",
+        status: "ok",
+        members: ["Neuvillette", "Furina", "Kaedehara Kazuha", "Zhongli"],
+      },
     ],
   },
   theater: {
     label: "Nhà Hát",
-    items: THEATER_PLANS.hard8.items,
+    items: THEATER_PLANS.vis10.items,
   },
   meta: {
     label: "Meta 7.2",
@@ -872,7 +908,7 @@ const CHAR_BENCHMARKS = {
   Gorou: { role: "Buffer Nham", group: "support", stats: [{ key: "Hiệu Quả Nạp Nguyên Tố", label: "ER", target: 180, unit: "%" }, { key: "Tỷ Lệ Bạo Kích", label: "CR", target: 45, unit: "%" }] },
 };
 
-const THEATER_PICK_STORAGE_KEY = "genshin_uid_802472241_theater_pick_v1";
+const THEATER_PICK_STORAGE_KEY = "genshin_uid_802472241_theater_pick_dec2026_v1";
 
 let APP = {
   data: null,
@@ -971,7 +1007,7 @@ function dpsToTier(dps) {
 function evalTheaterStatus() {
   const chars = APP.data?.characters || [];
   const elig = chars.filter(
-    (c) => c.level >= 70 && (["Hydro", "Electro", "Geo"].includes(c.element) || c.name === "Qiqi")
+    (c) => c.level >= 70 && ["Pyro", "Hydro", "Geo"].includes(c.element)
   );
   const needGear = new Set();
   elig.forEach((c) => {
@@ -2625,8 +2661,26 @@ function renderFoot() {
     return `
       <div class="stage-foot">
         <div class="foot-title">
-          <span><strong>La Hoàn</strong> · ${esc(ab?.max_floor || "11-3")} (${esc(ab?.total_star ?? 25)}/36★)</span>
-          <span>Tầng 12: Nửa 1 +75% Lunar-Crystallize · Nửa 2 +200 EM</span>
+          <span><strong>La Hoàn</strong> · ${esc(ab?.max_floor || "12-1")} (${esc(ab?.total_star ?? 28)}/36★)</span>
+          <span>Kỳ 16/11–16/12 (7.2): Nửa 1 +75% Nguyệt-Kết Tinh · Nửa 2 +200 EM · Uyên Nguyệt Siêu Dẫn</span>
+        </div>
+        <div class="abyss-chamber-grid">
+          <div class="abyss-chamber-card">
+            <strong>12-1 · Prism Slime / Wavebinder</strong>
+            <span>Nửa 1: Jean E khống chế · Nửa 2: Mitya + Yae xả ngay thanh Dũng Khí khi boss uống nước</span>
+          </div>
+          <div class="abyss-chamber-card">
+            <strong>12-2 · Frostnight Herra / Kiếm Tuyết</strong>
+            <span>Nửa 1: Đòn thường/đổi ấn phá thế · Nửa 2: Đòn Lôi/Hỏa bóc giáp Kiếm Tuyết</span>
+          </div>
+          <div class="abyss-chamber-card">
+            <strong>12-3 · Radiant Moongecko / PMA</strong>
+            <span>Nửa 1: Nham phá khiên + Heal 100% giải Kén · Nửa 2: Dồn burst ngay khi PMA mở lõi</span>
+          </div>
+        </div>
+        <div class="abyss-preview-bar">
+          <span class="kpi-pill kpi-gold">Xem trước kỳ 16/12 (7.3)</span>
+          <span>Nửa 1 +75% ST Tinh Quang (Sư Tử · Cỗ Máy · Volkodlak) · Nửa 2 +75% ST Phong (Fallen Vigil · Sói Băng · Rồng Đất Cổ)</span>
         </div>
       </div>
     `;
@@ -2637,18 +2691,25 @@ function renderFoot() {
 function getTheaterCharMeta(name, needGear) {
   const c = byName(name);
   const sp = THEATER_SPECIAL[name];
-  const el = c?.element || sp?.element || "Electro";
+  const isForcedSpecial = Boolean(sp?.forceTrial);
+  const el = sp?.element || c?.element || "Pyro";
   const role = THEATER_ROLE_MAP[name] || sp?.sub || "Linh hoạt";
-  const subTag = c ? `Lv.${c.level ?? 1} · C${c.constellation ?? 0}` : (sp?.tag || "Đặc biệt");
+  const subTag = isForcedSpecial
+    ? sp.tag
+    : c
+    ? `Lv.${c.level ?? 1} · C${c.constellation ?? 0}`
+    : (sp?.tag || "Đặc biệt");
+  const canOpen = Boolean(c && !isForcedSpecial);
   return {
     name,
     c,
+    canOpen,
     sp,
     el,
     role,
     subTag,
     icon: c?.icon || "",
-    gearWarn: Boolean(c && needGear.has(name)),
+    gearWarn: Boolean(canOpen && needGear.has(name)),
   };
 }
 
@@ -2656,7 +2717,8 @@ function renderTheaterAvatar(meta, cls = "th-ava") {
   if (meta.icon) {
     return `<img class="${cls}" src="${esc(meta.icon)}" alt="${esc(meta.name)}" referrerpolicy="no-referrer" />`;
   }
-  const elShort = meta.el === "Cryo" ? "Băng" : meta.el === "Geo" ? "Nham" : meta.el === "Hydro" ? "Thủy" : "Lôi";
+  const elShort =
+    meta.el === "Pyro" ? "Hỏa" : meta.el === "Cryo" ? "Băng" : meta.el === "Geo" ? "Nham" : meta.el === "Hydro" ? "Thủy" : "Lôi";
   return `<span class="${cls} th-ava-ghost" data-el="${esc(meta.el)}">${esc(meta.name.slice(0, 2).toUpperCase())}<small>${esc(elShort)}</small></span>`;
 }
 
@@ -2672,7 +2734,7 @@ function renderTheaterView() {
   const uniquePickCount = new Set(allPickNames).size;
   const pickedInTier = allPickNames.filter((n) => APP.theaterPicked[`${tier}:${n}`]).length;
   const pickPct = Math.round((pickedInTier / Math.max(uniquePickCount, 1)) * 100);
-  const gearIssues = allPickNames.filter((n) => needGear.has(n));
+  const gearIssues = allPickNames.filter((n) => !THEATER_SPECIAL[n]?.forceTrial && needGear.has(n));
 
   // Precompute per-character act usage & cumulative vigor for every act
   const usageTotal = {};
@@ -2732,8 +2794,8 @@ function renderTheaterView() {
             const pickKey = `${tier}:${n}`;
             const checked = Boolean(APP.theaterPicked[pickKey]);
             const assignedActs = (charActsMap[n] || []).join(" · ") || "Dự bị xoay RNG";
-            const openAttr = meta.c ? ` data-open-char="${esc(n)}"` : "";
-            const clickCls = meta.c ? " is-clickable" : "";
+            const openAttr = meta.canOpen ? ` data-open-char="${esc(n)}"` : "";
+            const clickCls = meta.canOpen ? " is-clickable" : "";
             return `
               <article class="th-pick-card ${checked ? "is-picked" : ""}${meta.gearWarn ? " has-warn" : ""}${clickCls}" data-el="${esc(meta.el)}"${openAttr}>
                 <label class="th-pick-check" title="Tick đã pick vào đội hình chờ">
@@ -2776,9 +2838,9 @@ function renderTheaterView() {
     const extraChipsHtml = (plan.extraMembers || [])
       .map((n) => {
         const meta = getTheaterCharMeta(n, needGear);
-        const openAttr = meta.c ? ` data-open-char="${esc(n)}"` : "";
+        const openAttr = meta.canOpen ? ` data-open-char="${esc(n)}"` : "";
         return `
-          <div class="th-extra-chip ${meta.c ? "is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
+          <div class="th-extra-chip ${meta.canOpen ? "is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
             ${renderTheaterAvatar(meta, "th-ava-sm")}
             <div>
               <strong>${esc(n)}</strong>
@@ -2819,9 +2881,9 @@ function renderTheaterView() {
         const chips = (ph.targetChars || [])
           .map((n) => {
             const meta = getTheaterCharMeta(n, needGear);
-            const openAttr = meta.c ? ` data-open-char="${esc(n)}"` : "";
+            const openAttr = meta.canOpen ? ` data-open-char="${esc(n)}"` : "";
             return `
-              <span class="th-mini-char ${meta.c ? "is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
+              <span class="th-mini-char ${meta.canOpen ? "is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
                 ${renderTheaterAvatar(meta, "th-ava-xs")}
                 <span>${esc(n)}</span>
               </span>
@@ -2921,9 +2983,9 @@ function renderTheaterView() {
         const memsHtml = act.members
           .map((m) => {
             const meta = getTheaterCharMeta(m.name, needGear);
-            const openAttr = meta.c ? ` data-open-char="${esc(m.name)}"` : "";
+            const openAttr = meta.canOpen ? ` data-open-char="${esc(m.name)}"` : "";
             return `
-              <div class="th-act-member ${m.isFinal ? "is-spent" : ""}${meta.c ? " is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
+              <div class="th-act-member ${m.isFinal ? "is-spent" : ""}${meta.canOpen ? " is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
                 ${renderTheaterAvatar(meta, "th-ava-sm")}
                 <div class="th-act-mem-body">
                   <div class="th-act-mem-top">
@@ -2992,7 +3054,7 @@ function renderTheaterView() {
         <div class="th-hero-main">
           <div class="th-hero-eyebrow">${esc(plan.season)}</div>
           <h2>Nhà Hát Giả Tưởng · ${esc(plan.label)}</h2>
-          <p>Chuẩn bị đúng <strong>${plan.pickCount} nhân vật</strong>, rút thẻ đúng nhịp Boss 3/6/8/10 và dồn Hoa cho Chúc Phúc mạnh nhất.</p>
+          <p>Chuẩn bị đúng <strong>${plan.pickCount} nhân vật</strong>, rút thẻ đúng nhịp ${plan.items.length === 10 ? "Boss 3/6/8/10" : "Boss 3/6/8"} và dồn Hoa cho Chúc Phúc mạnh nhất.</p>
         </div>
         <div class="th-hero-kpis">
           <div class="th-kpi">
