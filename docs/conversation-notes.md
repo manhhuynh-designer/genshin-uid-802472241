@@ -1,10 +1,16 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **01/12/2026 (`10:13`)** & lịch sử roll mới nhất (**151** lượt, Version **7.2**, **74 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **01/12/2026 (`18:18`)** & lịch sử roll mới nhất (**151** lượt, Version **7.2**, **74 nhân vật**).
 
 ---
 
 ## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–01/12/2026
+
+- **Cập nhật tối `01/12 18:18` (`Navia 75.3% CR · Xianyun 3,149 ATK · Chiori Ly Nham +20 · Nilou Bến Tàu Lv.70`):**
+  - `Navia`: **✓ Đã đổi sang Nón CR% (`Mặt Nạ Huyền Thạch` `Phiến Đá`) + Ly ST Nham (`Ma Nữ`)** trên `2pc Phiến Đá + 2pc Giác Đấu` — **CR tăng `56.7% → 75.3%`** (`153.7% CD · 1,989 ATK · 142.7% ER · 6/10/10`), hết hụt crit E ở La Hoàn & Nhà Hát!
+  - `Xianyun`: **✓ Đã lắp Lông `Bóng Hình` + Ly ATK% (`Như Sấm`)** trên `4pc Bóng Hình Màu Xanh` — **ATK vọt từ `2,651 → 3,149` (+498 ATK)**, `74.6/99.7`, `151.2% ER`.
+  - `Chiori`: **✓ Đã nâng Ly ST Nham `Hồ Lô Tỉnh Mộng` (`Giấc Mộng Phù Hoa`) `+14 → +20`** — ST Nham **`34.7% → 46.6%`**, HP `19,053 → 19,940` (`2,163 DEF`).
+  - `Nilou`: **✓ Nâng Kiếm Bến Tàu `Lv.60 → Lv.70`** (`56,168 → 56,719 HP`, tiếp tục lên `Lv.90`). Ngày hoạt động: `1,318 → 1,319`.
 
 - **Cập nhật sáng `01/12 10:13` (`Furina 4/10/9 · Mitya 8/8/8 · Snezhnaya 27% · Natlan 5% · Nhà Hát sang mùa 12`):**
   - `Furina`: **✓ Vương miện E `Salon Cô Độc` (`9 → 10`)**, nâng tổng thiên phú lên **`4/10/9`** (`37,415 HP · 59.2/185.2 · 157.6% ER · Răng Nanh R5`). **✓ Đã farm đủ Sách Chính Nghĩa cho Q10** — chỉ còn thiếu nguyên liệu Boss Tuần Narwhal (Vô Quang Khối) & farm **`4pc Đoàn Kịch`** (giải phóng toàn bộ Nhựa T3/T6 khỏi bí cảnh sách).
