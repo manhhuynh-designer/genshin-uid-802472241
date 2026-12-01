@@ -1,38 +1,30 @@
 {
-  "crawled_at": "2026-11-30T09:12:30.037941+07:00",
+  "crawled_at": "2026-12-01T10:13:21.366271+07:00",
   "account": {
     "uid": "802472241",
     "nickname": "Mahyh",
     "adventure_rank": 60,
     "server": "Asia Server (os_asia)",
     "stats": {
-      "active_day_number": 1317,
+      "active_day_number": 1318,
       "achievement_number": 1153,
       "anemoculus_number": 66,
       "geoculus_number": 131,
       "avatar_number": 74,
-      "way_point_number": 562,
-      "domain_number": 66,
+      "way_point_number": 563,
+      "domain_number": 67,
       "spiral_abyss": "12-1",
       "precious_chest_number": 611,
-      "luxurious_chest_number": 229,
-      "exquisite_chest_number": 2025,
-      "common_chest_number": 2607,
+      "luxurious_chest_number": 231,
+      "exquisite_chest_number": 2027,
+      "common_chest_number": 2609,
       "electroculus_number": 181,
       "magic_chest_number": 225,
       "dendroculus_number": 271,
       "hydroculus_number": 164,
       "pyroculus_number": 22,
       "field_ext_map": {
-        "geoculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "avatar_number": {
-          "link": "",
-          "backup_link": ""
-        },
-        "domain_number": {
+        "exquisite_chest_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
@@ -40,19 +32,7 @@
           "link": "",
           "backup_link": ""
         },
-        "way_point_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "exquisite_chest_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "hard_challenge": {
-          "link": "",
-          "backup_link": ""
-        },
-        "magic_chest_number": {
+        "geoculus_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
@@ -60,7 +40,43 @@
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
+        "role_combat": {
+          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/m/home",
+          "backup_link": ""
+        },
+        "way_point_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "common_chest_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "avatar_number": {
+          "link": "",
+          "backup_link": ""
+        },
+        "magic_chest_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "iceculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694,833&center=-6637.50,-7841.50&zoom=-2.00",
+          "backup_link": ""
+        },
+        "hydroculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "anemoculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
         "precious_chest_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "domain_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
@@ -72,23 +88,11 @@
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
-        "electroculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
         "pyroculus_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_id=2&utm_medium=tool&utm_source=hoyolab&bbs_theme=light&bbs_theme_device=1#/map/2?shown_types=493,626&center=4222.00,-8599.00&zoom=-1.00",
           "backup_link": ""
         },
-        "role_combat": {
-          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/m/home",
-          "backup_link": ""
-        },
-        "iceculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694,833&center=-6637.50,-7841.50&zoom=-2.00",
-          "backup_link": ""
-        },
-        "anemoculus_number": {
+        "electroculus_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
@@ -96,22 +100,18 @@
           "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/pc/home",
           "backup_link": ""
         },
-        "hydroculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "common_chest_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+        "hard_challenge": {
+          "link": "",
           "backup_link": ""
         }
       },
       "role_combat": {
         "is_unlock": true,
-        "max_round_id": 8,
-        "has_data": true,
-        "has_detail_data": true,
+        "max_round_id": 0,
+        "has_data": false,
+        "has_detail_data": false,
         "tarot_finished_cnt": 0,
-        "difficulty_id": 3
+        "difficulty_id": 0
       },
       "full_fetter_avatar_num": 39,
       "hard_challenge": {
@@ -120,7 +120,7 @@
         "has_data": true,
         "is_unlock": true
       },
-      "moonoculus_number": 30,
+      "moonoculus_number": 33,
       "iceculus_number": 76
     },
     "banner": "https://upload-os-bbs.hoyolab.com/game_record/game_record_ys_background.png",
@@ -129,7 +129,7 @@
   "world_explorations": [
     {
       "level": 0,
-      "exploration_percentage": 260,
+      "exploration_percentage": 270,
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterIcon_Snezhnaya.png",
       "name": "Snezhnaya",
       "type": "Reputation",
@@ -197,7 +197,7 @@
         },
         {
           "name": "Lăng Mộ Bạch Dương Tuyết",
-          "exploration_percentage": 676
+          "exploration_percentage": 785
         },
         {
           "name": "Novokitezhgrad",
@@ -284,7 +284,7 @@
           "name": "Sương Nguyệt Phường",
           "level": 0,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_NordkaleiCamp.png",
-          "open_state": "OfferingOpenStateLocked"
+          "open_state": "OfferingOpenStateUnlocked"
         },
         {
           "name": "Khu Vườn Ma Nữ",
@@ -335,7 +335,7 @@
         },
         {
           "name": "Đảo Hiisi",
-          "exploration_percentage": 242
+          "exploration_percentage": 286
         },
         {
           "name": "Trạm Gác Biển Hư Không",
@@ -401,7 +401,7 @@
     },
     {
       "level": 0,
-      "exploration_percentage": 40,
+      "exploration_percentage": 50,
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterIcon_Nata.png",
       "name": "Natlan",
       "type": "Reputation",
@@ -423,7 +423,7 @@
       "area_exploration_list": [
         {
           "name": "Thung Lũng Tequemecan",
-          "exploration_percentage": 143
+          "exploration_percentage": 166
         },
         {
           "name": "Lòng Chảo Vạn Hỏa",
@@ -435,7 +435,7 @@
         },
         {
           "name": "Núi Coatepec",
-          "exploration_percentage": 39
+          "exploration_percentage": 92
         },
         {
           "name": "Dãy Tezcatepetonco",
@@ -1254,7 +1254,7 @@
       "level": 10,
       "visit_num": 25,
       "comfort_num": 26840,
-      "item_num": 2396,
+      "item_num": 2397,
       "name": "Động La Phù",
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/home/UI_HomeworldModule_2_Pic.png",
       "comfort_level_name": "Cung Vàng Điện Ngọc",
@@ -1264,7 +1264,7 @@
       "level": 10,
       "visit_num": 25,
       "comfort_num": 26840,
-      "item_num": 2396,
+      "item_num": 2397,
       "name": "Đỉnh Thúy Đại",
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/home/UI_HomeworldModule_1_Pic.png",
       "comfort_level_name": "Cung Vàng Điện Ngọc",
@@ -1274,7 +1274,7 @@
       "level": 10,
       "visit_num": 25,
       "comfort_num": 26840,
-      "item_num": 2396,
+      "item_num": 2397,
       "name": "Đảo Thanh Quỳnh",
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/home/UI_HomeworldModule_3_Pic.png",
       "comfort_level_name": "Cung Vàng Điện Ngọc",
@@ -1284,7 +1284,7 @@
       "level": 10,
       "visit_num": 25,
       "comfort_num": 26840,
-      "item_num": 2396,
+      "item_num": 2397,
       "name": "Hội Khởi Đình",
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/home/UI_HomeworldModule_4_Pic.png",
       "comfort_level_name": "Cung Vàng Điện Ngọc",
@@ -1294,7 +1294,7 @@
       "level": 10,
       "visit_num": 25,
       "comfort_num": 26840,
-      "item_num": 2396,
+      "item_num": 2397,
       "name": "Khu Rừng Ngát Hương",
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/home/UI_HomeworldModule_5_Pic.png",
       "comfort_level_name": "Cung Vàng Điện Ngọc",
@@ -1304,7 +1304,7 @@
       "level": 10,
       "visit_num": 25,
       "comfort_num": 26840,
-      "item_num": 2396,
+      "item_num": 2397,
       "name": "Đảo Xoáy",
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/home/UI_HomeworldModule_6_Pic.png",
       "comfort_level_name": "Cung Vàng Điện Ngọc",
@@ -1462,11 +1462,11 @@
       "total_win_times": 13,
       "most_played": [
         {
-          "name": "Yae Miko",
+          "name": "Neuvillette",
           "value": 13
         },
         {
-          "name": "Neuvillette",
+          "name": "Yae Miko",
           "value": 13
         },
         {
@@ -1474,7 +1474,7 @@
           "value": 13
         },
         {
-          "name": "Raiden Shogun",
+          "name": "Nahida",
           "value": 9
         }
       ],
@@ -2177,11 +2177,11 @@
   },
   "imaginarium_theater": {
     "is_unlock": true,
-    "max_round_id": 8,
-    "has_data": true,
-    "has_detail_data": true,
+    "max_round_id": 0,
+    "has_data": false,
+    "has_detail_data": false,
     "tarot_finished_cnt": 0,
-    "difficulty_id": 3
+    "difficulty_id": 0
   },
   "characters_count": 74,
   "characters": [
@@ -3904,10 +3904,10 @@
       "friendship": 2,
       "talents": [
         "Lời Mời Độc Diễn: 4",
-        "Salon Cô Độc: 9",
+        "Salon Cô Độc: 10",
         "Chúng Dân Reo Hò: 9"
       ],
-      "talent_levels": "4/9/9",
+      "talent_levels": "4/10/9",
       "weapon": {
         "name": "Răng Nanh Rỉ Sét",
         "rarity": 4,
@@ -5370,9 +5370,9 @@
       "talents": [
         "Phản Ứng Dây Chuyền: 8",
         "Quy Luật - Dò Tìm Biến Số: 8",
-        "Phân Tích - Nguyên Lý Biến Đổi: 7"
+        "Phân Tích - Nguyên Lý Biến Đổi: 8"
       ],
-      "talent_levels": "8/8/7",
+      "talent_levels": "8/8/8",
       "weapon": {
         "name": "Sắc Lệnh Tinh Tú",
         "rarity": 5,

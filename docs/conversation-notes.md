@@ -1,10 +1,16 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **30/11/2026 (`09:12`)** & lịch sử roll mới nhất (**151** lượt, Version **7.2**, **74 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **01/12/2026 (`10:13`)** & lịch sử roll mới nhất (**151** lượt, Version **7.2**, **74 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25–30/11/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–01/12/2026
+
+- **Cập nhật sáng `01/12 10:13` (`Furina 4/10/9 · Mitya 8/8/8 · Snezhnaya 27% · Natlan 5% · Nhà Hát sang mùa 12`):**
+  - `Furina`: **✓ Vương miện E `Salon Cô Độc` (`9 → 10`)**, nâng tổng thiên phú lên **`4/10/9`** (`37,415 HP · 59.2/185.2 · 157.6% ER · Răng Nanh R5`). Còn vương miện **Q `9 → 10`** & bộ `4pc Đoàn Kịch`.
+  - `Mitya`: **✓ Nâng Nộ Q `7 → 8`**, tổng thiên phú lên **`8/8/8`** (`Lv.90 C0 · Trấn 90 · 675 EM · 74.6/238.7 · 1,368 ATK`).
+  - **Thám hiểm & Tài khoản (`01/12`):** Snezhnaya **`26% → 27%`**, Natlan **`4% → 5%`**, Thần đồng Nod-Krai (`moonoculus`) **`30 → 33`** (`+3`), Điểm dịch chuyển **`562 → 563`** (`+1`), Bí cảnh **`66 → 67`** (`+1`), Rương **`+2` Siêu Cấp (`229 → 231`) / `+2` Cao Cấp (`2,025 → 2,027`) / `+2` Thường (`2,607 → 2,609`)**, Ngày hoạt động **`1,317 → 1,318`** (`+1`).
+  - **Endgame (`01/12`):** Nhà Hát Giả Tưởng đã sang **mùa mới tháng 12 (`01/12`)** nên Battle Chronicle reset về `Màn 0` (`difficulty_id: 0`, `has_data: false`). La Hoàn giữ nguyên **`12-1 (28★)`**, Ảo Cảnh giữ nguyên **`Độ khó III · 191s`** (`2026.11.11–2026.12.15`).
 
 - **Cập nhật sáng `30/11 09:12` (`Furina 59.2/185.2 · Yae 75.1/209.4 · Neuvillette Ly Thủy 62.9/224.8 · Xianyun 161.5% ER · La Hoàn 12-1 · Nhà Hát Màn 8 · Snezhnaya 26%`):**
   - `Furina`: **✓ Đã tráo Lông Thiên Nham (`Thoma`)** — **`46.4% → 59.2% CR`** (**`71.2% CR` thực trên E**), **`180.6% → 185.2% CD`**, **`151.8% → 157.6% ER`** (`37,415 HP`).
