@@ -850,7 +850,7 @@ const MODES = {
     items: [
       { title: "Build Ngay (Vùng Mở)", sub: "Fontaine 64% · Inazuma 100%", note: "✓ Furina đã lên Lv.90 (4/10/9 · vương miện E10) · Farm bí cảnh Tội Lỗi (Thợ Săn + Đoàn Kịch) · Aino dừng ở Lv.80", status: "ok", members: ["Furina", "Neuvillette", "Chiori", "Nilou"] },
       { title: "Snezhnaya (27% · 76 Băng Đồng)", sub: "Lõi Tinh-Siêu Dẫn 7.2", note: "✓ Mitya 8/8/8 + Trấn 90 (675 EM · 74.6/238.7) · Yae 75/209 · Valeriy Lv.40 · Illuga Lv.20 C1", status: "warn", members: ["Mitya", "Yae Miko", "Valeriy", "Alyosha"] },
-      { title: "Mục Tiêu Roll Tiếp", sub: "Pity 5★: 10 (50/50) · Thường: 8 (Jean C3 @12)", note: "151 roll (26/11 ra Illuga C0 ở 301 · Jean C3 & Charlotte C3 ở 200) · Chờ Băng Thần Anastasya (7.3) · Xilonen · Odette", status: "ok", members: ["Furina", "Xilonen", "Odette", "Columbina"] },
+      { title: "Mục Tiêu Roll Tiếp", sub: "Pity 5★: 32 (50/50) · Thường: 15 (Jean C3 @12)", note: "180 roll (01/12 · +29 roll: Aino, Illuga, Ningguang, Vũ Tài ở 301 · Đại Kiếm Tây Phong ở 200) · Chờ Băng Thần Anastasya (7.3) · Xilonen · Odette · Columbina", status: "ok", members: ["Furina", "Xilonen", "Odette", "Columbina"] },
     ],
   },
 };
