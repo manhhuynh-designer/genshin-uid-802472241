@@ -1,10 +1,16 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **01/12/2026 (`18:18`)** & lịch sử roll mới nhất (**151** lượt, Version **7.2**, **74 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **02/12/2026 (`12:37`)** & lịch sử roll mới nhất (**180** lượt, Version **7.2**, **74 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–01/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–02/12/2026
+
+- **Cập nhật trưa `02/12 12:37` (`Snezhnaya 30% · 83 Băng Đồng · Xianyun Hảo cảm 10 · Cảnh báo tráo nhầm Furina ↔ Ningguang & Ayato`):**
+  - **Cảnh báo tráo nhầm TDV (`0 Nhựa` — nên đổi lại ngay):**
+    - `Furina ↔ Ningguang` tráo nhầm **Cát Thiên Nham**: `Furina` bị gắn **Cát ATK%** (`37,415 → 33,405 HP`, `185.2% → 167.4% CD`, `173.1% ER`), còn `Ningguang` bị gắn **Cát HP%** (`2,501 → 2,123 ATK`). Ngoài ra vòng đổi Hoa/Lông Thiên Nham làm `Candace` giữ Lông Crit `42.7 CV` (`12.8 CR / 17.1 CD`), `Layla` tụt `30,978 → 28,972 HP`.
+    - `Kamisato Ayato`: đổi Ly ST Thủy `Giác Đấu Sĩ` → `Giấc Mộng Thủy Tiên` (`62.5/152.1 → 66.4/159.1`), làm **mất hiệu ứng 4pc Giác Đấu (`3pc Giác Đấu`)**.
+  - **Thám hiểm & Tài khoản (`02/12`):** `Xianyun` lên **Hảo cảm 10** (`full_fetter: 39 → 40`), Snezhnaya **`27% → 30%`**, Băng Thần Đồng **`76 → 83`** (`+7`), Điểm dịch chuyển **`563 → 569`** (`+6`), Thành tựu **`1,153 → 1,158`** (`+5`), Rương **`+2` Siêu Cấp / `+6` Hiếm / `+2` Kỳ Dị / `+8` Cao Cấp / `+8` Thường**. La Hoàn (`12-1 · 28★`), Nhà Hát Kỳ 30 (`Màn 0`) & Ảo Cảnh (`III · 191s`) giữ nguyên.
 
 - **Cập nhật tối `01/12 18:18` (`Navia 75.3% CR · Xianyun 3,149 ATK · Chiori Ly Nham +20 · Nilou Bến Tàu Lv.70`):**
   - `Navia`: **✓ Đã đổi sang Nón CR% (`Mặt Nạ Huyền Thạch` `Phiến Đá`) + Ly ST Nham (`Ma Nữ`)** trên `2pc Phiến Đá + 2pc Giác Đấu` — **CR tăng `56.7% → 75.3%`** (`153.7% CD · 1,989 ATK · 142.7% ER · 6/10/10`), hết hụt crit E ở La Hoàn & Nhà Hát!
