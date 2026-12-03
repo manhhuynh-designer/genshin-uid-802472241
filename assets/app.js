@@ -18,7 +18,7 @@ const SET_META = {
   hp2: { name: "2pc Thiên Nham + 2pc Vầng Sáng (HP%)", short: "2+2 HP%", where: "Tráp Thánh Thiên Nham / Bí cảnh Sumeru", icon: "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/e52f0d8928f3982864ecc8ea13165ebf.png" },
 };
 
-// Unified per-character action dossier (synced with crawl 02/12/2026 12:37 — Snezhnaya 30% · 83 Băng Đồng · Xianyun Fetter 10 · Furina ↔ Ningguang tráo nhầm Cát)
+// Unified per-character action dossier (synced with crawl 03/12/2026 10:00 — Snezhnaya 40% · 104 Băng Đồng · Illuga C2 · Furina ↔ Ningguang tráo nhầm Cát)
 const ACTIONS = [
   // Bucket 1: Do now in-game (0 Resin or quick swap / artifact mainstat fix)
   { id: "a_ning", bucket: "now", tag: "0 Nhựa", shortFix: "Trả Cát HP% → Furina · Lấy lại Cát ATK% & Ly Nham +20", name: "Ningguang", swapFrom: "Furina", swapNote: "Đang cầm nhầm Cát HP% của Furina (ATK tụt 2,501 → 2,123) · Giữ Quyển Thiên Không R2", fixTitle: "Tráo lại Cát ATK% ↔ Cát HP% (Furina) · Nâng Ly Nham +20 & Nón CR%", fixSub: "CR đang 10.4% / 163.5% CD · Trả Cát HP% cho Furina trước khi đi Nhà Hát Kỳ 30", setKey: null },
@@ -273,10 +273,10 @@ const CHAR_GUIDES = {
   },
   Illuga: {
     mainStats: "Cát ER%/EM · Ly EM · Nón EM",
-    targets: "4★ Nham Nod-Krai (mới Lv.1 C0) · Mục tiêu khi build: ≥180% ER · Full EM · Tai Ương / Tây Phong",
+    targets: "4★ Nham Nod-Krai (Lv.20 C2) · Mục tiêu khi build: ≥180% ER · Full EM · Tai Ương / Tây Phong",
     steps: [
       "Hỗ trợ Nguyệt-Kết Tinh (Lunar-Crystallize) từ Nod-Krai: buff E/Q cộng sát thương phẳng cho đội Nham-Thủy theo Tinh Thông Nguyên Tố (EM).",
-      "Đang Lv.1 C0 — ưu tiên giữ nhựa cho Fontaine & Mitya + Yae trước; chưa cần nâng vội.",
+      "Đang Lv.20 C2 — ưu tiên giữ nhựa cho Fontaine & Mitya + Yae trước; chưa cần nâng vội (Nhà Hát Kỳ 30 dùng thẻ Dùng Thử).",
       "Về sau có thể ghép với Navia + Aino (+ Zhongli/Columbina) để mở Nguyệt Triệu cấp 2 và kích bộ 4pc Khúc Ca Trăng Lụa.",
     ],
   },
@@ -849,7 +849,7 @@ const MODES = {
     label: "Meta 7.2",
     items: [
       { title: "Build Ngay (Vùng Mở)", sub: "Fontaine 64% · Inazuma 100%", note: "✓ Furina đã lên Lv.90 (4/10/9 · vương miện E10) · Farm bí cảnh Tội Lỗi (Thợ Săn + Đoàn Kịch) · Aino dừng ở Lv.80", status: "ok", members: ["Furina", "Neuvillette", "Chiori", "Nilou"] },
-      { title: "Snezhnaya (30% · 83 Băng Đồng)", sub: "Lõi Tinh-Siêu Dẫn 7.2", note: "✓ Mitya 8/8/8 + Trấn 90 (675 EM · 74.6/238.7) · Yae 75/209 · Valeriy Lv.40 · Illuga Lv.20 C1", status: "warn", members: ["Mitya", "Yae Miko", "Valeriy", "Alyosha"] },
+      { title: "Snezhnaya (40% · 104 Băng Đồng)", sub: "Lõi Tinh-Siêu Dẫn 7.2", note: "✓ Mitya 8/8/8 + Trấn 90 (675 EM · 74.6/238.7) · Yae 75/209 · Valeriy Lv.40 · Illuga Lv.20 C2", status: "warn", members: ["Mitya", "Yae Miko", "Valeriy", "Alyosha"] },
       { title: "Mục Tiêu Roll Tiếp", sub: "Pity 5★: 32 (50/50) · Thường: 15 (Jean C3 @12)", note: "180 roll (01/12 · +29 roll: Aino, Illuga, Ningguang, Vũ Tài ở 301 · Đại Kiếm Tây Phong ở 200) · Chờ Băng Thần Anastasya (7.3) · Xilonen · Odette · Columbina", status: "ok", members: ["Furina", "Xilonen", "Odette", "Columbina"] },
     ],
   },

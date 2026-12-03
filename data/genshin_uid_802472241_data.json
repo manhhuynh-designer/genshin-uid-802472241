@@ -1,50 +1,30 @@
 {
-  "crawled_at": "2026-12-02T12:37:55.003181+07:00",
+  "crawled_at": "2026-12-03T10:00:57.756947+07:00",
   "account": {
     "uid": "802472241",
     "nickname": "Mahyh",
     "adventure_rank": 60,
     "server": "Asia Server (os_asia)",
     "stats": {
-      "active_day_number": 1319,
-      "achievement_number": 1158,
+      "active_day_number": 1320,
+      "achievement_number": 1166,
       "anemoculus_number": 66,
       "geoculus_number": 131,
       "avatar_number": 74,
-      "way_point_number": 569,
-      "domain_number": 67,
+      "way_point_number": 585,
+      "domain_number": 68,
       "spiral_abyss": "12-1",
-      "precious_chest_number": 617,
-      "luxurious_chest_number": 233,
-      "exquisite_chest_number": 2035,
-      "common_chest_number": 2617,
+      "precious_chest_number": 628,
+      "luxurious_chest_number": 236,
+      "exquisite_chest_number": 2054,
+      "common_chest_number": 2634,
       "electroculus_number": 181,
-      "magic_chest_number": 227,
+      "magic_chest_number": 230,
       "dendroculus_number": 271,
       "hydroculus_number": 164,
       "pyroculus_number": 22,
       "field_ext_map": {
-        "precious_chest_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "geoculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "domain_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "dendroculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "role_combat": {
-          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/m/home",
-          "backup_link": ""
-        },
-        "anemoculus_number": {
+        "common_chest_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
@@ -52,31 +32,23 @@
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
-        "hydroculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+        "moonoculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694&center=-242.00,-10089.00&zoom=-2.00",
           "backup_link": ""
         },
-        "role_combat_pc": {
-          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/pc/home",
+        "anemoculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
         "hard_challenge": {
           "link": "",
           "backup_link": ""
         },
-        "common_chest_number": {
+        "way_point_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
-        "spiral_abyss": {
-          "link": "",
-          "backup_link": ""
-        },
-        "moonoculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694&center=-242.00,-10089.00&zoom=-2.00",
-          "backup_link": ""
-        },
-        "exquisite_chest_number": {
+        "domain_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
@@ -84,15 +56,23 @@
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_id=2&utm_medium=tool&utm_source=hoyolab&bbs_theme=light&bbs_theme_device=1#/map/2?shown_types=493,626&center=4222.00,-8599.00&zoom=-1.00",
           "backup_link": ""
         },
-        "iceculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694,833&center=-6637.50,-7841.50&zoom=-2.00",
-          "backup_link": ""
-        },
-        "way_point_number": {
+        "electroculus_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
-        "magic_chest_number": {
+        "exquisite_chest_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "role_combat": {
+          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/m/home",
+          "backup_link": ""
+        },
+        "geoculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "hydroculus_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
@@ -100,8 +80,28 @@
           "link": "",
           "backup_link": ""
         },
-        "electroculus_number": {
+        "spiral_abyss": {
+          "link": "",
+          "backup_link": ""
+        },
+        "iceculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694,833&center=-6637.50,-7841.50&zoom=-2.00",
+          "backup_link": ""
+        },
+        "precious_chest_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "magic_chest_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "dendroculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "role_combat_pc": {
+          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/pc/home",
           "backup_link": ""
         }
       },
@@ -121,7 +121,7 @@
         "is_unlock": true
       },
       "moonoculus_number": 33,
-      "iceculus_number": 83
+      "iceculus_number": 104
     },
     "banner": "https://upload-os-bbs.hoyolab.com/game_record/game_record_ys_background.png",
     "logo": "https://fastcdn.hoyoverse.com/static-resource-v2/2024/04/12/b700cce2ac4c68a520b15cafa86a03f0_2812765778371293568.png"
@@ -129,14 +129,14 @@
   "world_explorations": [
     {
       "level": 0,
-      "exploration_percentage": 300,
+      "exploration_percentage": 400,
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterIcon_Snezhnaya.png",
       "name": "Snezhnaya",
       "type": "Reputation",
       "offerings": [
         {
           "name": "Thiết Bị Phân Tích Ảnh Vực",
-          "level": 2,
+          "level": 3,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_SnezhnayaYingYu.png",
           "open_state": "OfferingOpenStateUnlocked"
         },
@@ -185,7 +185,7 @@
         },
         {
           "name": "Vùng Đất Băng Vĩnh Cửu",
-          "exploration_percentage": 276
+          "exploration_percentage": 293
         },
         {
           "name": "Đỉnh Băng Giá",
@@ -201,11 +201,11 @@
         },
         {
           "name": "Novokitezhgrad",
-          "exploration_percentage": 475
+          "exploration_percentage": 501
         },
         {
           "name": "Đỉnh Sải Cánh",
-          "exploration_percentage": 220
+          "exploration_percentage": 660
         }
       ],
       "boss_list": [
@@ -235,7 +235,7 @@
     },
     {
       "level": 0,
-      "exploration_percentage": 8,
+      "exploration_percentage": 50,
       "icon": "",
       "name": "Núi Gió Lặng",
       "type": "TypeUnknow",
@@ -1462,15 +1462,15 @@
       "total_win_times": 13,
       "most_played": [
         {
+          "name": "Yae Miko",
+          "value": 13
+        },
+        {
           "name": "Zhongli",
           "value": 13
         },
         {
           "name": "Neuvillette",
-          "value": 13
-        },
-        {
-          "name": "Yae Miko",
           "value": 13
         },
         {
@@ -18090,7 +18090,7 @@
       "rarity": 4,
       "rarity_raw": 4,
       "level": 20,
-      "constellation": 1,
+      "constellation": 2,
       "friendship": 1,
       "talents": [
         "Thương Thuật Lời Thề: 1",

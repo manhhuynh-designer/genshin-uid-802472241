@@ -1,10 +1,15 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **02/12/2026 (`12:37`)** & lịch sử roll mới nhất (**180** lượt, Version **7.2**, **74 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **03/12/2026 (`10:00`)** & lịch sử roll mới nhất (**180** lượt, Version **7.2**, **74 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–02/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–03/12/2026
+
+- **Cập nhật sáng `03/12 10:00` (`Snezhnaya 40% · 104 Băng Đồng · Illuga C2 · +53 Rương`):**
+  - `Illuga`: **Mở `C1 → C2`** (`Lv.20 C2`).
+  - **Thám hiểm & Tài khoản (`03/12`):** Snezhnaya **`30% → 40%`** (*Núi Gió Lặng* `0.8% → 5.0%`), Băng Thần Đồng **`83 → 104`** (`+21`), Điểm dịch chuyển **`569 → 585`** (`+16`), Bí cảnh **`67 → 68`** (`+1`), Thành tựu **`1,158 → 1,166`** (`+8`), Ngày hoạt động **`1,319 → 1,320`** (`+1`), Rương **`+3` Siêu Cấp / `+11` Hiếm / `+3` Kỳ Dị / `+19` Cao Cấp / `+17` Thường** (tổng `+53` rương).
+  - **Nhắc nhở TDV (`0 Nhựa` từ `02/12` vẫn còn hiệu lực):** `Furina ↔ Ningguang` vẫn đang tráo nhầm Cát HP%/ATK% (`Furina` `33,405 HP`) & `Kamisato Ayato` đang `3pc Giác Đấu`. La Hoàn (`12-1 · 28★`), Nhà Hát Kỳ 30 (`Màn 0`) & Ảo Cảnh (`III · 191s`) giữ nguyên.
 
 - **Cập nhật trưa `02/12 12:37` (`Snezhnaya 30% · 83 Băng Đồng · Xianyun Hảo cảm 10 · Cảnh báo tráo nhầm Furina ↔ Ningguang & Ayato`):**
   - **Cảnh báo tráo nhầm TDV (`0 Nhựa` — nên đổi lại ngay):**
