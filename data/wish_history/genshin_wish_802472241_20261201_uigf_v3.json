@@ -2,8 +2,8 @@
   "info": {
     "uid": "802472241",
     "lang": "vi-vn",
-    "export_timestamp": 1796101458,
-    "export_time": "2026-12-01 12:04:18",
+    "export_timestamp": 1796111187,
+    "export_time": "2026-12-01 14:46:27",
     "export_app": "genshin-wish-export",
     "export_app_version": "1.0.0",
     "uigf_version": "v3.0",
@@ -1989,6 +1989,127 @@
       "item_type": "Vũ Khí",
       "rank_type": "4",
       "id": "1795968360000076041"
+    },
+    {
+      "uigf_gacha_type": "301",
+      "gacha_type": "400",
+      "item_id": "",
+      "count": "1",
+      "time": "2026-12-01 12:57:15",
+      "name": "Nỏ Kéo",
+      "item_type": "Vũ Khí",
+      "rank_type": "3",
+      "id": "1796097960000343041"
+    },
+    {
+      "uigf_gacha_type": "301",
+      "gacha_type": "400",
+      "item_id": "",
+      "count": "1",
+      "time": "2026-12-01 12:57:15",
+      "name": "Hắc Anh Thương",
+      "item_type": "Vũ Khí",
+      "rank_type": "3",
+      "id": "1796097960000343141"
+    },
+    {
+      "uigf_gacha_type": "301",
+      "gacha_type": "400",
+      "item_id": "",
+      "count": "1",
+      "time": "2026-12-01 12:57:15",
+      "name": "Cung Lông Quạ",
+      "item_type": "Vũ Khí",
+      "rank_type": "3",
+      "id": "1796097960000343241"
+    },
+    {
+      "uigf_gacha_type": "301",
+      "gacha_type": "400",
+      "item_id": "",
+      "count": "1",
+      "time": "2026-12-01 12:57:15",
+      "name": "Thần Kiếm Lê Minh",
+      "item_type": "Vũ Khí",
+      "rank_type": "3",
+      "id": "1796097960000343341"
+    },
+    {
+      "uigf_gacha_type": "301",
+      "gacha_type": "400",
+      "item_id": "",
+      "count": "1",
+      "time": "2026-12-01 12:57:15",
+      "name": "Kiếm Huyết Rồng",
+      "item_type": "Vũ Khí",
+      "rank_type": "3",
+      "id": "1796097960000343441"
+    },
+    {
+      "uigf_gacha_type": "301",
+      "gacha_type": "400",
+      "item_id": "",
+      "count": "1",
+      "time": "2026-12-01 12:57:15",
+      "name": "Quả Cầu Ngọc",
+      "item_type": "Vũ Khí",
+      "rank_type": "3",
+      "id": "1796097960000343541"
+    },
+    {
+      "uigf_gacha_type": "301",
+      "gacha_type": "400",
+      "item_id": "",
+      "count": "1",
+      "time": "2026-12-01 12:57:15",
+      "name": "Ningguang",
+      "item_type": "Nhân Vật",
+      "rank_type": "4",
+      "id": "1796097960000343641"
+    },
+    {
+      "uigf_gacha_type": "301",
+      "gacha_type": "400",
+      "item_id": "",
+      "count": "1",
+      "time": "2026-12-01 12:57:15",
+      "name": "Tóm Tắt Ma Pháp",
+      "item_type": "Vũ Khí",
+      "rank_type": "3",
+      "id": "1796097960000343741"
+    },
+    {
+      "uigf_gacha_type": "301",
+      "gacha_type": "400",
+      "item_id": "",
+      "count": "1",
+      "time": "2026-12-01 12:57:15",
+      "name": "Tóm Tắt Ma Pháp",
+      "item_type": "Vũ Khí",
+      "rank_type": "3",
+      "id": "1796097960000343841"
+    },
+    {
+      "uigf_gacha_type": "301",
+      "gacha_type": "400",
+      "item_id": "",
+      "count": "1",
+      "time": "2026-12-01 12:57:15",
+      "name": "Nỏ Kéo",
+      "item_type": "Vũ Khí",
+      "rank_type": "3",
+      "id": "1796097960000343941"
+    },
+    {
+      "uigf_gacha_type": "200",
+      "gacha_type": "200",
+      "item_id": "",
+      "count": "1",
+      "time": "2026-12-01 12:58:34",
+      "name": "Kiếm Huyết Rồng",
+      "item_type": "Vũ Khí",
+      "rank_type": "3",
+      "id": "1796097960000350341"
     }
   ]
 }
