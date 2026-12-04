@@ -1,10 +1,16 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **03/12/2026 (`10:00`)** & lịch sử roll mới nhất (**180** lượt, Version **7.2**, **74 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **04/12/2026 (`09:39`)** & lịch sử roll mới nhất (**180** lượt, Version **7.2**, **74 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–03/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–04/12/2026
+
+- **Cập nhật sáng `04/12 09:39` (`Furina ✓ Cát HP% · Nhà Hát Kỳ 30 Màn 7 (Độ khó 4) · Snezhnaya 44% · NLH C5`):**
+  - `Furina ↔ Ningguang`: **✓ Đã tráo lại Cát** — Furina `33,405 → 40,538 HP` (`53.0/161.2`), Ningguang `2,123 → 2,501 ATK`. Còn bước 0 Nhựa: mượn Lông Thiên Nham của `Candace`.
+  - **Nhà Hát Kỳ 30:** đã chạy tới **Màn 7 · Độ khó 4**.
+  - `Nhà Lữ Hành (Băng)` **C4 → C5**, E `1 → 4`; `Dehya` Q `8 → 9`; `Kirara` **C0 → C1**; `Mitya` Hảo cảm `2 → 3`; `Alyosha` `Lv.1 → 20`.
+  - **Tài khoản:** Snezhnaya `40% → 44%`, Băng Thần Đồng `104 → 109`, Thành tựu `1,166 → 1,169`, Điểm dịch chuyển `585 → 586`, Rương `+3` Siêu Cấp / `+2` Hiếm / `+9` Cao Cấp / `+6` Thường. La Hoàn (`12-1 · 28★`) & Ảo Cảnh giữ nguyên.
 
 - **Cập nhật sáng `03/12 10:00` (`Snezhnaya 40% · 104 Băng Đồng · Illuga C2 · +53 Rương`):**
   - `Illuga`: **Mở `C1 → C2`** (`Lv.20 C2`).
