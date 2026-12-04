@@ -929,7 +929,8 @@ let APP = {
   artLimit: 36,
   mode: "teams",
   theaterTier: "vis10", // vis10 | hard8
-  theaterTab: "pick",   // pick | draft | acts
+  theaterTab: "flow",   // flow | pick | draft | acts
+  theaterNode: null,    // null (auto) | 0 (pick) | 1..10 (act)
   theaterActFilter: "all", // all | boss | focus
   theaterPicked: loadTheaterPicked(),
   index: 0,
@@ -2722,6 +2723,47 @@ function renderTheaterAvatar(meta, cls = "th-ava") {
   return `<span class="${cls} th-ava-ghost" data-el="${esc(meta.el)}">${esc(meta.name.slice(0, 2).toUpperCase())}<small>${esc(elShort)}</small></span>`;
 }
 
+function getTheaterNodeBranches(tier, actNum, plan) {
+  const isVis10 = tier === "vis10";
+  const phaseIdx = isVis10
+    ? (actNum <= 3 ? 0 : actNum <= 6 ? 1 : 2)
+    : (actNum <= 3 ? 0 : actNum <= 6 ? 1 : 2);
+  const dp = (plan.draftPhases || [])[phaseIdx] || {};
+  const fb = (plan.flowerBudget || [])[phaseIdx] || {};
+  const buffS = (plan.buffPriority || [])[actNum >= 6 ? 1 : 0] || {};
+
+  const actFallbackVis10 = {
+    1: "Nếu tay mở đầu đã có đủ 6 Mở Màn → KHÔNG rút thêm thẻ trước M1; chọn phòng quái thường lấy nhiều Hoa.",
+    2: "Nếu thiếu Yoimiya hoặc Thoma → dùng tạm Yanfei / Dehya / Xiangling (tránh chạm Neuvillette, Arlecchino lượt 2, Navia).",
+    3: "Nếu thiếu Diluc cho Boss 3 → thế bằng Hu Tao hoặc Yoimiya + Furina Pneuma tắt trường lực (vẫn giữ 1 lượt Furina cho M9!).",
+    4: "Nếu thiếu Ningguang/Noelle ở Thủ Trụ → chọn phòng quái đi bộ chậm, ưu tiên Mona E khiêu khích + Dehya/Yanfei câu hết giờ.",
+    5: "Nếu thiếu Ayato → thay bằng Mona / Hu Tao (giữ nguyên Neuvillette & Mavuika cho chặng M9–10).",
+    6: "Nếu thiếu Chiori hoặc Aino ở Boss 6 → bắt buộc giữ Navia + Zhongli (hoặc Noelle/Illuga) phá khiên Nham +200% kháng.",
+    7: "Nếu thiếu Hu Tao hoặc Yelan → dùng Diluc/Yanfei + Mona/Barbara (ưu tiên phòng thường ăn thêm Hoa Làm Mới trước Boss 8).",
+    8: "Nếu thiếu Chiori ở Boss 8 → thế bằng Zhongli hoặc Noelle phá khiên Nham; thiếu Kokomi → bắt buộc lấy Barbara hồi 100% HP giải Kén.",
+    9: "Nếu thiếu Dehya → thế bằng Thoma/Noelle/Illuga (chỉ tuyệt đối không đẩy quá 2 Thủy cùng Neuvillette + Furina).",
+    10: "Nếu thiếu Ayato ở Boss 10 → thay bằng Xingqiu/Yelan/Mona bất kỳ; chỉ cần giữ đủ Mavuika + Arlecchino + Bennett đốt Hỏa Lưu Lựu.",
+  };
+  const actFallbackHard8 = {
+    1: "100% dùng 4 thẻ Mở Màn — KHÔNG tiêu Sức Bền của Navia hay Furina ở M1.",
+    2: "Nếu thiếu Zhongli → thế bằng Dehya/Xiangling (vẫn giữ 2 Thủy Hu Tao + Xingqiu + Yelan).",
+    3: "Nếu thiếu Yelan ở Boss 3 → dùng Xingqiu/Barbara bù Thủy; Furina Trọng Kích Pneuma tắt trường lực cực nhanh.",
+    4: "Nếu thiếu Chiori ở Thủ Trụ → chọn phòng quái đánh chậm, ưu tiên Neuvillette xoay tia AOE + Xiangling.",
+    5: "Nếu thiếu Zhongli ở M5 → kẹp Dehya giảm sát thương cho Arlecchino (Arle không nhận Heal Nộ Bennett).",
+    6: "Nếu thiếu Illuga ở Boss 6 → bắt buộc có Navia + Chiori (hoặc Zhongli) bóc khiên Nham +200% kháng.",
+    7: "Nếu thiếu Dehya → thế bằng Chiori/Illuga/Zhongli miễn sao đội hình chỉ có đúng 2 Thủy (Neuv + Furina).",
+    8: "Nếu thiếu Dehya ở Boss 8 → dùng Xiangling/Bennett kích 2 Hỏa; quan trọng nhất vẫn là Navia + Trọng Kiếm Mavuika + Kokomi Heal 100%.",
+  };
+
+  return {
+    phaseLabel: dp.phase || fb.phase || `Màn ${actNum}`,
+    buy: fb.spend || dp.note || "Mua Sự Kiện Đồng Hành đúng hệ ưu tiên.",
+    skip: fb.skip || "Không mua Thẻ Bí Ẩn ngẫu nhiên; không xả lượt 2/2 của chủ lực Boss sau.",
+    buffTip: `${buffS.title || "Chúc Phúc Bốc Hơi / Kết Tinh"} (${buffS.tag || "Tier S"}) — ${dp.companionPriority || "Ưu tiên Đồng Hành"}`,
+    fallback: (isVis10 ? actFallbackVis10[actNum] : actFallbackHard8[actNum]) || "Dùng Làm Mới Thẻ hoặc Thẻ Bí Ẩn Đổi Nhân Vật nếu thiếu chủ lực.",
+  };
+}
+
 function renderTheaterView() {
   const tier = APP.theaterTier === "hard8" ? "hard8" : "vis10";
   const plan = THEATER_PLANS[tier] || THEATER_PLANS.vis10;
@@ -2770,11 +2812,12 @@ function renderTheaterView() {
     )
     .join("");
 
-  const activeTab = ["pick", "draft", "acts"].includes(APP.theaterTab) ? APP.theaterTab : "pick";
+  const activeTab = ["flow", "pick", "draft", "acts"].includes(APP.theaterTab) ? APP.theaterTab : "flow";
   const tabsHtml = [
-    { id: "pick", label: `Bước 1 · Pick ${plan.pickCount} NV Trước` },
-    { id: "draft", label: "Bước 2 · Chọn Thẻ & Pick Buff" },
-    { id: "acts", label: `Bước 3 · Lộ Trình ${plan.items.length} Màn` },
+    { id: "flow", label: "Sơ Đồ Nhánh Tương Tác" },
+    { id: "pick", label: `Pick ${plan.pickCount} NV` },
+    { id: "draft", label: "Buff & Ngân Sách Hoa" },
+    { id: "acts", label: `Tổng Quan ${plan.items.length} Màn` },
   ]
     .map(
       (t) =>
@@ -2784,7 +2827,187 @@ function renderTheaterView() {
 
   let bodyHtml = "";
 
-  if (activeTab === "pick") {
+  if (activeTab === "flow") {
+    const defaultNode = roundDone > 0 && roundDone < roundMax ? roundDone + 1 : 0;
+    const rawNode = APP.theaterNode === null || APP.theaterNode === undefined ? defaultNode : Number(APP.theaterNode);
+    const activeNode = Math.max(0, Math.min(roundMax, Number.isFinite(rawNode) ? rawNode : 0));
+
+    const railNodes = [
+      `<button class="th-flow-node is-prep ${activeNode === 0 ? "is-active" : ""} ${pickedInTier === uniquePickCount ? "is-done" : ""}" data-th-node="0">
+        <span class="th-fn-badge">BƯỚC 0</span>
+        <strong>Chuẩn bị</strong>
+        <small>${pickedInTier}/${uniquePickCount} NV</small>
+      </button>`,
+    ];
+    actsWithVigor.forEach((act) => {
+      const doneCls = act.actNum <= roundDone ? " is-done" : "";
+      const activeCls = activeNode === act.actNum ? " is-active" : "";
+      const typeCls = act.isBoss ? " is-boss" : act.isPillar ? " is-pillar" : "";
+      const tag = act.isBoss ? "BOSS" : act.isPillar ? "Thủ Trụ" : act.actNum <= roundDone ? "Đã qua" : "Thường";
+      railNodes.push(`<span class="th-flow-arrow" aria-hidden="true">→</span>`);
+      railNodes.push(
+        `<button class="th-flow-node${typeCls}${doneCls}${activeCls}" data-th-node="${act.actNum}">
+          <span class="th-fn-badge">M${act.actNum}</span>
+          <strong>${esc(tag)}</strong>
+          <small>${esc(act.members[0])}</small>
+        </button>`
+      );
+    });
+
+    let stageHtml = "";
+    if (activeNode === 0) {
+      const openingGroup = plan.groups[0] || { label: "6 Mở Màn", members: [] };
+      const reserveMembers = plan.groups.slice(1).flatMap((g) => g.members);
+      const renderNodeChips = (names) =>
+        names
+          .map((n) => {
+            const meta = getTheaterCharMeta(n, needGear);
+            const pickKey = `${tier}:${n}`;
+            const checked = Boolean(APP.theaterPicked[pickKey]);
+            return `
+              <div class="th-fn-pick-item ${checked ? "is-picked" : ""}" data-el="${esc(meta.el)}">
+                <input type="checkbox" data-th-pick="${esc(pickKey)}" ${checked ? "checked" : ""} />
+                ${renderTheaterAvatar(meta, "th-ava-xs")}
+                <span class="${meta.canOpen ? "is-clickable" : ""}"${meta.canOpen ? ` data-open-char="${esc(n)}"` : ""}>${esc(n)}</span>
+              </div>
+            `;
+          })
+          .join("");
+
+      stageHtml = `
+        <div class="th-flow-stage">
+          <div class="th-fs-head">
+            <div>
+              <span class="kpi-pill kpi-gold">NÚT 0 · TRƯỚC KHI BẤM BẮT ĐẦU</span>
+              <h3>Phân Nhánh Chọn Đúng ${plan.pickCount} Nhân Vật Tham Gia (${pickedInTier}/${uniquePickCount} đã tick)</h3>
+            </div>
+            <div class="th-fs-nav">
+              <button class="filter-pill active" data-th-node="1">Bắt đầu vào Màn 1 →</button>
+            </div>
+          </div>
+
+          <div class="th-flow-tree">
+            <div class="th-prep-branches">
+              <article class="th-prep-branch is-open">
+                <div class="th-pb-title">Nhánh 1 · ${esc(openingGroup.label)}</div>
+                <p class="th-pb-sub">Dùng luôn cho Màn 1 để không tiêu lượt nhân vật dự bị.</p>
+                <div class="th-fn-pick-list">${renderNodeChips(openingGroup.members)}</div>
+              </article>
+              <article class="th-prep-branch is-reserve">
+                <div class="th-pb-title">Nhánh 2 · Hàng Chờ &amp; Mượn Bạn (${reserveMembers.length} NV)</div>
+                <p class="th-pb-sub">Rút qua Sự Kiện Đồng Hành ở Màn 1–9. Lưu ý mượn đúng <strong>Mavuika</strong>.</p>
+                <div class="th-fn-pick-list">${renderNodeChips(reserveMembers)}</div>
+              </article>
+              <article class="th-prep-branch is-skip">
+                <div class="th-pb-title">Nhánh 3 · ${plan.extraIsBonus ? "Thưởng Thêm (Nếu Mở Ô)" : "Bỏ Ngoài Tránh Loãng Thẻ"}</div>
+                <p class="th-pb-sub">${esc(plan.extraLabel)}</p>
+                <div class="th-extra-grid">
+                  ${(plan.extraMembers || [])
+                    .map((n) => {
+                      const meta = getTheaterCharMeta(n, needGear);
+                      return `<span class="th-mini-char">${renderTheaterAvatar(meta, "th-ava-xs")}<span>${esc(n)}</span></span>`;
+                    })
+                    .join("")}
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      `;
+    } else {
+      const act = actsWithVigor[activeNode - 1];
+      const br = getTheaterNodeBranches(tier, act.actNum, plan);
+      const badgeText = act.isBoss ? "BOSS CỘT MỐC" : act.isPillar ? "THỦ TRỤ ĐỊA MẠCH" : act.actNum <= roundDone ? "ĐÃ VƯỢT QUA" : "MÀN THƯỜNG / TINH ANH";
+      const badgeCls = act.isBoss ? "kpi-bad" : act.isPillar ? "kpi-warn" : act.actNum <= roundDone ? "kpi-ok" : "kpi-gold";
+
+      const membersHtml = act.members
+        .map((m) => {
+          const meta = getTheaterCharMeta(m.name, needGear);
+          const openAttr = meta.canOpen ? ` data-open-char="${esc(m.name)}"` : "";
+          return `
+            <div class="th-act-member ${m.isFinal ? "is-spent" : ""}${meta.canOpen ? " is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
+              ${renderTheaterAvatar(meta, "th-ava-sm")}
+              <div class="th-act-mem-body">
+                <div class="th-act-mem-top">
+                  <strong>${esc(m.name)}</strong>
+                  <span class="th-vigor ${m.isFinal ? "is-final" : ""}">${m.isFinal ? "Xả 2/2" : "Lượt 1/2"}</span>
+                </div>
+                <div class="th-act-mem-role">${esc(meta.role)}</div>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+
+      const prevBtn = `<button class="filter-pill" data-th-node="${act.actNum - 1}">${act.actNum === 1 ? "← Về Chuẩn bị" : `← Màn ${act.actNum - 1}`}</button>`;
+      const nextBtn =
+        act.actNum < roundMax
+          ? `<button class="filter-pill active" data-th-node="${act.actNum + 1}">Sang Màn ${act.actNum + 1} →</button>`
+          : `<span class="kpi-pill kpi-ok">Chốt sổ ${roundMax}/${roundMax} ★</span>`;
+
+      stageHtml = `
+        <div class="th-flow-stage ${act.isBoss ? "is-boss" : ""}">
+          <div class="th-fs-head">
+            <div>
+              <div class="th-fs-badges">
+                <span class="kpi-pill ${badgeCls}">${esc(badgeText)}</span>
+                <span class="th-phase-badge">${esc(br.phaseLabel)}</span>
+              </div>
+              <h3>${esc(act.title)} — <em>${esc(act.sub)}</em></h3>
+            </div>
+            <div class="th-fs-nav">${prevBtn}${nextBtn}</div>
+          </div>
+
+          <div class="th-flow-tree">
+            <div class="th-flow-step">
+              <div class="th-step-lbl"><span>1</span> Quyết định Sảnh (Rút thẻ &amp; Pick Buff trước khi vào phòng)</div>
+              <div class="th-branch-fork">
+                <div class="th-branch-card is-do">
+                  <div class="th-bc-head">✓ NÊN MUA / ƯU TIÊN PICK</div>
+                  <p>${esc(br.buy)}</p>
+                  <div class="th-bc-buff"><strong>Buff ưu tiên:</strong> ${esc(br.buffTip)}</div>
+                </div>
+                <div class="th-branch-card is-skip">
+                  <div class="th-bc-head">✕ TRÁNH / ĐỪNG BẤM NHẦM</div>
+                  <p>${esc(br.skip)}</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="th-flow-connector" aria-hidden="true"><span>↓ Kéo đủ người &amp; chốt Buff xong → Bấm vào phòng</span></div>
+
+            <div class="th-flow-step">
+              <div class="th-step-lbl"><span>2</span> Đội hình ra sân 4 NV &amp; Kiểm soát Sức Bền</div>
+              <div class="th-flow-squad-grid">${membersHtml}</div>
+              <div class="th-fallback-branch">
+                <strong>Nhánh dự phòng (Nếu RNG chưa ra đủ thẻ?):</strong> ${esc(br.fallback)}
+              </div>
+            </div>
+
+            <div class="th-flow-connector" aria-hidden="true"><span>↓ Vào chiến đấu</span></div>
+
+            <div class="th-flow-step">
+              <div class="th-step-lbl"><span>3</span> Thao tác xử lý cơ chế &amp; Rotation</div>
+              <div class="th-exec-box">
+                <p>${esc(act.note)}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    bodyHtml = `
+      <div class="th-flow-wrap">
+        <div class="th-flow-rail-head">
+          <span>Bấm vào từng nút Màn để xem nhánh quyết định &amp; phương án dự phòng</span>
+          ${roundDone > 0 && roundDone < roundMax ? `<span class="kpi-pill kpi-ok">Crawl đang ở Màn ${roundDone}/${roundMax} → tự mở sẵn Màn ${roundDone + 1}</span>` : ""}
+        </div>
+        <div class="th-flow-rail">${railNodes.join("")}</div>
+        ${stageHtml}
+      </div>
+    `;
+  } else if (activeTab === "pick") {
     const groupsHtml = plan.groups
       .map((g) => {
         const gPicked = g.members.filter((n) => APP.theaterPicked[`${tier}:${n}`]).length;
@@ -4628,6 +4851,7 @@ function render() {
     b.addEventListener("click", () => {
       APP.theaterTier = b.getAttribute("data-theater-tier");
       APP.theaterActFilter = "all";
+      APP.theaterNode = null;
       APP.index = 0;
       render();
     });
@@ -4635,7 +4859,15 @@ function render() {
 
   document.querySelectorAll("[data-th-tab]").forEach((b) => {
     b.addEventListener("click", () => {
-      APP.theaterTab = b.getAttribute("data-th-tab") || "pick";
+      APP.theaterTab = b.getAttribute("data-th-tab") || "flow";
+      render();
+    });
+  });
+
+  document.querySelectorAll("[data-th-node]").forEach((b) => {
+    b.addEventListener("click", () => {
+      const n = Number(b.getAttribute("data-th-node"));
+      APP.theaterNode = Number.isFinite(n) ? n : 0;
       render();
     });
   });
