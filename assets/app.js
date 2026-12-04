@@ -929,9 +929,7 @@ let APP = {
   artLimit: 36,
   mode: "teams",
   theaterTier: "vis10", // vis10 | hard8
-  theaterTab: "flow",   // flow | pick | draft | acts
   theaterNode: null,    // null (auto) | 0 (pick) | 1..10 (act)
-  theaterActFilter: "all", // all | boss | focus
   theaterPicked: loadTheaterPicked(),
   index: 0,
   powerTab: "chart",    // chart | matrix | vs
@@ -2775,22 +2773,20 @@ function renderTheaterView() {
   const allPickNames = plan.groups.flatMap((g) => g.members);
   const uniquePickCount = new Set(allPickNames).size;
   const pickedInTier = allPickNames.filter((n) => APP.theaterPicked[`${tier}:${n}`]).length;
-  const pickPct = Math.round((pickedInTier / Math.max(uniquePickCount, 1)) * 100);
   const gearIssues = allPickNames.filter((n) => !THEATER_SPECIAL[n]?.forceTrial && needGear.has(n));
 
-  // Precompute per-character act usage & cumulative vigor for every act
+  // Cumulative vigor (1/2 -> 2/2) & per-character act assignment
   const usageTotal = {};
   const actsWithVigor = plan.items.map((it, idx) => {
     const actNum = idx + 1;
     const isBoss = /BOSS/i.test(it.title);
     const isPillar = /Thủ Trụ/i.test(it.title);
-    const actType = isBoss ? "boss" : isPillar ? "pillar" : actNum >= (plan.focusFrom || 8) ? "elite" : "normal";
     const members = it.members.map((n) => {
       usageTotal[n] = (usageTotal[n] || 0) + 1;
       const used = usageTotal[n];
       return { name: n, used, isFinal: used >= 2 };
     });
-    return { ...it, actNum, isBoss, isPillar, actType, members };
+    return { ...it, actNum, isBoss, isPillar, members };
   });
 
   const charActsMap = {};
@@ -2812,500 +2808,170 @@ function renderTheaterView() {
     )
     .join("");
 
-  const activeTab = ["flow", "pick", "draft", "acts"].includes(APP.theaterTab) ? APP.theaterTab : "flow";
-  const tabsHtml = [
-    { id: "flow", label: "Sơ Đồ Nhánh Tương Tác" },
-    { id: "pick", label: `Pick ${plan.pickCount} NV` },
-    { id: "draft", label: "Buff & Ngân Sách Hoa" },
-    { id: "acts", label: `Tổng Quan ${plan.items.length} Màn` },
-  ]
-    .map(
-      (t) =>
-        `<button class="th-step-tab ${activeTab === t.id ? "active" : ""}" data-th-tab="${t.id}">${esc(t.label)}</button>`
-    )
-    .join("");
+  const defaultNode = roundDone > 0 && roundDone < roundMax ? roundDone + 1 : 0;
+  const rawNode = APP.theaterNode === null || APP.theaterNode === undefined ? defaultNode : Number(APP.theaterNode);
+  const activeNode = Math.max(0, Math.min(roundMax, Number.isFinite(rawNode) ? rawNode : 0));
 
-  let bodyHtml = "";
+  const railItems = [
+    `<button class="th-node is-prep ${activeNode === 0 ? "is-active" : ""} ${pickedInTier === uniquePickCount ? "is-done" : ""}" data-th-node="0">
+      <span>Pick</span>
+      <strong>${pickedInTier}/${uniquePickCount}</strong>
+    </button>`,
+  ];
+  actsWithVigor.forEach((act) => {
+    const doneCls = act.actNum <= roundDone ? " is-done" : "";
+    const activeCls = activeNode === act.actNum ? " is-active" : "";
+    const typeCls = act.isBoss ? " is-boss" : act.isPillar ? " is-pillar" : "";
+    const subTxt = act.isBoss ? "BOSS" : act.isPillar ? "Trụ" : `M${act.actNum}`;
+    railItems.push(`<span class="th-rail-sep" aria-hidden="true">→</span>`);
+    railItems.push(
+      `<button class="th-node${typeCls}${doneCls}${activeCls}" data-th-node="${act.actNum}" title="${esc(act.title)}">
+        <span>M${act.actNum}</span>
+        <strong>${esc(act.isBoss ? "★ Boss" : subTxt)}</strong>
+      </button>`
+    );
+  });
 
-  if (activeTab === "flow") {
-    const defaultNode = roundDone > 0 && roundDone < roundMax ? roundDone + 1 : 0;
-    const rawNode = APP.theaterNode === null || APP.theaterNode === undefined ? defaultNode : Number(APP.theaterNode);
-    const activeNode = Math.max(0, Math.min(roundMax, Number.isFinite(rawNode) ? rawNode : 0));
-
-    const railNodes = [
-      `<button class="th-flow-node is-prep ${activeNode === 0 ? "is-active" : ""} ${pickedInTier === uniquePickCount ? "is-done" : ""}" data-th-node="0">
-        <span class="th-fn-badge">BƯỚC 0</span>
-        <strong>Chuẩn bị</strong>
-        <small>${pickedInTier}/${uniquePickCount} NV</small>
-      </button>`,
-    ];
-    actsWithVigor.forEach((act) => {
-      const doneCls = act.actNum <= roundDone ? " is-done" : "";
-      const activeCls = activeNode === act.actNum ? " is-active" : "";
-      const typeCls = act.isBoss ? " is-boss" : act.isPillar ? " is-pillar" : "";
-      const tag = act.isBoss ? "BOSS" : act.isPillar ? "Thủ Trụ" : act.actNum <= roundDone ? "Đã qua" : "Thường";
-      railNodes.push(`<span class="th-flow-arrow" aria-hidden="true">→</span>`);
-      railNodes.push(
-        `<button class="th-flow-node${typeCls}${doneCls}${activeCls}" data-th-node="${act.actNum}">
-          <span class="th-fn-badge">M${act.actNum}</span>
-          <strong>${esc(tag)}</strong>
-          <small>${esc(act.members[0])}</small>
-        </button>`
-      );
-    });
-
-    let stageHtml = "";
-    if (activeNode === 0) {
-      const openingGroup = plan.groups[0] || { label: "6 Mở Màn", members: [] };
-      const reserveMembers = plan.groups.slice(1).flatMap((g) => g.members);
-      const renderNodeChips = (names) =>
-        names
-          .map((n) => {
-            const meta = getTheaterCharMeta(n, needGear);
-            const pickKey = `${tier}:${n}`;
-            const checked = Boolean(APP.theaterPicked[pickKey]);
-            return `
-              <div class="th-fn-pick-item ${checked ? "is-picked" : ""}" data-el="${esc(meta.el)}">
-                <input type="checkbox" data-th-pick="${esc(pickKey)}" ${checked ? "checked" : ""} />
-                ${renderTheaterAvatar(meta, "th-ava-xs")}
-                <span class="${meta.canOpen ? "is-clickable" : ""}"${meta.canOpen ? ` data-open-char="${esc(n)}"` : ""}>${esc(n)}</span>
-              </div>
-            `;
-          })
-          .join("");
-
-      stageHtml = `
-        <div class="th-flow-stage">
-          <div class="th-fs-head">
-            <div>
-              <span class="kpi-pill kpi-gold">NÚT 0 · TRƯỚC KHI BẤM BẮT ĐẦU</span>
-              <h3>Phân Nhánh Chọn Đúng ${plan.pickCount} Nhân Vật Tham Gia (${pickedInTier}/${uniquePickCount} đã tick)</h3>
-            </div>
-            <div class="th-fs-nav">
-              <button class="filter-pill active" data-th-node="1">Bắt đầu vào Màn 1 →</button>
-            </div>
-          </div>
-
-          <div class="th-flow-tree">
-            <div class="th-prep-branches">
-              <article class="th-prep-branch is-open">
-                <div class="th-pb-title">Nhánh 1 · ${esc(openingGroup.label)}</div>
-                <p class="th-pb-sub">Dùng luôn cho Màn 1 để không tiêu lượt nhân vật dự bị.</p>
-                <div class="th-fn-pick-list">${renderNodeChips(openingGroup.members)}</div>
-              </article>
-              <article class="th-prep-branch is-reserve">
-                <div class="th-pb-title">Nhánh 2 · Hàng Chờ &amp; Mượn Bạn (${reserveMembers.length} NV)</div>
-                <p class="th-pb-sub">Rút qua Sự Kiện Đồng Hành ở Màn 1–9. Lưu ý mượn đúng <strong>Mavuika</strong>.</p>
-                <div class="th-fn-pick-list">${renderNodeChips(reserveMembers)}</div>
-              </article>
-              <article class="th-prep-branch is-skip">
-                <div class="th-pb-title">Nhánh 3 · ${plan.extraIsBonus ? "Thưởng Thêm (Nếu Mở Ô)" : "Bỏ Ngoài Tránh Loãng Thẻ"}</div>
-                <p class="th-pb-sub">${esc(plan.extraLabel)}</p>
-                <div class="th-extra-grid">
-                  ${(plan.extraMembers || [])
-                    .map((n) => {
-                      const meta = getTheaterCharMeta(n, needGear);
-                      return `<span class="th-mini-char">${renderTheaterAvatar(meta, "th-ava-xs")}<span>${esc(n)}</span></span>`;
-                    })
-                    .join("")}
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      `;
-    } else {
-      const act = actsWithVigor[activeNode - 1];
-      const br = getTheaterNodeBranches(tier, act.actNum, plan);
-      const badgeText = act.isBoss ? "BOSS CỘT MỐC" : act.isPillar ? "THỦ TRỤ ĐỊA MẠCH" : act.actNum <= roundDone ? "ĐÃ VƯỢT QUA" : "MÀN THƯỜNG / TINH ANH";
-      const badgeCls = act.isBoss ? "kpi-bad" : act.isPillar ? "kpi-warn" : act.actNum <= roundDone ? "kpi-ok" : "kpi-gold";
-
-      const membersHtml = act.members
-        .map((m) => {
-          const meta = getTheaterCharMeta(m.name, needGear);
-          const openAttr = meta.canOpen ? ` data-open-char="${esc(m.name)}"` : "";
-          return `
-            <div class="th-act-member ${m.isFinal ? "is-spent" : ""}${meta.canOpen ? " is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
-              ${renderTheaterAvatar(meta, "th-ava-sm")}
-              <div class="th-act-mem-body">
-                <div class="th-act-mem-top">
-                  <strong>${esc(m.name)}</strong>
-                  <span class="th-vigor ${m.isFinal ? "is-final" : ""}">${m.isFinal ? "Xả 2/2" : "Lượt 1/2"}</span>
-                </div>
-                <div class="th-act-mem-role">${esc(meta.role)}</div>
-              </div>
-            </div>
-          `;
-        })
-        .join("");
-
-      const prevBtn = `<button class="filter-pill" data-th-node="${act.actNum - 1}">${act.actNum === 1 ? "← Về Chuẩn bị" : `← Màn ${act.actNum - 1}`}</button>`;
-      const nextBtn =
-        act.actNum < roundMax
-          ? `<button class="filter-pill active" data-th-node="${act.actNum + 1}">Sang Màn ${act.actNum + 1} →</button>`
-          : `<span class="kpi-pill kpi-ok">Chốt sổ ${roundMax}/${roundMax} ★</span>`;
-
-      stageHtml = `
-        <div class="th-flow-stage ${act.isBoss ? "is-boss" : ""}">
-          <div class="th-fs-head">
-            <div>
-              <div class="th-fs-badges">
-                <span class="kpi-pill ${badgeCls}">${esc(badgeText)}</span>
-                <span class="th-phase-badge">${esc(br.phaseLabel)}</span>
-              </div>
-              <h3>${esc(act.title)} — <em>${esc(act.sub)}</em></h3>
-            </div>
-            <div class="th-fs-nav">${prevBtn}${nextBtn}</div>
-          </div>
-
-          <div class="th-flow-tree">
-            <div class="th-flow-step">
-              <div class="th-step-lbl"><span>1</span> Quyết định Sảnh (Rút thẻ &amp; Pick Buff trước khi vào phòng)</div>
-              <div class="th-branch-fork">
-                <div class="th-branch-card is-do">
-                  <div class="th-bc-head">✓ NÊN MUA / ƯU TIÊN PICK</div>
-                  <p>${esc(br.buy)}</p>
-                  <div class="th-bc-buff"><strong>Buff ưu tiên:</strong> ${esc(br.buffTip)}</div>
-                </div>
-                <div class="th-branch-card is-skip">
-                  <div class="th-bc-head">✕ TRÁNH / ĐỪNG BẤM NHẦM</div>
-                  <p>${esc(br.skip)}</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="th-flow-connector" aria-hidden="true"><span>↓ Kéo đủ người &amp; chốt Buff xong → Bấm vào phòng</span></div>
-
-            <div class="th-flow-step">
-              <div class="th-step-lbl"><span>2</span> Đội hình ra sân 4 NV &amp; Kiểm soát Sức Bền</div>
-              <div class="th-flow-squad-grid">${membersHtml}</div>
-              <div class="th-fallback-branch">
-                <strong>Nhánh dự phòng (Nếu RNG chưa ra đủ thẻ?):</strong> ${esc(br.fallback)}
-              </div>
-            </div>
-
-            <div class="th-flow-connector" aria-hidden="true"><span>↓ Vào chiến đấu</span></div>
-
-            <div class="th-flow-step">
-              <div class="th-step-lbl"><span>3</span> Thao tác xử lý cơ chế &amp; Rotation</div>
-              <div class="th-exec-box">
-                <p>${esc(act.note)}</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    bodyHtml = `
-      <div class="th-flow-wrap">
-        <div class="th-flow-rail-head">
-          <span>Bấm vào từng nút Màn để xem nhánh quyết định &amp; phương án dự phòng</span>
-          ${roundDone > 0 && roundDone < roundMax ? `<span class="kpi-pill kpi-ok">Crawl đang ở Màn ${roundDone}/${roundMax} → tự mở sẵn Màn ${roundDone + 1}</span>` : ""}
-        </div>
-        <div class="th-flow-rail">${railNodes.join("")}</div>
-        ${stageHtml}
-      </div>
-    `;
-  } else if (activeTab === "pick") {
+  let cardHtml = "";
+  if (activeNode === 0) {
     const groupsHtml = plan.groups
       .map((g) => {
         const gPicked = g.members.filter((n) => APP.theaterPicked[`${tier}:${n}`]).length;
-        const cardsHtml = g.members
+        const chips = g.members
           .map((n) => {
             const meta = getTheaterCharMeta(n, needGear);
             const pickKey = `${tier}:${n}`;
             const checked = Boolean(APP.theaterPicked[pickKey]);
-            const assignedActs = (charActsMap[n] || []).join(" · ") || "Dự bị xoay RNG";
+            const acts = (charActsMap[n] || []).join("·") || "Dự bị";
             const openAttr = meta.canOpen ? ` data-open-char="${esc(n)}"` : "";
-            const clickCls = meta.canOpen ? " is-clickable" : "";
             return `
-              <article class="th-pick-card ${checked ? "is-picked" : ""}${meta.gearWarn ? " has-warn" : ""}${clickCls}" data-el="${esc(meta.el)}"${openAttr}>
-                <label class="th-pick-check" title="Tick đã pick vào đội hình chờ">
-                  <input type="checkbox" data-th-pick="${esc(pickKey)}" ${checked ? "checked" : ""} />
-                </label>
-                <div class="th-pick-ava-wrap" data-el="${esc(meta.el)}">
-                  ${renderTheaterAvatar(meta, "th-ava")}
-                </div>
-                <div class="th-pick-info">
-                  <div class="th-pick-top">
-                    <strong>${esc(n)}</strong>
-                    <span class="th-tag ${meta.sp ? "is-special" : ""}">${esc(meta.subTag)}</span>
-                  </div>
-                  <div class="th-pick-role">${esc(meta.role)}</div>
-                  <div class="th-pick-foot">
-                    <span class="th-act-chip">${esc(assignedActs)}</span>
-                    ${
-                      meta.gearWarn
-                        ? `<span class="kpi-pill kpi-warn">Thiếu đồ · Xem build</span>`
-                        : `<span class="kpi-pill kpi-ok">Sẵn sàng</span>`
-                    }
-                  </div>
-                </div>
-              </article>
+              <div class="th-pick-pill ${checked ? "is-picked" : ""}${meta.gearWarn ? " has-warn" : ""}" data-el="${esc(meta.el)}">
+                <input type="checkbox" data-th-pick="${esc(pickKey)}" ${checked ? "checked" : ""} />
+                ${renderTheaterAvatar(meta, "th-ava-xs")}
+                <span class="th-pp-name${meta.canOpen ? " is-clickable" : ""}"${openAttr}>${esc(n)}</span>
+                <small>${esc(meta.sp ? meta.sp.tag : acts)}</small>
+              </div>
             `;
           })
           .join("");
         return `
-          <section class="th-group-block">
-            <header class="th-group-head">
-              <h3>${esc(g.label)}</h3>
-              <span class="th-group-stat">${gPicked}/${g.members.length} đã tick</span>
-            </header>
-            <div class="th-pick-grid">${cardsHtml}</div>
-          </section>
+          <div class="th-pick-group">
+            <div class="th-pg-head"><span>${esc(g.label)}</span><strong>${gPicked}/${g.members.length}</strong></div>
+            <div class="th-pg-list">${chips}</div>
+          </div>
         `;
       })
       .join("");
 
-    const extraChipsHtml = (plan.extraMembers || [])
+    const extraChips = (plan.extraMembers || [])
       .map((n) => {
         const meta = getTheaterCharMeta(n, needGear);
-        const openAttr = meta.canOpen ? ` data-open-char="${esc(n)}"` : "";
-        return `
-          <div class="th-extra-chip ${meta.canOpen ? "is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
-            ${renderTheaterAvatar(meta, "th-ava-sm")}
-            <div>
-              <strong>${esc(n)}</strong>
-              <span>${esc(meta.role)}</span>
-            </div>
-          </div>
-        `;
+        return `<span class="th-extra-mini" data-el="${esc(meta.el)}">${renderTheaterAvatar(meta, "th-ava-xs")}<span>${esc(n)}</span></span>`;
       })
       .join("");
 
-    bodyHtml = `
-      <div class="th-pick-toolbar">
-        <div class="th-pick-progress">
-          <div class="th-pick-progress-meta">
-            <span>Checklist trước khi bấm Bắt Đầu</span>
-            <strong>${pickedInTier} / ${uniquePickCount} nhân vật (${pickPct}%)</strong>
-          </div>
-          <div class="th-bar"><i style="width:${pickPct}%"></i></div>
+    cardHtml = `
+      <div class="th-fc-head">
+        <div>
+          <div class="th-fc-kicker">BƯỚC CHUẨN BỊ · TRƯỚC KHI VÀO TRẬN</div>
+          <h3>Chọn đúng ${plan.pickCount} nhân vật vào đội (${pickedInTier}/${uniquePickCount} đã tick)</h3>
         </div>
-        <div class="th-pick-actions">
-          ${
-            gearIssues.length
-              ? `<span class="kpi-pill kpi-warn">Lưu ý: ${esc(gearIssues.join(", "))} cần kiểm tra đồ trước khi vào</span>`
-              : `<span class="kpi-pill kpi-ok">100% đội hình đã đủ đồ chiến đấu</span>`
-          }
-          <button class="filter-pill" data-th-pick-reset="${esc(tier)}">Reset tick ${esc(tier === "vis10" ? "26 NV" : "16 NV")}</button>
+        <div class="th-fc-actions">
+          ${gearIssues.length ? `<span class="kpi-pill kpi-warn">Thiếu đồ: ${esc(gearIssues.join(", "))}</span>` : `<span class="kpi-pill kpi-ok">100% đủ đồ</span>`}
+          <button class="filter-pill" data-th-pick-reset="${esc(tier)}">Reset</button>
+          <button class="filter-pill active" data-th-node="1">Vào Màn 1 →</button>
         </div>
       </div>
-      ${groupsHtml}
-      <section class="th-extra-panel ${plan.extraIsBonus ? "is-bonus" : "is-exclude"}">
-        <div class="th-extra-head">${esc(plan.extraLabel)}</div>
-        <div class="th-extra-grid">${extraChipsHtml}</div>
-      </section>
-    `;
-  } else if (activeTab === "draft") {
-    const phasesHtml = (plan.draftPhases || [])
-      .map((ph) => {
-        const chips = (ph.targetChars || [])
-          .map((n) => {
-            const meta = getTheaterCharMeta(n, needGear);
-            const openAttr = meta.canOpen ? ` data-open-char="${esc(n)}"` : "";
-            return `
-              <span class="th-mini-char ${meta.canOpen ? "is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
-                ${renderTheaterAvatar(meta, "th-ava-xs")}
-                <span>${esc(n)}</span>
-              </span>
-            `;
-          })
-          .join("");
-        return `
-          <article class="th-phase-card">
-            <div class="th-phase-top">
-              <span class="th-phase-badge">${esc(ph.phase)}</span>
-              <span class="kpi-pill kpi-gold">${esc(ph.companionPriority)}</span>
-            </div>
-            <h4>${esc(ph.goal)}</h4>
-            <p class="th-phase-note">${esc(ph.note)}</p>
-            <div class="th-phase-targets">${chips}</div>
-          </article>
-        `;
-      })
-      .join("");
-
-    const buffsHtml = (plan.buffPriority || [])
-      .map((b) => {
-        const tierCls = b.tier === "S" ? "kpi-gold" : b.tier === "A" ? "kpi-ok" : "kpi-warn";
-        return `
-          <article class="th-buff-card tier-${esc(b.tier)}">
-            <div class="th-buff-head">
-              <span class="th-tier-badge tier-${esc(b.tier)}">Tier ${esc(b.tier)}</span>
-              <span class="kpi-pill ${tierCls}">${esc(b.tag)}</span>
-            </div>
-            <h4>${esc(b.title)}</h4>
-            <div class="th-buff-sub">${esc(b.subtitle)}</div>
-            <p>${esc(b.note)}</p>
-          </article>
-        `;
-      })
-      .join("");
-
-    const budgetHtml = (plan.flowerBudget || [])
-      .map(
-        (fb) => `
-        <article class="th-budget-card">
-          <div class="th-budget-phase">${esc(fb.phase)} · ${esc(fb.title)}</div>
-          <div class="th-budget-row is-do"><strong>Nên mua:</strong> ${esc(fb.spend)}</div>
-          <div class="th-budget-row is-skip"><strong>Tránh:</strong> ${esc(fb.skip)}</div>
-        </article>
-      `
-      )
-      .join("");
-
-    const tipsHtml = (plan.flowerTips || []).map((t) => `<li>${esc(t)}</li>`).join("");
-
-    bodyHtml = `
-      <div class="th-strategy-grid">
-        <section class="th-strategy-col">
-          <div class="th-sec-head">
-            <h3>1. Chiến thuật chọn thẻ nhân vật theo giai đoạn</h3>
-            <span>Ưu tiên đúng tên cho Boss — tránh rút lệch</span>
-          </div>
-          <div class="th-phase-list">${phasesHtml}</div>
-          <div class="th-sec-head" style="margin-top:16px">
-            <h3>2. Chia ngân sách Hoa Ảo Kịch</h3>
-            <span>Tiêu Hoa đúng thời điểm</span>
-          </div>
-          <div class="th-budget-list">${budgetHtml}</div>
-        </section>
-        <section class="th-strategy-col">
-          <div class="th-sec-head">
-            <h3>3. Thứ tự ưu tiên Pick Buff (Chúc Phúc Huy Hoàng)</h3>
-            <span>S → A → B cho Thủy · Lôi · Nham</span>
-          </div>
-          <div class="th-buff-list">${buffsHtml}</div>
-          <div class="th-tips-box">
-            <h4>Mẹo xử lý RNG &amp; Quay Lại Màn</h4>
-            <ul>${tipsHtml}</ul>
-          </div>
-        </section>
+      <div class="th-pick-groups">${groupsHtml}</div>
+      <div class="th-pick-extra">
+        <span>${esc(plan.extraLabel)}</span>
+        <div class="th-extra-row">${extraChips}</div>
       </div>
     `;
   } else {
-    const actFilter = ["all", "boss", "focus"].includes(APP.theaterActFilter) ? APP.theaterActFilter : "all";
-    const filteredActs = actsWithVigor.filter((act) => {
-      if (actFilter === "boss") return act.isBoss;
-      if (actFilter === "focus") return act.actNum >= (plan.focusFrom || 8);
-      return true;
-    });
+    const act = actsWithVigor[activeNode - 1];
+    const br = getTheaterNodeBranches(tier, act.actNum, plan);
+    const badgeText = act.isBoss ? "BOSS" : act.isPillar ? "THỦ TRỤ" : act.actNum <= roundDone ? "ĐÃ QUA" : `MÀN ${act.actNum}`;
+    const badgeCls = act.isBoss ? "kpi-bad" : act.isPillar ? "kpi-warn" : act.actNum <= roundDone ? "kpi-ok" : "kpi-gold";
 
-    const actsHtml = filteredActs
-      .map((act) => {
-        const badgeText = act.isBoss
-          ? "BOSS CHỐT"
-          : act.isPillar
-          ? "THỦ TRỤ"
-          : act.actNum >= (plan.focusFrom || 8)
-          ? "TRỌNG TÂM"
-          : "MỞ ĐƯỜNG";
-        const badgeCls = act.isBoss ? "kpi-bad" : act.isPillar ? "kpi-warn" : act.actNum >= (plan.focusFrom || 8) ? "kpi-gold" : "kpi-ok";
-        const memsHtml = act.members
-          .map((m) => {
-            const meta = getTheaterCharMeta(m.name, needGear);
-            const openAttr = meta.canOpen ? ` data-open-char="${esc(m.name)}"` : "";
-            return `
-              <div class="th-act-member ${m.isFinal ? "is-spent" : ""}${meta.canOpen ? " is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
-                ${renderTheaterAvatar(meta, "th-ava-sm")}
-                <div class="th-act-mem-body">
-                  <div class="th-act-mem-top">
-                    <strong>${esc(m.name)}</strong>
-                    <span class="th-vigor ${m.isFinal ? "is-final" : ""}">${m.isFinal ? "Xả 2/2" : "Lượt 1/2"}</span>
-                  </div>
-                  <div class="th-act-mem-role">${esc(meta.role)}</div>
-                </div>
-              </div>
-            `;
-          })
-          .join("");
-
+    const membersHtml = act.members
+      .map((m) => {
+        const meta = getTheaterCharMeta(m.name, needGear);
+        const openAttr = meta.canOpen ? ` data-open-char="${esc(m.name)}"` : "";
         return `
-          <article class="th-act-card ${act.isBoss ? "is-boss" : ""}">
-            <div class="th-act-head">
-              <div class="th-act-title-wrap">
-                <span class="th-act-num">M${act.actNum}</span>
-                <div>
-                  <h4>${esc(act.title)}</h4>
-                  <div class="th-act-sub">${esc(act.sub)}</div>
-                </div>
-              </div>
-              <span class="kpi-pill ${badgeCls}">${esc(badgeText)}</span>
+          <div class="th-squad-row ${m.isFinal ? "is-spent" : ""}${meta.canOpen ? " is-clickable" : ""}" data-el="${esc(meta.el)}"${openAttr}>
+            ${renderTheaterAvatar(meta, "th-ava-sm")}
+            <div class="th-sr-info">
+              <strong>${esc(m.name)}</strong>
+              <span>${esc(meta.role)}</span>
             </div>
-            <div class="th-act-members">${memsHtml}</div>
-            <div class="th-act-note">${esc(act.note)}</div>
-          </article>
+            <span class="th-vigor ${m.isFinal ? "is-final" : ""}">${m.isFinal ? "Xả 2/2" : "Lượt 1/2"}</span>
+          </div>
         `;
       })
       .join("");
 
-    const filterBtnsHtml = [
-      { id: "all", label: `Tất cả (${actsWithVigor.length} Màn)` },
-      { id: "boss", label: `Chỉ Màn Boss (${actsWithVigor.filter((a) => a.isBoss).length})` },
-      { id: "focus", label: plan.focusLabel || "Màn Cuối" },
-    ]
-      .map(
-        (f) =>
-          `<button class="filter-pill ${actFilter === f.id ? "active" : ""}" data-th-act-filter="${f.id}">${esc(f.label)}</button>`
-      )
-      .join("");
+    const rulesHtml = THEATER_RULES.map((r) => `<span class="th-rule-tag">${esc(r)}</span>`).join("");
 
-    bodyHtml = `
-      <div class="th-acts-bar">
-        <div class="th-act-filters">${filterBtnsHtml}</div>
-        <div class="th-vigor-legend">
-          <span><i class="th-dot is-fresh"></i> Lượt 1/2 (còn giữ lại)</span>
-          <span><i class="th-dot is-final"></i> Xả 2/2 (hết Sức Bền sau màn này)</span>
+    cardHtml = `
+      <div class="th-fc-head">
+        <div>
+          <div class="th-fc-kicker">
+            <span class="kpi-pill ${badgeCls}">${esc(badgeText)}</span>
+            <span>${esc(br.phaseLabel)}</span>
+          </div>
+          <h3>${esc(act.title)} · <em>${esc(act.sub)}</em></h3>
+        </div>
+        <div class="th-fc-actions">
+          <button class="filter-pill" data-th-node="${act.actNum - 1}">${act.actNum === 1 ? "← Pick NV" : `← M${act.actNum - 1}`}</button>
+          ${act.actNum < roundMax ? `<button class="filter-pill active" data-th-node="${act.actNum + 1}">M${act.actNum + 1} →</button>` : `<span class="kpi-pill kpi-ok">Chốt ${roundMax}/${roundMax} ★</span>`}
         </div>
       </div>
-      <div class="th-acts-grid">${actsHtml}</div>
+
+      <div class="th-focus-grid">
+        <div class="th-fg-col">
+          <div class="th-col-lbl">Đội hình 4 NV &amp; Sức Bền</div>
+          <div class="th-squad-list">${membersHtml}</div>
+          <div class="th-note-box">
+            <strong>Thao tác:</strong> ${esc(act.note)}
+          </div>
+          <div class="th-fallback-box">
+            <strong>Nếu thiếu thẻ (RNG):</strong> ${esc(br.fallback)}
+          </div>
+        </div>
+
+        <div class="th-fg-col">
+          <div class="th-col-lbl">Nhánh Sảnh · Mua &amp; Tránh</div>
+          <div class="th-branch-box is-do">
+            <div class="th-bb-title">✓ Nên mua / Pick Buff</div>
+            <p>${esc(br.buy)}</p>
+            <div class="th-bb-sub"><strong>Buff:</strong> ${esc(br.buffTip)}</div>
+          </div>
+          <div class="th-branch-box is-skip">
+            <div class="th-bb-title">✕ Tránh / Giữ lượt</div>
+            <p>${esc(br.skip)}</p>
+          </div>
+          <div class="th-rules-compact">${rulesHtml}</div>
+        </div>
+      </div>
     `;
   }
 
-  const rulesChips = THEATER_RULES.map((r) => `<span class="th-rule-chip">${esc(r)}</span>`).join("");
-
   return `
-    <section class="theater-shell">
+    <section class="th-unified">
       <div class="th-top-bar">
         <nav class="mode-nav">${modeNavHtml}</nav>
-        <div class="th-tier-switch">${tierBtnsHtml}</div>
+        <div class="th-top-right">
+          <span class="th-season-pill">${esc(plan.season)} · Crawl Màn ${roundDone}/${roundMax}</span>
+          <div class="th-tier-switch">${tierBtnsHtml}</div>
+        </div>
       </div>
 
-      <header class="th-hero">
-        <div class="th-hero-main">
-          <div class="th-hero-eyebrow">${esc(plan.season)}</div>
-          <h2>Nhà Hát Giả Tưởng · ${esc(plan.label)}</h2>
-          <p>Chuẩn bị đúng <strong>${plan.pickCount} nhân vật</strong>, rút thẻ đúng nhịp ${plan.items.length === 10 ? "Boss 3/6/8/10" : "Boss 3/6/8"} và dồn Hoa cho Chúc Phúc mạnh nhất.</p>
-        </div>
-        <div class="th-hero-kpis">
-          <div class="th-kpi">
-            <span>Tiến độ crawl</span>
-            <strong>Màn ${roundDone}/${roundMax}</strong>
-          </div>
-          <div class="th-kpi">
-            <span>Danh sách pick</span>
-            <strong>${pickedInTier}/${uniquePickCount} NV</strong>
-          </div>
-          <div class="th-kpi">
-            <span>Tổng lượt đội hình</span>
-            <strong>${plan.items.length * 4} lượt</strong>
-          </div>
-        </div>
-      </header>
-
-      <div class="th-rules-strip">
-        <span class="th-rules-label">Nguyên tắc sống còn</span>
-        ${rulesChips}
-      </div>
-
-      <nav class="th-step-tabs">${tabsHtml}</nav>
-      <div class="th-body">${bodyHtml}</div>
+      <div class="th-rail">${railItems.join("")}</div>
+      <article class="th-focus-card ${activeNode > 0 && actsWithVigor[activeNode - 1]?.isBoss ? "is-boss" : ""}">${cardHtml}</article>
     </section>
   `;
 }
-
 function renderStageView() {
   if (APP.mode === "theater") return renderTheaterView();
   let items = APP.mode === "teams" ? getDynamicTeams() : MODES[APP.mode].items;
@@ -4850,16 +4516,8 @@ function render() {
   document.querySelectorAll("[data-theater-tier]").forEach((b) => {
     b.addEventListener("click", () => {
       APP.theaterTier = b.getAttribute("data-theater-tier");
-      APP.theaterActFilter = "all";
       APP.theaterNode = null;
       APP.index = 0;
-      render();
-    });
-  });
-
-  document.querySelectorAll("[data-th-tab]").forEach((b) => {
-    b.addEventListener("click", () => {
-      APP.theaterTab = b.getAttribute("data-th-tab") || "flow";
       render();
     });
   });
@@ -4868,13 +4526,6 @@ function render() {
     b.addEventListener("click", () => {
       const n = Number(b.getAttribute("data-th-node"));
       APP.theaterNode = Number.isFinite(n) ? n : 0;
-      render();
-    });
-  });
-
-  document.querySelectorAll("[data-th-act-filter]").forEach((b) => {
-    b.addEventListener("click", () => {
-      APP.theaterActFilter = b.getAttribute("data-th-act-filter") || "all";
       render();
     });
   });
