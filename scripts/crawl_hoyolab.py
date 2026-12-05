@@ -516,10 +516,10 @@ def wait_for_overview(driver: Any, timeout: int) -> dict[str, Any]:
     raise TimeoutError("Hết thời gian chờ đăng nhập / tải HoYoLAB Battle Chronicle.")
 
 
-def scrape_challenge(driver: Any, uid: str, server: str, base_url: str) -> dict[str, Any] | None:
+def scrape_challenge(driver: Any, uid: str, server: str, base_url: str, lang: str = "vi-vn") -> dict[str, Any] | None:
     """Temporarily visit #/ys/challenge to capture Stygian Onslaught stats if unlocked."""
     challenge_url = (
-        f"https://act.hoyolab.com/app/community-game-records-sea/index.html?gid=2"
+        f"https://act.hoyolab.com/app/community-game-records-sea/index.html?gid=2&lang={lang}"
         f"#/ys/challenge?role_id={uid}&server={server}"
     )
     driver.navigate(challenge_url)
@@ -538,7 +538,7 @@ def scrape_challenge(driver: Any, uid: str, server: str, base_url: str) -> dict[
     return challenge_data
 
 
-def ensure_role_detail_mounted(driver: Any, uid: str, server: str) -> int:
+def ensure_role_detail_mounted(driver: Any, uid: str, server: str, lang: str = "vi-vn") -> int:
     """Ensure RoleDetail component is mounted and return avatar strip length."""
     state = driver.eval_js(JS_CHECK_ROLE_DETAIL)
     if state and state.get("ready"):
@@ -553,7 +553,7 @@ def ensure_role_detail_mounted(driver: Any, uid: str, server: str) -> int:
 
     # Fallback: navigate directly to all-roles list and open first avatar
     all_url = (
-        f"https://act.hoyolab.com/app/community-game-records-sea/index.html?gid=2"
+        f"https://act.hoyolab.com/app/community-game-records-sea/index.html?gid=2&lang={lang}"
         f"#/ys/role/all?role_id={uid}&server={server}"
     )
     driver.navigate(all_url)
@@ -604,6 +604,7 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--uid", default="802472241", help="Genshin Impact UID (default: 802472241)")
     parser.add_argument("--server", default="os_asia", help="Server region (default: os_asia)")
+    parser.add_argument("--lang", default="vi-vn", help="HoYoLAB display language (default: vi-vn)")
     parser.add_argument(
         "--backend",
         choices=("auto", "cdp", "applescript"),
@@ -665,7 +666,7 @@ def main() -> None:
         return
 
     base_url = (
-        f"https://act.hoyolab.com/app/community-game-records-sea/index.html?gid=2"
+        f"https://act.hoyolab.com/app/community-game-records-sea/index.html?gid=2&lang={args.lang}"
         f"#/ys?role_id={args.uid}&server={args.server}"
     )
 
@@ -680,9 +681,16 @@ def main() -> None:
         )
 
     with driver_ctx as driver:
+        if isinstance(driver, CdpBrowserDriver) and driver.page_ws is not None:
+            driver.page_ws.call("Network.enable")
+            driver.page_ws.call(
+                "Network.setCookie",
+                {"name": "mi18nLang", "value": args.lang, "domain": ".hoyolab.com", "path": "/"},
+            )
+            driver.page_ws.call("Page.reload", {"ignoreCache": True})
         overview = wait_for_overview(driver, timeout=args.login_timeout)
-        challenge = scrape_challenge(driver, uid=args.uid, server=args.server, base_url=base_url)
-        total = ensure_role_detail_mounted(driver, uid=args.uid, server=args.server)
+        challenge = scrape_challenge(driver, uid=args.uid, server=args.server, base_url=base_url, lang=args.lang)
+        total = ensure_role_detail_mounted(driver, uid=args.uid, server=args.server, lang=args.lang)
         chars_by_id, prop_map = crawl_all_characters(driver, total=total)
 
     raw_bundle = {

@@ -1,10 +1,17 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **04/12/2026 (`09:39`)** & lịch sử roll mới nhất (**180** lượt, Version **7.2**, **74 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **05/12/2026 (`20:35`)** & lịch sử roll mới nhất (**233** lượt, Version **7.2**, **74 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–04/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–05/12/2026
+
+- **Cập nhật tối `05/12 20:35` (`Nhà Hát Kỳ 30 Màn 10 ✓ · Snezhnaya 50% (121 Băng Đồng) · Natlan 9% · Yae 82.1/225.7 · Navia 61.0/220.5 · Kachina C1`):**
+  - **Nhà Hát Giả Tưởng Kỳ 30:** ✓ **Hoàn tất Màn 10 · Độ khó 4** (`Màn 7 → Màn 10`).
+  - `Yae Miko`: **Đổi Hoa `Giấc Mộng Thủy Tiên`** (`+28.8% CD / 7.0% CR`) — `2,144 → 2,224 ATK`, **`75.1/209.4 → 82.1/225.7`** (`112 EM`, `100.0% ER`).
+  - `Navia`: **Đổi Cát `Phiến Đá`, Ly Nham `Lửa Trắng Xám` & Nón STBK `Giác Đấu`** — `2,001 ATK`, **`61.0/220.5`** (`114.2% ER`), hiện mượn Nón của `Faruzan` (lưu ý `Faruzan` & `Kamisato Ayato` đang còn `3` món TDV).
+  - `Kachina`: **Mở `C0 → C1`** (từ `+10` roll Banner Sử Ký `500` ngày `05/12` — tổng lịch sử roll **`233`** lượt).
+  - **Tài khoản & Thám hiểm:** Snezhnaya **`44% → 50%`** (4 điểm hiến tế *Hang Bài Ca Thủy Triều*, *Nhà Gỗ Thợ Săn*, *Nhà Hát Korolevskiy*, *Cục Vận Tải Đường Sắt Hoàng Gia* đều `2 → 3`), Băng Thần Đồng **`109 → 121`** (`+12`); Natlan **`5% → 9%`**, *Lửa Tona* `0 → 3`, Hỏa Thần Đồng **`22 → 34`** (`+12`); Thành tựu **`1,169 → 1,182`** (`+13`); Điểm dịch chuyển **`586 → 598`** (`+12`); Ngày hoạt động **`1,321 → 1,323`** (`+2`); Rương **`+3` Siêu Cấp / `+6` Hiếm / `+7` Kỳ Dị / `+14` Cao Cấp / `+21` Thường** (`+51` rương). La Hoàn (`12-1 · 28★`) & Ảo Cảnh (`III · 191s`) giữ nguyên.
 
 - **Cập nhật sáng `04/12 09:39` (`Furina ✓ Cát HP% · Nhà Hát Kỳ 30 Màn 7 (Độ khó 4) · Snezhnaya 44% · NLH C5`):**
   - `Furina ↔ Ningguang`: **✓ Đã tráo lại Cát** — Furina `33,405 → 40,538 HP` (`53.0/161.2`), Ningguang `2,123 → 2,501 ATK`. Còn bước 0 Nhựa: mượn Lông Thiên Nham của `Candace`.
