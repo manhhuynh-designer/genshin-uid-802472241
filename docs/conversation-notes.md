@@ -1,10 +1,17 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **05/12/2026 (`20:35`)** & lịch sử roll mới nhất (**233** lượt, Version **7.2**, **74 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **10/12/2026 (`10:22`)** & lịch sử roll mới nhất (**233** lượt trên file export `05/12`, Version **7.2**, **75 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–05/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–10/12/2026
+
+- **Cập nhật sáng `10/12 10:22` (`+Xilonen C0 [75 NV] · Furina Double Crown 4/10/10 · Mitya 9/8/8 · Chiori 4/7/6`):**
+  - **Nhân vật mới thứ 75 — `Xilonen` (`Nham` 5★ · `C0 · Lv.40 · 1/1/1`):** Đang cầm tạm `Vô Phong Kiếm Lv.1`, chưa gắn Thánh Di Vật. Ưu tiên kéo `Lv.80/90`, E `1 → 9–10`, Q `1 → 6–8`, lấy free `Sáo Ezpitzal` tại Natlan (hoặc `Tây Phong Kiếm`) & farm `4pc Bức Tranh Dũng Sĩ Thành Tro` (*Thánh Địa Cầu Vồng*, Natlan) để ghép vào đội `Neuvillette + Furina + Kazuha + Xilonen` và `Navia + Xilonen`.
+  - **`Furina`:** ✓ **Vương miện Nộ Q `9 → 10` (`4/10/10` — Double Crown E + Q!)**, Yêu thích `3 → 4`.
+  - **`Mitya`:** Nâng Đánh Thường `8 → 9` (**`9/8/8`**).
+  - **`Chiori`:** Nâng E *Hasode Lả Lướt* `6 → 7` (**`4/7/6`**), Yêu thích `1 → 2`.
+  - **`Neuvillette`:** Đổi mảnh TDV (`34,119 → 35,458 HP`, `127.2% → 116.8% ER`, `0 → 68 EM`, giữ nguyên `62.9/224.8 CRIT` = `98.9% CR` thực trên `4pc Thợ Săn`).
 
 - **Cập nhật tối `05/12 20:35` (`Nhà Hát Kỳ 30 Màn 10 ✓ · Snezhnaya 50% (121 Băng Đồng) · Natlan 9% · Yae 82.1/225.7 · Navia 61.0/220.5 · Kachina C1`):**
   - **Nhà Hát Giả Tưởng Kỳ 30:** ✓ **Hoàn tất Màn 10 · Độ khó 4** (`Màn 7 → Màn 10`).
