@@ -706,6 +706,20 @@ const MODES = {
         },
       },
       {
+        title: "Hu Tao + Chiori · 2 Nham",
+        sub: "2 Nham · Không tranh Furina · 61k → 75k (S)",
+        note: "Lõi 2 Nham Chiori C0 + Zhongli (mở đủ 2 búp bê) · Không tranh Furina/Xilonen · Khi Chiori đủ STBK vượt bản 2 Thủy Xingqiu",
+        status: "warn",
+        members: ["Hu Tao", "Yelan", "Chiori", "Zhongli"],
+        power: {
+          cur: 61, proj: 75, curTier: "A+", projTier: "S",
+          role: "Đơn · 2 Búp Bê Nham", tags: ["st", "upgrade"], badge: "2 Nham · Không tranh Furina",
+          short: "Hu Tao+Chiori", labelPos: "bottom", cost: "Trung bình",
+          chips: ["Chiori E7→9 · STBK 71%→120%+", "Hu Tao CR 54%→70%+"],
+          upgrade: "Zhongli mở đủ 2 búp bê Chiori C0 · Kéo Chiori E7→9 & thêm STBK (71%→120%+) · Hu Tao CR 70%+",
+        },
+      },
+      {
         title: "Yoimiya Đánh Thường",
         sub: "Sẵn sàng · 55k → 62k (A)",
         note: "Yoimiya 74/203 · Yun Jin C6 (2,160 DEF) · Yelan đã Tây Phong 90",
@@ -787,6 +801,20 @@ const MODES = {
           short: "Navia+Xilonen", labelPos: "left", cost: "Trung bình",
           chips: ["Xilonen 4pc Dũng Sĩ · E→10", "Đẩy lại CR Navia 61%→70%+"],
           upgrade: "Xilonen 4pc Dũng Sĩ Thành Tro + E 8→10 · Navia đẩy lại CR 70%+ & 4pc Tiếng Đêm · Furina 4pc Đoàn Kịch",
+        },
+      },
+      {
+        title: "Navia + Chiori · 3 Nham",
+        sub: "2 Búp Bê · Không tranh Furina · 64k → 77k (S)",
+        note: "Navia 6/10/10 + Zhongli C1 mở đủ 2 búp bê Chiori C0 (4/7/6 · 2,163 DEF) + Bennett · Phá khiên Nham cực nhanh & không tranh Furina/Xilonen với Neuvillette",
+        status: "warn",
+        members: ["Navia", "Zhongli", "Chiori", "Bennett"],
+        power: {
+          cur: 64, proj: 77, curTier: "A+", projTier: "S",
+          role: "Phá khiên · 3 Nham", tags: ["st", "upgrade"], badge: "2 Búp Bê · Không tranh Furina",
+          short: "Navia+Chiori", labelPos: "right", cost: "Trung bình",
+          chips: ["Chiori E7→9 · STBK 71%→120%+", "Navia CR 61%→70%+ · 4pc Tiếng Đêm"],
+          upgrade: "Bản giữ nguyên Furina/Xilonen cho nửa kia · Kéo Chiori E7→9 + STBK 120%+ · Navia CR 70%+ & 4pc Tiếng Đêm",
         },
       },
       {
@@ -3200,6 +3228,7 @@ const TARGET_SET_CHECK = {
   Nilou: (s) => /2pc\s+Thiên Nham.*2pc\s+Vầng Sáng|2pc\s+Vầng Sáng.*2pc\s+Thiên Nham/i.test(s),
   "Kuki Shinobu": (s) => /4pc\s+Giấc Mộng|4pc\s+Đóa Hoa/i.test(s),
   Navia: (s) => /4pc\s+Tiếng Đêm/i.test(s),
+  Chiori: (s) => /4pc\s+Giấc Mộng Phù Hoa|4pc\s+Đoàn Kịch/i.test(s),
   Ganyu: (s) => /4pc\s+Dấu Ấn|4pc\s+Nghi Thức Tông Thất|4pc\s+Dũng Sĩ/i.test(s),
   Diona: (s) => /4pc\s+Thiên Nham|4pc\s+Nghi Thức Tông Thất/i.test(s),
   Layla: (s) => /4pc\s+Thiên Nham/i.test(s),
@@ -3321,6 +3350,29 @@ const TEAM_POWER_CFG = {
       },
     ],
   },
+  "Hu Tao + Chiori · 2 Nham": {
+    weights: [0.44, 0.22, 0.24, 0.10],
+    setCheck: ["Chiori"],
+    maxCurCap: 75,
+    checks: [
+      ({ get, statN, tals }) => {
+        const h = get("Hu Tao");
+        if (!h) return null;
+        const parts = [];
+        if (statN(h, "Tỷ Lệ Bạo Kích") < 70) parts.push(`CR ${statN(h, "Tỷ Lệ Bạo Kích").toFixed(0)}%→70%+`);
+        if (tals(h)[0] < 10) parts.push("NA 9→10");
+        return parts.length ? `Hu Tao ${parts.join(" · ")}` : null;
+      },
+      ({ get, statN, tals }) => {
+        const c = get("Chiori");
+        if (!c) return null;
+        const parts = [];
+        if (tals(c)[1] < 9) parts.push(`E${tals(c)[1]}→9`);
+        if (statN(c, "Sát Thương Bạo Kích") < 120) parts.push(`STBK ${statN(c, "Sát Thương Bạo Kích").toFixed(0)}%→120%+`);
+        return parts.length ? `Chiori ${parts.join(" · ")}` : null;
+      },
+    ],
+  },
   "Yoimiya Đánh Thường": {
     weights: [0.52, 0.24, 0.14, 0.10],
     setCheck: [],
@@ -3399,6 +3451,29 @@ const TEAM_POWER_CFG = {
         return parts.length ? `Xilonen ${parts.join(" · ")}` : null;
       },
       ({ get, sets }) => (sets(get("Furina")).includes("4pc Đoàn Kịch") ? null : "Furina 4pc Đoàn Kịch"),
+    ],
+  },
+  "Navia + Chiori · 3 Nham": {
+    weights: [0.48, 0.12, 0.26, 0.14],
+    setCheck: ["Navia", "Chiori"],
+    maxCurCap: 77,
+    checks: [
+      ({ get, statN, sets }) => {
+        const n = get("Navia");
+        if (!n) return null;
+        const parts = [];
+        if (statN(n, "Tỷ Lệ Bạo Kích") < 70) parts.push(`CR ${statN(n, "Tỷ Lệ Bạo Kích").toFixed(1)}%→70%+`);
+        if (!sets(n).includes("4pc Tiếng Đêm")) parts.push("4pc Tiếng Đêm");
+        return parts.length ? `Navia ${parts.join(" · ")}` : null;
+      },
+      ({ get, statN, tals }) => {
+        const c = get("Chiori");
+        if (!c) return null;
+        const parts = [];
+        if (tals(c)[1] < 9) parts.push(`E${tals(c)[1]}→9`);
+        if (statN(c, "Sát Thương Bạo Kích") < 120) parts.push(`STBK ${statN(c, "Sát Thương Bạo Kích").toFixed(0)}%→120%+`);
+        return parts.length ? `Chiori ${parts.join(" · ")}` : null;
+      },
     ],
   },
   "Mitya + Yae · 2 Băng Ma Nữ": {
