@@ -1,10 +1,17 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **10/12/2026 (`10:22`)** & lịch sử roll mới nhất (**233** lượt trên file export `05/12`, Version **7.2**, **75 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **13/12/2026 (`12:34`)** & lịch sử roll mới nhất (**233** lượt trên file export `05/12`, Version **7.2**, **76 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–10/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–13/12/2026
+
+- **Cập nhật trưa `13/12 12:34` (`+Ororon C0 [76 NV] · Xilonen Lv.80 2/8/8 Tây Phong R5 4pc Phiến Đá · Aino C3 · NLH C6 · Snezhnaya 62%`):**
+  - **Nhân vật mới thứ 76 — `Ororon` (`Lôi` 4★ · `C0 · Lv.40 · 1/1/1 · Cung Săn Bắn Lv.1`).**
+  - **`Xilonen` (nâng cấp vượt bậc):** `Lv.40 → Lv.80`, đổi `Vô Phong Kiếm Lv.1` → **`Tây Phong Kiếm Lv.70 R5`**, Thiên phú `1/1/1 →` **`2/8/8`**, gắn đủ **5 mảnh TDV `4pc Phiến Đá Lâu Đời`** (`17,975 HP`, `1,824 DEF`, `50.1/100.5 CRIT`, `223.0% ER`) — ghép chiến ngay vào đội `Neuvillette + Furina + Kazuha + Xilonen`. Bước tiếp: nâng `Tây Phong Lv.70 → 90`, đột phá `80/90`, kéo `E 8 → 9–10` và farm dự phòng `4pc Bức Tranh Dũng Sĩ Thành Tro` khi tách khỏi `Kazuha`.
+  - **`Aino`:** Mở **`C2 → C3`** (cấp Nộ *Máy Làm Lạnh Tinh Xảo* `4 → 7`, tổng `1/5/7`).
+  - **`Nhà Lữ Hành (Băng)`:** Mở **`C5 → C6`**.
+  - **Tài khoản & Thám hiểm:** Snezhnaya **`59% → 62%`** (Tượng `6 → 7`, Băng Đồng `149 → 165`, 3 điểm cúng *Cục Vận Tải*, *Nhà Gỗ Thợ Săn*, *Thiết Bị Phân Tích Ảnh Vực* đều `3 → 4`); Natlan **`12% → 16%`** (Hỏa Đồng `43 → 58`, *Lửa Tona* `5 → 6`); Nod-Krai **`13% → 14%`** (Tượng `2 → 3`, Nguyệt Đồng `41 → 49`, *Sương Nguyệt Phường* `1 → 2`); Thành tựu **`1,191 → 1,196`** (`+5`); Điểm dịch chuyển **`616 → 624`** (`+8`); Bí cảnh **`68 → 69`**; Ngày hoạt động **`1,327 → 1,330`**; Rương **`+2` Siêu Cấp / `+7` Hiếm / `+7` Kỳ Dị / `+22` Cao Cấp / `+18` Thường** (`+56` rương). La Hoàn, Nhà Hát & Ảo Cảnh giữ nguyên.
 
 - **Cập nhật sáng `10/12 10:22` (`+Xilonen C0 [75 NV] · Furina Double Crown 4/10/10 · Mitya 9/8/8 · Chiori 4/7/6`):**
   - **Nhân vật mới thứ 75 — `Xilonen` (`Nham` 5★ · `C0 · Lv.40 · 1/1/1`):** Đang cầm tạm `Vô Phong Kiếm Lv.1`, chưa gắn Thánh Di Vật. Ưu tiên kéo `Lv.80/90`, E `1 → 9–10`, Q `1 → 6–8`, lấy free `Sáo Ezpitzal` tại Natlan (hoặc `Tây Phong Kiếm`) & farm `4pc Bức Tranh Dũng Sĩ Thành Tro` (*Thánh Địa Cầu Vồng*, Natlan) để ghép vào đội `Neuvillette + Furina + Kazuha + Xilonen` và `Navia + Xilonen`.
