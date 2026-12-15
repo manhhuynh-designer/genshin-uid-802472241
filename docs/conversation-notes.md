@@ -1,10 +1,17 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **13/12/2026 (`12:34`)** & lịch sử roll mới nhất (**233** lượt trên file export `05/12`, Version **7.2**, **76 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **15/12/2026 (`10:26`)** & lịch sử roll mới nhất (**274** lượt trên file export `13/12`, Version **7.2**, **76 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–13/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–15/12/2026
+
+- **Cập nhật sáng `15/12 10:26` (`Xilonen Lv.90 · Tây Phong 90 · 2,499 DEF · Mitya 10/8/8 [Crown NA] · Chiori 4/8/6 · Dori Hảo cảm 10`):**
+  - **`Xilonen` (`Lv.80 → Lv.90`, Hảo cảm `1 → 2`):** Nâng **`Tây Phong Kiếm Lv.70 → Lv.90 R5`** (đổi với `Layla`), đổi Cát `Dấu Ấn` ER% → Cát **`Tông Thất` DEF%** (từ `Kachina`) trên bộ `4pc Phiến Đá Lâu Đời`: DEF tăng vọt **`1,824 → 2,499` (+675)**, CRIT **`50.1/100.5 → 54.0/118.4`** (nổ Tây Phong cực mượt), HP `17,975 → 18,478`, ATK `1,182 → 1,377`, `187.8% ER` (`2/8/8`). Còn nâng `E 8 → 9–10` (và tùy chọn `4pc Dũng Sĩ Thành Tro` khi tách khỏi `Kazuha`).
+  - **`Mitya`:** ✓ **Vương miện Đánh Thường *Phản Ứng Dây Chuyền* `9 → 10` (`10/8/8`!)**.
+  - **`Chiori`:** Nâng E *Hasode Lả Lướt* `7 → 8` (**`4/8/6`**).
+  - **`Layla` & `Kachina` & `Dori`:** `Layla` đổi giữ `Tây Phong Kiếm Lv.70 R5` (`174.0% → 168.6% ER`); `Kachina` chuyển sang Cát `Dấu Ấn` ER% (`131.0% → 177.0% ER`, `790 → 665 DEF`); `Dori` đạt **Hảo cảm `9 → 10`**.
+  - **Tài khoản, Thám hiểm & Endgame:** Không đổi so với `13/12` (La Hoàn `12-1 · 28★`, Nhà Hát Kỳ 30 `Màn 10 · Độ khó 4`, Ảo Cảnh `III · 191s`, Snezhnaya `62%` / `165` Băng Đồng).
 
 - **Cập nhật trưa `13/12 12:34` (`+Ororon C0 [76 NV] · Xilonen Lv.80 2/8/8 Tây Phong R5 4pc Phiến Đá · Aino C3 · NLH C6 · Snezhnaya 62%`):**
   - **Nhân vật mới thứ 76 — `Ororon` (`Lôi` 4★ · `C0 · Lv.40 · 1/1/1 · Cung Săn Bắn Lv.1`).**
