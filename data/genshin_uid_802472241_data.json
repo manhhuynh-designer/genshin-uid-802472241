@@ -1,50 +1,38 @@
 {
-  "crawled_at": "2026-12-15T10:26:09.918238+07:00",
+  "crawled_at": "2026-12-16T20:56:31.064502+07:00",
   "account": {
     "uid": "802472241",
     "nickname": "Mahyh",
     "adventure_rank": 60,
     "server": "Asia Server (os_asia)",
     "stats": {
-      "active_day_number": 1332,
-      "achievement_number": 1223,
+      "active_day_number": 1334,
+      "achievement_number": 1227,
       "anemoculus_number": 66,
       "geoculus_number": 131,
-      "avatar_number": 76,
-      "way_point_number": 662,
+      "avatar_number": 77,
+      "way_point_number": 664,
       "domain_number": 69,
-      "spiral_abyss": "12-1",
+      "spiral_abyss": "9-3",
       "precious_chest_number": 666,
-      "luxurious_chest_number": 258,
-      "exquisite_chest_number": 2176,
-      "common_chest_number": 2732,
+      "luxurious_chest_number": 259,
+      "exquisite_chest_number": 2180,
+      "common_chest_number": 2737,
       "electroculus_number": 181,
-      "magic_chest_number": 260,
+      "magic_chest_number": 264,
       "dendroculus_number": 271,
       "hydroculus_number": 164,
-      "pyroculus_number": 61,
+      "pyroculus_number": 70,
       "field_ext_map": {
-        "hard_challenge": {
-          "link": "",
-          "backup_link": ""
-        },
-        "hydroculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "iceculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694,833&center=-6637.50,-7841.50&zoom=-2.00",
-          "backup_link": ""
-        },
-        "geoculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+        "role_combat_pc": {
+          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/pc/home",
           "backup_link": ""
         },
         "avatar_number": {
           "link": "",
           "backup_link": ""
         },
-        "luxurious_chest_number": {
+        "anemoculus_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
@@ -52,23 +40,11 @@
           "link": "",
           "backup_link": ""
         },
-        "electroculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+        "role_combat": {
+          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/m/home",
           "backup_link": ""
         },
-        "magic_chest_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "anemoculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "role_combat_pc": {
-          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/pc/home",
-          "backup_link": ""
-        },
-        "way_point_number": {
+        "luxurious_chest_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
@@ -76,32 +52,56 @@
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694&center=-242.00,-10089.00&zoom=-2.00",
           "backup_link": ""
         },
-        "pyroculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_id=2&utm_medium=tool&utm_source=hoyolab&bbs_theme=light&bbs_theme_device=1#/map/2?shown_types=493,626&center=4222.00,-8599.00&zoom=-1.00",
+        "precious_chest_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "iceculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694,833&center=-6637.50,-7841.50&zoom=-2.00",
+          "backup_link": ""
+        },
+        "way_point_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
         "exquisite_chest_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
-        "precious_chest_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "role_combat": {
-          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/m/home",
-          "backup_link": ""
-        },
         "common_chest_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "pyroculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_id=2&utm_medium=tool&utm_source=hoyolab&bbs_theme=light&bbs_theme_device=1#/map/2?shown_types=493,626&center=4222.00,-8599.00&zoom=-1.00",
           "backup_link": ""
         },
         "dendroculus_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
+        "magic_chest_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "geoculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
         "domain_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "electroculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "hydroculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "hard_challenge": {
+          "link": "",
           "backup_link": ""
         }
       },
@@ -115,9 +115,9 @@
       },
       "full_fetter_avatar_num": 41,
       "hard_challenge": {
-        "difficulty": 3,
-        "name": "Trận Chiến Sóng Dữ",
-        "has_data": true,
+        "difficulty": 0,
+        "name": "Trận Chiến Băng Sương",
+        "has_data": false,
         "is_unlock": true
       },
       "moonoculus_number": 84,
@@ -138,37 +138,49 @@
           "name": "Thiết Bị Phân Tích Ảnh Vực",
           "level": 4,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_SnezhnayaYingYu.png",
-          "open_state": "OfferingOpenStateUnlocked"
+          "open_state": "OfferingOpenStateUnlocked",
+          "offering_id": 19,
+          "offering_kind": "OfferingKindOffering"
         },
         {
           "name": "Hang Bài Ca Thủy Triều",
           "level": 4,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_SnezhnayaXiGe.png",
-          "open_state": "OfferingOpenStateUnlocked"
+          "open_state": "OfferingOpenStateUnlocked",
+          "offering_id": 20,
+          "offering_kind": "OfferingKindGathering"
         },
         {
           "name": "Nhà Gỗ Thợ Săn",
           "level": 4,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_SnezhnayaXunLie.png",
-          "open_state": "OfferingOpenStateUnlocked"
+          "open_state": "OfferingOpenStateUnlocked",
+          "offering_id": 21,
+          "offering_kind": "OfferingKindGathering"
         },
         {
           "name": "Nhà Hát Korolevskiy",
           "level": 4,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_SnezhnayaJuYuan.png",
-          "open_state": "OfferingOpenStateUnlocked"
+          "open_state": "OfferingOpenStateUnlocked",
+          "offering_id": 22,
+          "offering_kind": "OfferingKindGathering"
         },
         {
           "name": "Ốc Đảo Teplo",
           "level": 4,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_SnezhnayaSpecialBrewOasis.png",
-          "open_state": "OfferingOpenStateUnlocked"
+          "open_state": "OfferingOpenStateUnlocked",
+          "offering_id": 23,
+          "offering_kind": "OfferingKindGathering"
         },
         {
           "name": "Cục Vận Tải Đường Sắt Hoàng Gia",
           "level": 4,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_SnezhnayaRoyalRailwayTransportBureau.png",
-          "open_state": "OfferingOpenStateUnlocked"
+          "open_state": "OfferingOpenStateUnlocked",
+          "offering_id": 24,
+          "offering_kind": "OfferingKindGathering"
         }
       ],
       "id": 20,
@@ -224,6 +236,10 @@
         {
           "name": "Kẻ Neo Sóng",
           "kill_num": 15
+        },
+        {
+          "name": "Thú Hải Bàn Lai Ghép",
+          "kill_num": 0
         }
       ],
       "is_hot": true,
@@ -272,49 +288,65 @@
           "name": "Nghĩa Trang Đêm Cuối",
           "level": 2,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_NordkaleiLighthouse.png",
-          "open_state": "OfferingOpenStateUnlocked"
+          "open_state": "OfferingOpenStateUnlocked",
+          "offering_id": 10,
+          "offering_kind": "OfferingKindGathering"
         },
         {
           "name": "Xưởng Krumkake Clink-Clank",
           "level": 2,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_NordkaleiGarbage.png",
-          "open_state": "OfferingOpenStateUnlocked"
+          "open_state": "OfferingOpenStateUnlocked",
+          "offering_id": 11,
+          "offering_kind": "OfferingKindGathering"
         },
         {
           "name": "Sương Nguyệt Phường",
           "level": 3,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_NordkaleiCamp.png",
-          "open_state": "OfferingOpenStateUnlocked"
+          "open_state": "OfferingOpenStateUnlocked",
+          "offering_id": 12,
+          "offering_kind": "OfferingKindGathering"
         },
         {
           "name": "Khu Vườn Ma Nữ",
           "level": 0,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_NordkaleiRoleCombat.png",
-          "open_state": "OfferingOpenStateLocked"
+          "open_state": "OfferingOpenStateLocked",
+          "offering_id": 13,
+          "offering_kind": "OfferingKindGathering"
         },
         {
           "name": "Pháo Đài Tây Phong",
           "level": 0,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_NordkaleiTuanZhang.png",
-          "open_state": "OfferingOpenStateLocked"
+          "open_state": "OfferingOpenStateLocked",
+          "offering_id": 14,
+          "offering_kind": "OfferingKindGathering"
         },
         {
           "name": "Doanh Trại Vách Đá",
           "level": 0,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_NordkaleiShouYe.png",
-          "open_state": "OfferingOpenStateLocked"
+          "open_state": "OfferingOpenStateLocked",
+          "offering_id": 15,
+          "offering_kind": "OfferingKindGathering"
         },
         {
           "name": "Mảng Đá Nuur",
           "level": 0,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_NordkaleiJiShi.png",
-          "open_state": "OfferingOpenStateLocked"
+          "open_state": "OfferingOpenStateLocked",
+          "offering_id": 17,
+          "offering_kind": "OfferingKindGathering"
         },
         {
           "name": "Phòng Thí Nghiệm Lồng Vật Chất Hắc Thể Dạng Màn",
           "level": 0,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_NordkaleiHeiTi.png",
-          "open_state": "OfferingOpenStateLocked"
+          "open_state": "OfferingOpenStateLocked",
+          "offering_id": 18,
+          "offering_kind": "OfferingKindGathering"
         }
       ],
       "id": 17,
@@ -401,16 +433,18 @@
     },
     {
       "level": 0,
-      "exploration_percentage": 170,
+      "exploration_percentage": 190,
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterIcon_Nata.png",
       "name": "Natlan",
       "type": "Reputation",
       "offerings": [
         {
           "name": "Lửa Tona",
-          "level": 6,
+          "level": 7,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_PaskTemple.png",
-          "open_state": "OfferingOpenStateUnknow"
+          "open_state": "OfferingOpenStateUnknow",
+          "offering_id": 9,
+          "offering_kind": "OfferingKindOffering"
         }
       ],
       "id": 15,
@@ -427,11 +461,11 @@
         },
         {
           "name": "Lòng Chảo Vạn Hỏa",
-          "exploration_percentage": 453
+          "exploration_percentage": 483
         },
         {
           "name": "Suối Nguồn Toyac",
-          "exploration_percentage": 336
+          "exploration_percentage": 508
         },
         {
           "name": "Núi Coatepec",
@@ -439,7 +473,7 @@
         },
         {
           "name": "Dãy Tezcatepetonco",
-          "exploration_percentage": 479
+          "exploration_percentage": 521
         },
         {
           "name": "Ochkanatlan",
@@ -447,7 +481,7 @@
         },
         {
           "name": "Vách Quahuacan",
-          "exploration_percentage": 256
+          "exploration_percentage": 265
         },
         {
           "name": "Atocpan",
@@ -491,7 +525,7 @@
       "is_hot": false,
       "index_active": false,
       "detail_active": true,
-      "seven_statue_level": 3,
+      "seven_statue_level": 4,
       "natan_reputation": {
         "tribal_list": [
           {
@@ -499,7 +533,7 @@
             "image": "https://act-webstatic.hoyoverse.com/game_record/genshin/tribal_reputation/background_2.png",
             "name": "\"Cư Dân Suối Nước\"",
             "id": 2,
-            "level": 2
+            "level": 4
           },
           {
             "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/tribal_reputation/icon_1.png",
@@ -611,7 +645,7 @@
     },
     {
       "level": 10,
-      "exploration_percentage": 640,
+      "exploration_percentage": 727,
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterIcon_Fengdan.png",
       "name": "Fontaine",
       "type": "Reputation",
@@ -620,7 +654,9 @@
           "name": "Đài Phun Nước Lucine",
           "level": 34,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_DewTemple.png",
-          "open_state": "OfferingOpenStateUnknow"
+          "open_state": "OfferingOpenStateUnknow",
+          "offering_id": 7,
+          "offering_kind": "OfferingKindOffering"
         }
       ],
       "id": 9,
@@ -708,13 +744,17 @@
           "name": "Cây Mơ Mộng",
           "level": 50,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_DreamTree.png",
-          "open_state": "OfferingOpenStateUnknow"
+          "open_state": "OfferingOpenStateUnknow",
+          "offering_id": 5,
+          "offering_kind": "OfferingKindOffering"
         },
         {
           "name": "Hồ Amrita",
           "level": 6,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_Vourukasha.png",
-          "open_state": "OfferingOpenStateUnknow"
+          "open_state": "OfferingOpenStateUnknow",
+          "offering_id": 6,
+          "offering_kind": "OfferingKindOffering"
         }
       ],
       "id": 8,
@@ -826,7 +866,9 @@
           "name": "Cấp Lưu Minh Thạch",
           "level": 10,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_Lumenstone.png",
-          "open_state": "OfferingOpenStateUnknow"
+          "open_state": "OfferingOpenStateUnknow",
+          "offering_id": 3,
+          "offering_kind": "OfferingKindOffering"
         }
       ],
       "id": 7,
@@ -856,7 +898,9 @@
           "name": "Cấp Lưu Minh Thạch",
           "level": 10,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_Lumenstone.png",
-          "open_state": "OfferingOpenStateUnknow"
+          "open_state": "OfferingOpenStateUnknow",
+          "offering_id": 3,
+          "offering_kind": "OfferingKindOffering"
         }
       ],
       "id": 6,
@@ -919,7 +963,9 @@
           "name": "Anh Đào Thần Bảo Vệ",
           "level": 50,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_Oraionokami.png",
-          "open_state": "OfferingOpenStateUnknow"
+          "open_state": "OfferingOpenStateUnknow",
+          "offering_id": 2,
+          "offering_kind": "OfferingKindOffering"
         }
       ],
       "id": 4,
@@ -999,7 +1045,9 @@
           "name": "Cây Chịu Lạnh",
           "level": 12,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_Eldertree.png",
-          "open_state": "OfferingOpenStateUnknow"
+          "open_state": "OfferingOpenStateUnknow",
+          "offering_id": 1,
+          "offering_kind": "OfferingKindOffering"
         }
       ],
       "id": 3,
@@ -1148,7 +1196,9 @@
           "name": "Thần Điện Không Gian - Trung Tâm Ký Ức",
           "level": 0,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_SkyTempleMemoryCore.png",
-          "open_state": "OfferingOpenStateUnknow"
+          "open_state": "OfferingOpenStateUnknow",
+          "offering_id": 16,
+          "offering_kind": "OfferingKindOffering"
         }
       ],
       "id": 19,
@@ -1224,7 +1274,9 @@
           "name": "Hệ Thống Hiến Tế Nghi Thức Mưa Ngọc Của Trầm Ngọc Cốc",
           "level": 3,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_ChenYuVale.png",
-          "open_state": "OfferingOpenStateUnknow"
+          "open_state": "OfferingOpenStateUnknow",
+          "offering_id": 8,
+          "offering_kind": "OfferingKindOffering"
         }
       ],
       "id": 10,
@@ -1455,6 +1507,21 @@
   "spiral_abyss": [
     {
       "schedule_type": 1,
+      "schedule_id": 126,
+      "max_floor": "9-3",
+      "total_star": 9,
+      "total_battle_times": 0,
+      "total_win_times": 0,
+      "most_played": [],
+      "most_defeats": [],
+      "strongest_strike": [],
+      "most_damage_taken": [],
+      "burst_rank": [],
+      "skill_rank": [],
+      "floors": []
+    },
+    {
+      "schedule_type": 2,
       "schedule_id": 125,
       "max_floor": "12-1",
       "total_star": 28,
@@ -1462,7 +1529,7 @@
       "total_win_times": 13,
       "most_played": [
         {
-          "name": "Neuvillette",
+          "name": "Zhongli",
           "value": 13
         },
         {
@@ -1470,11 +1537,11 @@
           "value": 13
         },
         {
-          "name": "Zhongli",
+          "name": "Neuvillette",
           "value": 13
         },
         {
-          "name": "Nahida",
+          "name": "Raiden Shogun",
           "value": 9
         }
       ],
@@ -2114,21 +2181,6 @@
           ]
         }
       ]
-    },
-    {
-      "schedule_type": 2,
-      "schedule_id": 124,
-      "max_floor": "0-0",
-      "total_star": 0,
-      "total_battle_times": 0,
-      "total_win_times": 0,
-      "most_played": [],
-      "most_defeats": [],
-      "strongest_strike": [],
-      "most_damage_taken": [],
-      "burst_rank": [],
-      "skill_rank": [],
-      "floors": []
     }
   ],
   "stygian_onslaught": {
@@ -2183,23 +2235,23 @@
     "tarot_finished_cnt": 0,
     "difficulty_id": 4
   },
-  "characters_count": 76,
+  "characters_count": 77,
   "characters": [
     {
       "id": 10000005,
       "name": "Nhà Lữ Hành",
-      "element": "Cryo",
+      "element": "Pyro",
       "rarity": 5,
       "rarity_raw": 5,
       "level": 90,
       "constellation": 6,
       "friendship": 0,
       "talents": [
-        "Giá Rét Dị Bang: 1",
-        "Băng Sương Kiếm: 4",
-        "Băng Tụ Sắc Bén: 4"
+        "Ngọn Lửa Dị Bang: 1",
+        "Lưu Hỏa Kiếm: 1",
+        "Chước Hỏa Liêu Nguyên: 1"
       ],
-      "talent_levels": "1/4/4",
+      "talent_levels": "1/1/1",
       "weapon": {
         "name": "Thanh Kiếm Exaiphanes",
         "rarity": 5,
@@ -2251,7 +2303,7 @@
           "add": "",
           "final": "0.0%"
         },
-        "Tăng Sát Thương Nguyên Tố Băng": {
+        "Tăng Sát Thương Nguyên Tố Hỏa": {
           "base": "0.0%",
           "add": "",
           "final": "0.0%"
@@ -3901,7 +3953,7 @@
       "rarity_raw": 5,
       "level": 90,
       "constellation": 0,
-      "friendship": 4,
+      "friendship": 5,
       "talents": [
         "Lời Mời Độc Diễn: 4",
         "Salon Cô Độc: 10",
@@ -7254,13 +7306,13 @@
       "rarity_raw": 5,
       "level": 90,
       "constellation": 0,
-      "friendship": 2,
+      "friendship": 3,
       "talents": [
         "Tiếng Hống Ehecatl: 2",
-        "Yohual Cào Xé: 8",
+        "Yohual Cào Xé: 10",
         "Âm Điệu Ocelotlicue!: 8"
       ],
-      "talent_levels": "2/8/8",
+      "talent_levels": "2/10/8",
       "weapon": {
         "name": "Tây Phong Kiếm",
         "rarity": 4,
@@ -16790,6 +16842,89 @@
       "splash": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/image_7/463a5aac4d9004a95f60004a9add9539.png"
     },
     {
+      "id": 10000149,
+      "name": "Anastasya",
+      "element": "Cryo",
+      "rarity": 5,
+      "rarity_raw": 5,
+      "level": 50,
+      "constellation": 0,
+      "friendship": 1,
+      "talents": [
+        "Mùa Đông Dài Hửng Sáng: 1",
+        "Ánh Sao Cực Phán Xét: 1",
+        "Gửi Đến Thế Giới Mới: 1"
+      ],
+      "talent_levels": "1/1/1",
+      "weapon": {
+        "name": "Cung Săn Bắn",
+        "rarity": 1,
+        "level": 1,
+        "refinement": 1,
+        "base_atk": "23",
+        "substat_name": null,
+        "substat_val": null,
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/c75ade4a5acb5eb9aaefbed318bf75ff.png"
+      },
+      "stats": {
+        "Giới Hạn HP": {
+          "base": "6586",
+          "add": "",
+          "final": "6586"
+        },
+        "Tỷ Lệ Bạo Kích": {
+          "base": "5.0%",
+          "add": "",
+          "final": "5.0%"
+        },
+        "Tấn Công": {
+          "base": "208",
+          "add": "",
+          "final": "208"
+        },
+        "Sát Thương Bạo Kích": {
+          "base": "59.6%",
+          "add": "",
+          "final": "59.6%"
+        },
+        "Phòng Ngự": {
+          "base": "403",
+          "add": "",
+          "final": "403"
+        },
+        "Tăng Trị Liệu": {
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        "Tinh Thông Nguyên Tố": {
+          "base": "0",
+          "add": "",
+          "final": "0"
+        },
+        "Tăng Nhận Trị Liệu": {
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        "Tăng Sát Thương Nguyên Tố Băng": {
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        "Hiệu Quả Nạp Nguyên Tố": {
+          "base": "100.0%",
+          "add": "",
+          "final": "100.0%"
+        }
+      },
+      "artifact_sets": "",
+      "artifacts": [],
+      "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/20546c8ac9640ef7a6028c7619670c73.png",
+      "card_image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/3f2e96179bfe7c8ce6492c8280a38446.png",
+      "splash": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/image_7/4da93448473869daaa5c9f5abae8ce2a.png"
+    },
+    {
       "id": 10000053,
       "name": "Sayu",
       "element": "Anemo",
@@ -18118,7 +18253,7 @@
     {
       "id": 10000118,
       "name": "Người Mẫu Nữ",
-      "element": "Cryo",
+      "element": "Pyro",
       "rarity": 5,
       "rarity_raw": 5,
       "level": 20,
@@ -18181,7 +18316,7 @@
           "add": "",
           "final": "0.0%"
         },
-        "Tăng Sát Thương Nguyên Tố Băng": {
+        "Tăng Sát Thương Nguyên Tố Hỏa": {
           "base": "0.0%",
           "add": "",
           "final": "0.0%"

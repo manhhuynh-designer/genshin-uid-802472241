@@ -1,10 +1,17 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **15/12/2026 (`10:26`)** & lịch sử roll mới nhất (**274** lượt trên file export `13/12`, Version **7.2**, **76 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **16/12/2026 (`20:56`)** & lịch sử roll mới nhất (**274** lượt trên file export `13/12`, Version **7.3**, **77 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–15/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–16/12/2026
+
+- **Cập nhật tối `16/12 20:56` (`+Anastasya C0 [77 NV · Băng Thần 7.3] · Xilonen Crown E10 [2/10/8] · La Hoàn 7.3 Schedule 126`):**
+  - **Nhân vật mới thứ 77 — `Anastasya` (`Băng` 5★ Cung · `C0 · Lv.50 · 1/1/1`):** Băng Thần Tsaritsa của phiên bản `7.3`, thăng cấp Sát Thương Bạo Kích (`59.6% CD`), hiện cầm `Cung Săn Bắn 1★`, chưa gắn TDV. Ưu tiên tháo cung 1★ mượn `Cánh Thiên Không Lv.90` (DPS đứng sân *Honor*) hoặc `Tiếng Thở Dài Vô Tận R1` / `Lạc Hà R5` (Support ngoài sân *Love* kẹp `Mitya 10/8/8 + Yae Ma Nữ`), kéo `Lv.50 → 90`, `E > Q → 9–10` và farm `4pc Epochal Advent` (*Shadow-Tarnished Scars*, Novokitezhgrad, Snezhnaya).
+  - **`Xilonen`:** ✓ **Vương miện E *Yohual Cào Xé* `8 → 10` (`2/10/8` · Lv.90 · Tây Phong 90 R5 · `2,499 DEF`)**, Yêu thích `2 → 3`.
+  - **`Furina`:** Yêu thích `4 → 5`.
+  - **`Nhà Lữ Hành` & `Người Mẫu Nữ`:** Đổi nguyên tố từ `Băng → Hỏa` (`1/1/1`).
+  - **La Hoàn Thâm Cảnh (`Schedule 126 · Kỳ 16/12–16/01`):** Đã reset sang kỳ 7.3 (`9-3 · 9★ · auto-skip Tầng 9`, kỳ trước `125` chốt `12-1 · 28★`). Nhà Hát Kỳ 30 (`Màn 10 · Độ khó 4`) & Ảo Cảnh (`III · 191s`) giữ nguyên.
 
 - **Cập nhật sáng `15/12 10:26` (`Xilonen Lv.90 · Tây Phong 90 · 2,499 DEF · Mitya 10/8/8 [Crown NA] · Chiori 4/8/6 · Dori Hảo cảm 10`):**
   - **`Xilonen` (`Lv.80 → Lv.90`, Hảo cảm `1 → 2`):** Nâng **`Tây Phong Kiếm Lv.70 → Lv.90 R5`** (đổi với `Layla`), đổi Cát `Dấu Ấn` ER% → Cát **`Tông Thất` DEF%** (từ `Kachina`) trên bộ `4pc Phiến Đá Lâu Đời`: DEF tăng vọt **`1,824 → 2,499` (+675)**, CRIT **`50.1/100.5 → 54.0/118.4`** (nổ Tây Phong cực mượt), HP `17,975 → 18,478`, ATK `1,182 → 1,377`, `187.8% ER` (`2/8/8`). Còn nâng `E 8 → 9–10` (và tùy chọn `4pc Dũng Sĩ Thành Tro` khi tách khỏi `Kazuha`).
