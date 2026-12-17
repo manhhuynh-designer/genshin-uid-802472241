@@ -1,10 +1,16 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **16/12/2026 (`20:56`)** & lịch sử roll mới nhất (**274** lượt trên file export `13/12`, Version **7.3**, **77 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **17/12/2026 (`10:20`)** & lịch sử roll mới nhất (**274** lượt trên file export `13/12`, Version **7.3**, **77 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–16/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–17/12/2026
+
+- **Cập nhật sáng `17/12 10:20` (`Anastasya Lv.70 Cánh Thiên Không 90 [2,139 ATK · 49.2/201.9] · La Hoàn 126: 11-3 [25★] · Snezhnaya 63% · Natlan 21% · Collei C5`):**
+  - **`Anastasya` (`Lv.50 → Lv.70 C0`):** Lắp **`Cánh Thiên Không Lv.90 R1`** (mượn từ `Yoimiya`), nâng E `1 → 3` (**`1/3/1`**), mặc đủ 5 món TDV **`2pc Lửa Trắng Xám + 2pc Giác Đấu + 1pc Đoàn Hát`** (`Cát ATK% · Ly ATK% · Nón STBK`): đạt **`2,139` ATK**, **`49.2% / 201.9%` CRIT**, **`153.1%` ER**, `15,510` HP. Lưu ý `Yoimiya` đang cầm tạm `Cung Săn Bắn 1★`.
+  - **`Collei`:** Mở **`C4 → C5`** (`Q 8 → 11`, `2/11/11`).
+  - **La Hoàn Thâm Cảnh (`Schedule 126`):** Đẩy từ **`9-3 (9★)` → `11-3 (25/36★)`** — Tầng 10 (`9/9★`: *Nửa 1* `Mitya + Yae + Anastasya + Diona`, *Nửa 2* `Neuv + Furina + Kazuha + Zhongli`) & Tầng 11 (`7/9★` — `11-1` `1★`, `11-2`/`11-3` `3★`: *Nửa 1* `Neuv + Furina + Xilonen + Zhongli`, *Nửa 2* `Mitya + Yae + Anastasya + Diona`). Đã ăn `400 NT` (`10-1..3` + `11-1..2`), còn **`250 NT`** (`50 NT` từ `9★` Tầng 11 + `200 NT` Tầng 12).
+  - **Thám hiểm (`16/12 → 17/12`):** Snezhnaya **`62.0% → 63.0%`** (Băng Đồng `165 → 168`, `+3`), Natlan **`19.0% → 21.0%`** (*Lửa Tona* `7 → 8`, Hỏa Đồng `70 → 74`, `+4`), Rương **`+2` Siêu Cấp / `+2` Hiếm / `+6` Cao Cấp / `+1` Thường** (`+11` rương), Điểm dịch chuyển `664 → 665` (`+1`).
 
 - **Cập nhật tối `16/12 20:56` (`+Anastasya C0 [77 NV · Băng Thần 7.3] · Xilonen Crown E10 [2/10/8] · La Hoàn 7.3 Schedule 126`):**
   - **Nhân vật mới thứ 77 — `Anastasya` (`Băng` 5★ Cung · `C0 · Lv.50 · 1/1/1`):** Băng Thần Tsaritsa của phiên bản `7.3`, thăng cấp Sát Thương Bạo Kích (`59.6% CD`), hiện cầm `Cung Săn Bắn 1★`, chưa gắn TDV. Ưu tiên tháo cung 1★ mượn `Cánh Thiên Không Lv.90` (DPS đứng sân *Honor*) hoặc `Tiếng Thở Dài Vô Tận R1` / `Lạc Hà R5` (Support ngoài sân *Love* kẹp `Mitya 10/8/8 + Yae Ma Nữ`), kéo `Lv.50 → 90`, `E > Q → 9–10` và farm `4pc Epochal Advent` (*Shadow-Tarnished Scars*, Novokitezhgrad, Snezhnaya).
