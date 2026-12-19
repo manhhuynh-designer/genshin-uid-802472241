@@ -1,10 +1,17 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **17/12/2026 (`10:20`)** & lịch sử roll mới nhất (**274** lượt trên file export `13/12`, Version **7.3**, **77 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **19/12/2026 (`13:34`)** & lịch sử roll mới nhất (**311** lượt trên file export `19/12`, Version **7.3**, **77 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–17/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–19/12/2026
+
+- **Cập nhật trưa `19/12 13:34` (`Anastasya Lv.90 2/4/4 Elegy 90 4pc Ảo Tưởng · Xilonen 4pc Dũng Sĩ [3,101 DEF · CR 24.4%] · 311 roll · La Hoàn 126: 12-1`):**
+  - **Lịch sử roll `19/12` (`311` lượt, `+37` so với `13/12`):** Thắng 50/50 nổ **`Anastasya` @77** (`16/12`), `Collei @70` ở `301`; thêm `19` roll Vũ Khí `302` (`Giai Điệu Gió Thoảng @14`, `Thương Tây Phong @5`) & `5` roll Thường `200`. Pity hiện tại: **`301: 1/90 (50/50)` · `302: 20/80` · `200: 26/90` · `500: 6/90`**.
+  - **`Anastasya` (`Lv.70 → Lv.90 C0`):** Đổi **`Cánh Thiên Không Lv.90`** → **`Tiếng Thở Dài Vô Tận Lv.90 R1`** (tráo với `Venti` — buff `+100 EM` & `+20% ATK` cực đẹp cho `Mitya`), thiên phú `1/3/1 →` **`2/4/4`**, mặc đủ **`4pc Ảo Tưởng Vụn Vỡ Trong Bóng Tối`** (`2,439 ATK · 29.6/203.5 CRIT · 162.9% ER · Ly ATK% +16`). **0 Nhựa:** nâng Ly `+16→+20` & đổi Nón off-set STBK → **Nón CR%** (`29.6%→~55%`). **Nhựa:** kéo **E/Q `4→8–9`**.
+  - **`Xilonen` (`Lv.90 · 2/10/8 · Tây Phong Lv.90 R5`):** ✓ **Đã đủ `4pc Bức Tranh Dũng Sĩ Thành Tro Tàn` (`3,101 DEF · 201.4% ER`)**. **Cảnh báo 0 Nhựa:** Nón off-set `DEF%` khiến **CR tụt `54.0% → 24.4%`** (Tây Phong R5 dễ xịt hạt) → đổi sang **Nón CR%** (vẫn dư `~2,550+ DEF`).
+  - **`Venti`:** Cầm **`Cánh Thiên Không Lv.90 R1`** (`1,055 ATK · 91 EM · 30.9/87.1 · 141.5% ER`).
+  - **Tài khoản & La Hoàn `126`:** `stats.spiral_abyss` **`11-3 → 12-1`** (chi tiết HoYoLAB đang trễ ở `11-3 · 25/36★`, `Mitya` max hit **`139,147`**), Thành tựu **`1,227 → 1,239`** (`+12`), Băng Đồng **`168 → 170`**, Bí cảnh **`69 → 70`**, Điểm dịch chuyển **`665 → 666`**, Ngày hoạt động **`1,334 → 1,337`**.
 
 - **Cập nhật sáng `17/12 10:20` (`Anastasya Lv.70 Cánh Thiên Không 90 [2,139 ATK · 49.2/201.9] · La Hoàn 126: 11-3 [25★] · Snezhnaya 63% · Natlan 21% · Collei C5`):**
   - **`Anastasya` (`Lv.50 → Lv.70 C0`):** Lắp **`Cánh Thiên Không Lv.90 R1`** (mượn từ `Yoimiya`), nâng E `1 → 3` (**`1/3/1`**), mặc đủ 5 món TDV **`2pc Lửa Trắng Xám + 2pc Giác Đấu + 1pc Đoàn Hát`** (`Cát ATK% · Ly ATK% · Nón STBK`): đạt **`2,139` ATK**, **`49.2% / 201.9%` CRIT**, **`153.1%` ER**, `15,510` HP. Lưu ý `Yoimiya` đang cầm tạm `Cung Săn Bắn 1★`.
