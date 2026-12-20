@@ -1,4 +1,4 @@
-const DATA_URL = "./data/genshin_uid_802472241_data.json?v=49";
+const DATA_URL = "./data/genshin_uid_802472241_data.json?v=50";
 const STORAGE_KEY = "genshin_uid_802472241_done_v4";
 
 const SET_META = {
@@ -20,7 +20,7 @@ const SET_META = {
   epochal: { name: "4pc Epochal Advent", short: "4pc Epochal", where: "Shadow-Tarnished Scars (Novokitezhgrad, Snezhnaya)", icon: "https://enka.network/ui/UI_RelicIcon_15048_4.png" },
 };
 
-// Unified per-character action dossier (synced with crawl 19/12/2026 13:34 — 311 roll · Anastasya Lv.90 2/4/4 Elegy 90 4pc Ảo Tưởng · Xilonen 4pc Dũng Sĩ [3,101 DEF · 24.4% CR] · La Hoàn 126: 11-3 [25★] / vào 12-1)
+// Unified per-character action dossier (synced with crawl 20/12/2026 15:52 — 78 NV [+Lan Yan C0] · La Hoàn 126: 12-2 [29★] · Xilonen 4pc Dũng Sĩ [52.4% CR · 2,816 DEF] · Anastasya 2/6/6 · Xianyun 210.1% ER · Biển Kỷ Nguyên Cũ 19.1%)
 const ACTIONS = [
   // Bucket 1: Do now in-game (0 Resin or quick swap / artifact mainstat fix)
   { id: "a_ning", bucket: "now", tag: "Nhà Hát", shortFix: "✓ Đã lấy lại Cát ATK% · Nâng Ly Nham +20 · Nón CR%", name: "Ningguang", swapFrom: null, swapNote: "✓ Đã trả Cát HP% cho Furina (2,501 ATK) · Quyển Thiên Không R2", fixTitle: "Nâng Ly Nham (+0 → +20) & đổi Nón → CR%", fixSub: "CR đang 14.7% / 169.7% CD", setKey: null },
@@ -37,14 +37,14 @@ const ACTIONS = [
   { id: "a_ganyu", bucket: "now", tag: "Quickswap", shortFix: "✓ Lạc Hà 161% ER · Hoàn thiện 4pc Dấu Ấn", name: "Ganyu", swapFrom: null, swapNote: "✓ Đã đổi Lạc Hà Lv.90 R5 + 2pc Dấu Ấn (161.0% ER · 59.4/162.2 · 1,847 ATK)", fixTitle: "Thay 3pc Đoàn Hát còn lại (Cát/Ly/Nón) → đủ 4pc Dấu Ấn / Tông Thất", fixSub: "✓ Đã đạt 161.0% ER · Rất hợp cả Ayaka Đóng Băng lẫn đội 2 Băng Mitya + Yae + Diona C6 Ma Nữ", setKey: "esf" },
   { id: "a_diona", bucket: "now", tag: "Ma Nữ ✓", shortFix: "✓ Đã Ma Nữ · Đổi 4pc Thiên Nham / Tông Thất", name: "Diona", swapFrom: null, swapNote: "✓ Đã mở Ma Nữ (+3 Trảo Băng · +40% ST Tinh-Siêu Dẫn · +200 EM) · Cung Tế Lễ R3 · 24.4k HP · 199.8% ER", fixTitle: "Thay 2pc Thiếu Nữ (Hoa/Lông) → đủ 4pc Thiên Nham hoặc 4pc Tông Thất", fixSub: "Trảo Băng Ma Nữ tự bắn mỗi 3.5s ngoài sân kích 4pc Thiên Nham liên tục & kích 2 Ma Nữ cùng Yae Miko", setKey: "totm" },
 
-  // Bucket 2: Farm in unlocked regions (Snezhnaya 63%, Fontaine 72.7%, Inazuma 100%, Natlan 21%)
-  { id: "a_anastasya", bucket: "farm", tag: "7.3 · Ưu tiên #1", shortFix: "✓ Lv.90 · 2/4/4 · Elegy 90 · 4pc Ảo Tưởng · Ly+20 & Nón CR% · E/Q→9", name: "Anastasya", swapFrom: null, swapNote: "✓ Đã Lv.90 (2/4/4 · Tiếng Thở Dài Vô Tận Lv.90 R1 · 4pc Ảo Tưởng Vụn Vỡ · 2,439 ATK · 29.6/203.5 · 162.9% ER · Ly ATK% +16)", fixTitle: "0 Nhựa: Ly ATK% +16→+20 & Nón off-set → CR% · Nhựa: E/Q 4→8–9", fixSub: "CR nền đang 29.6% (cần Nón CR% ~55%+) · E/Q 4→8–9 để dọn trọn Tầng 12 kỳ 126 (Elegy buff cực đẹp cho Mitya)", setKey: "epochal" },
-  { id: "a_xilonen", bucket: "farm", tag: "Natlan", shortFix: "✓ Lv.90 E10 · 4pc Dũng Sĩ (3,101 DEF) · Đổi Nón CR% (24.4%)", name: "Xilonen", swapFrom: null, swapNote: "✓ Đã đủ 4pc Bức Tranh Dũng Sĩ Thành Tro Tàn (Lv.90 · 2/10/8 · Tây Phong 90 R5 · 3,101 DEF · 201.4% ER) — lưu ý Nón off-set DEF% làm CR tụt 54.0% → 24.4%!", fixTitle: "0 Nhựa: Đổi Nón off-set DEF% → Nón CR% (~55%+ nổ Tây Phong R5)", fixSub: "DEF dư cao (3,101) trong khi CR 24.4% dễ xịt hạt Tây Phong — đổi Nón CR% giữ ~2,550+ DEF & nổ hạt 100%", setKey: "cc" },
+  // Bucket 2: Farm in unlocked regions (Snezhnaya 64%, Fontaine 73.9% [Biển Kỷ Nguyên Cũ 19.1%], Nod-Krai 29%, Natlan 22%)
+  { id: "a_anastasya", bucket: "farm", tag: "7.3 · Ưu tiên #1", shortFix: "✓ Lv.90 · 2/6/6 · Elegy 90 · 4pc Ảo Tưởng · Ly+20 & Nón CR% · E/Q→9", name: "Anastasya", swapFrom: null, swapNote: "✓ Đã Lv.90 (2/6/6 · Tiếng Thở Dài Vô Tận Lv.90 R1 · 4pc Ảo Tưởng Vụn Vỡ · 2,439 ATK · 29.6/203.5 · 162.9% ER · Ly ATK% +16)", fixTitle: "0 Nhựa: Ly ATK% +16→+20 & Nón off-set → CR% · Nhựa: E/Q 6→8–9", fixSub: "CR nền đang 29.6% (cần Nón CR% ~55%+) · E/Q 6→8–9 để chốt nốt Tầng 12 kỳ 126 (Elegy buff cực đẹp cho Mitya)", setKey: "epochal" },
+  { id: "a_xilonen", bucket: "farm", tag: "Natlan ✓", shortFix: "✓ Lv.90 E10 · 4pc Dũng Sĩ (2,816 DEF · 52.4% CR ✓ · 207.9% ER)", name: "Xilonen", swapFrom: null, swapNote: "✓ Đã đổi Nón CR% (Giấc Mộng Thủy Tiên) trên 4pc Bức Tranh Dũng Sĩ Thành Tro Tàn (Lv.90 · 2/10/8 · Tây Phong 90 R5 · 2,816 DEF · 52.4/90.4 · 207.9% ER)", fixTitle: "✓ Đã hoàn thiện trọn bộ 4pc Dũng Sĩ + 52.4% CR + 207.9% ER + 2,816 DEF!", fixSub: "✓ Đã khắc phục cảnh báo CR (Tây Phong nổ hạt mượt 100%, DEF >2,800, E10) — dồn nhựa sang Anastasya", setKey: "cc" },
   { id: "a_furina", bucket: "farm", tag: "Fontaine", shortFix: "✓ Double Crown 4/10/10 (Q10!) · Mượn Lông Candace · 4pc Đoàn Kịch", name: "Furina", swapFrom: null, swapNote: "✓ Đã vương miện Q10 (4/10/10!) · 40,538 HP · 53.0/161.2 · 4pc Thiên Nham", fixTitle: "Mượn Lông Thiên Nham của Candace (12.8 CR/17.1 CD) · Farm 4pc Đoàn Kịch", fixSub: "Đã chốt trọn 4/10/10 · Nhựa ưu tiên 4pc Ảo Tưởng (Mitya + Yae), 4pc Dũng Sĩ (Xilonen) & 4pc Đoàn Kịch", setKey: "gt" },
   { id: "a_neuv", bucket: "farm", tag: "Fontaine", shortFix: "✓ Đã chốt 4pc Thợ Săn (35.4k HP · 62.9/224.8)", name: "Neuvillette", swapFrom: null, swapNote: "✓ Đã sang 4pc Thợ Săn + Ly ST Thủy (35,458 HP · 62.9/224.8 = 98.9% CR thực · 116.8% ER · 68 EM)", fixTitle: "✓ Đã chốt 4pc Thợ Săn Marechaussee + Ly ST Thủy (98.9% CR thực)", fixSub: "35.4k HP · 62.9% CR (+36% Thợ Săn = 98.9% CR) / 224.8% CD · Chốt rất đẹp, chuyển nhựa sang Xilonen & Furina", setKey: "mh" },
   { id: "a_chiori", bucket: "farm", tag: "Inazuma", shortFix: "✓ 4/8/6 (E→8) · Ly Nham +20 · Nâng E 8→9", name: "Chiori", swapFrom: null, swapNote: "✓ Đã nâng E lên 8 (4/8/6) · Ly ST Nham +20 (46.6%) · Cát DEF% chuẩn (2,163 DEF · 60.2/71.0)", fixTitle: "Nâng tiếp E 8 → 9 (tùy chọn) · Thêm substat STBK (71% → 120%+)", fixSub: "✓ Đã đạt mốc E8 rất ổn · Còn tìm mảnh Đoàn Kịch nhiều STBK", setKey: "gt" },
   { id: "a_jean", bucket: "farm", tag: "Tráp TDV", shortFix: "Nâng Ống Đồng 90 · Ly ATK +20 · VV", name: "Jean", swapFrom: null, swapNote: "✓ Đã nhận Ống Đồng Lv.50 R2 (189.3% ER) · Tây Phong R5 Lv.70 ở Layla", fixTitle: "Nâng Ống Đồng 50 → 90 · Ly ATK +20 · Ép 4pc Bóng Hình", fixSub: "Hoàn thiện bộ 4pc VV trừ 40% kháng & lên Ống Đồng đủ Nạp >200%", setKey: "vv" },
-  { id: "a_venti", bucket: "farm", tag: "Cường hóa", shortFix: "Đang cầm Cánh Thiên Không 90 · Nâng 4 món TDV +0 → +20", name: "Venti", swapFrom: null, swapNote: "Đang cầm Cánh Thiên Không Lv.90 R1 (đã chuyển Tiếng Thở Dài Vô Tận sang Anastasya · 141.5% ER)", fixTitle: "4 món TDV trên HoYoLAB vẫn ở +0", fixSub: "Nâng Lông/Cát EM/Ly Phong/Nón lên +20 (đã đủ 4pc Bóng Hình)", setKey: "vv" },
+  { id: "a_venti", bucket: "farm", tag: "Cường hóa", shortFix: "✓ Cánh Thiên Không 90 (42.6/98.7 · 1,361 ATK) · Nâng nốt TDV +20", name: "Venti", swapFrom: null, swapNote: "Đang cầm Cánh Thiên Không Lv.90 R1 (1,361 ATK · 42.6/98.7 · 135.7% ER · 72 EM · đã chuyển Elegy sang Anastasya)", fixTitle: "Hoàn thiện nốt các mảnh 4pc Bóng Hình chưa +20", fixSub: "Chỉ số đã nhích từ 30.9/87.1 → 42.6/98.7 (1,361 ATK) · Kéo full +20 khi dư phôi", setKey: "vv" },
   { id: "a_navia", bucket: "farm", tag: "Tối ưu", shortFix: "✓ 6/10/10 · 61.0/220.5 (đổi Nón CD) · Tráp 4pc Tiếng Đêm", name: "Navia", swapFrom: null, swapNote: "Đổi sang Nón STBK 62.2% (61.0% CR / 220.5% CD · 2,001 ATK · 114.2% ER · 6/10/10 — đang mượn Nón của Faruzan)", fixTitle: "Đẩy lại CR ~70%+ (hoặc giữ Nón CR%) · Ép Tráp 4pc Tiếng Đêm", fixSub: "CD vọt lên 220.5% (2,001 ATK) nhưng CR hạ xuống 61.0% & Faruzan bị trống Nón — ép Tráp 4pc Tiếng Đêm", setKey: "nw" },
 
   // Bucket 3: Snezhnaya unlocked (62%, 165 Iceculus) — start farming!
@@ -136,19 +136,19 @@ const CHAR_GUIDES = {
   },
   Anastasya: {
     mainStats: "Cát ATK% (hoặc ER%) · Ly ATK% / ST Băng · Nón CR% (tạm 4pc Ảo Tưởng) hoặc STBK (4pc Epochal)",
-    targets: "✓ Đã Lv.90 C0 (2/4/4 · Elegy 90 · 4pc Ảo Tưởng · 2,439 ATK · 29.6/203.5 · 162.9% ER) · Mục tiêu: E/Q 8–10 · CR ~55%+",
+    targets: "✓ Đã Lv.90 C0 (2/6/6 · Elegy 90 · 4pc Ảo Tưởng · 2,439 ATK · 29.6/203.5 · 162.9% ER) · Mục tiêu: E/Q 8–10 · CR ~55%+",
     steps: [
-      "✓ Đã lên Lv.90 (2/4/4), cầm Tiếng Thở Dài Vô Tận Lv.90 R1 (buff +100 EM & +20% ATK cho Mitya) & đủ 4pc Ảo Tưởng Vụn Vỡ (2,439 ATK · 162.9% ER).",
-      "0 Nhựa ngay trước Tầng 12: nâng nốt Ly ATK% +16 → +20 và đổi Nón off-set STBK → Nón CR% để kéo CR 29.6% → ~55% (ổn định hơn nhiều).",
-      "Nhựa ưu tiên kéo thiên phú E (4 → 8–10) & Q (4 → 8–9) bằng sách Charity; dài hạn nếu chơi đứng sân Honor thì mượn lại Cánh Thiên Không từ Venti.",
+      "✓ Đã lên Lv.90, kéo thiên phú 2/4/4 → 2/6/6, cầm Tiếng Thở Dài Vô Tận Lv.90 R1 (buff +100 EM & +20% ATK cho Mitya) & đủ 4pc Ảo Tưởng (2,439 ATK · 162.9% ER) vừa clear 12-2 (29★).",
+      "0 Nhựa ngay trước 12-3: nâng nốt Ly ATK% +16 → +20 và đổi Nón off-set STBK → Nón CR% để kéo CR 29.6% → ~55% (ổn định hơn nhiều).",
+      "Nhựa ưu tiên kéo thiên phú E (6 → 8–10) & Q (6 → 8–9) bằng sách Charity; dài hạn nếu chơi đứng sân Honor thì mượn lại Cánh Thiên Không từ Venti.",
     ],
   },
   Xilonen: {
     mainStats: "Cát DEF%/ER% · Ly DEF% · Nón CR% (Tây Phong) hoặc DEF% (Sáo Ezpitzal)",
-    targets: "✓ Đã Lv.90 C0 · Crown E10 · 4pc Dũng Sĩ (3,101 DEF · 201.4% ER) · Cảnh báo: CR tụt 24.4% (cần Nón CR%)",
+    targets: "✓ Đã Lv.90 C0 · Crown E10 · 4pc Dũng Sĩ (2,816 DEF · 52.4% CR ✓ · 207.9% ER) · Hoàn thiện 100%!",
     steps: [
-      "✓ Đã chốt Lv.90, vương miện E10 (2/10/8), Tây Phong Lv.90 R5 và đủ bộ 4pc Bức Tranh Dũng Sĩ Thành Tro Tàn (3,101 DEF · 201.4% ER)!",
-      "0 Nhựa ngay trước La Hoàn: đổi Nón off-set DEF% → Nón CR% (kéo 24.4% → ~55% CR để Tây Phong R5 nổ hạt ổn định cho Neuvillette/Furina; vẫn dư ~2,550+ DEF).",
+      "✓ Đã chốt Lv.90, vương miện E10 (2/10/8), Tây Phong Lv.90 R5, đủ 4pc Bức Tranh Dũng Sĩ Thành Tro Tàn và đổi sang Nón CR% (2,816 DEF · 52.4% CR · 207.9% ER)!",
+      "Mọi ngưỡng DEF (>2,400), CR nổ Tây Phong (>50%) và ER (>200%) đều đã vượt chuẩn — không cần tốn thêm nhựa cho Xilonen nữa.",
     ],
   },
   Nilou: {
@@ -266,12 +266,12 @@ const CHAR_GUIDES = {
     ],
   },
   Xianyun: {
-    mainStats: "Cát ER% (≥160% ER) · Ly ATK% · Nón ATK% (4pc Bóng Hình Màu Xanh)",
-    targets: "✓ Đã lên 3,149 ATK · 151.2% ER · 74.6/99.7 · Quyển Thiên Không Lv.90 (4pc Bóng Hình)",
+    mainStats: "Cát ER% (≥180% ER) · Ly ATK% · Nón ATK% (4pc Bóng Hình Màu Xanh)",
+    targets: "✓ Đã đổi Cát ER%: 210.1% ER · 2,675 ATK · 66.1/88.1 · Quyển Thiên Không Lv.90 (4pc Bóng Hình)",
     steps: [
-      "✓ Đã lắp lại Lông Bóng Hình + đổi sang Ly ATK% (Như Sấm) kéo ATK nhảy từ 2,651 → 3,149 ATK (+498 ATK cho buff Đánh Đáp & Heal!).",
-      "Giữ 4pc Bóng Hình Màu Xanh & Quyển Thiên Không Lv.90 R1; tìm thêm 10% substat ER (151.2% → 160%+) nếu đi đội thiếu pin Phong.",
-      "Tùy chọn đổi Nón CR% → Nón ATK% có dòng phụ ER khi dư mảnh để chạm mốc 3,400+ ATK.",
+      "✓ Đã chuyển sang Cát Hiệu Quả Nạp (Bóng Hình Màu Xanh), kéo Nạp từ 151.2% → 210.1% ER (xoay Nộ cực mượt 100% không thiếu Nạp khi đi cùng Hu Tao/Diluc Đánh Đáp).",
+      "Giữ 4pc Bóng Hình Màu Xanh & Quyển Thiên Không Lv.90 R1 (2,675 ATK · 66.1/88.1).",
+      "Tùy chọn đổi Nón CR% → Nón ATK% có dòng phụ Nạp khi dư mảnh để kéo ATK từ 2,675 lên lại 3,000+.",
     ],
   },
   Ganyu: {
@@ -452,13 +452,13 @@ const COLLECT_WEAPONS = [
 ];
 
 const FARM_DAYS = [
-  { key: 1, short: "T2", title: "Thứ 2", chars: ["Anastasya", "Mitya", "Chiori"], resinChips: ["3× Boss Tuần", "Anastasya (Lv.70→90 · E/Q)", "Boss Snezhnaya (Mitya)"], extra: "Anastasya đã Lv.70 (1/3/1) ✓ · Đẩy lên 80/90 để leo Tầng 12 La Hoàn 126" },
-  { key: 2, short: "T3", title: "Thứ 3", chars: ["Anastasya", "Furina", "Nilou"], resinChips: ["4pc Epochal Advent (7.3)", "4pc Đoàn Kịch (Furina)", "Kiếm Bến Tàu 70→90 (Nilou)"], extra: "Farm Shadow-Tarnished Scars (Novokitezhgrad, Snezhnaya) cho Anastasya" },
-  { key: 3, short: "T4", title: "Thứ 4", chars: ["Anastasya", "Chiori", "Mitya"], resinChips: ["4pc Epochal Advent (Anastasya)", "Sách Ánh Sáng (Chiori E8→9)", "4pc Ảo Tưởng (Mitya)"], extra: "Tăng tốc kéo Anastasya Lv.70→90 & sách Snezhnaya" },
-  { key: 4, short: "T5", title: "Thứ 5", chars: ["Anastasya", "Xilonen", "Furina"], resinChips: ["4pc Epochal Advent (Anastasya)", "Bí cảnh Tội Lỗi (Furina)", "4pc Dũng Sĩ (Xilonen)"], extra: "Xilonen đã xong E10 (2/10/8) ✓ · Ưu tiên bí cảnh mới 7.3 cho Anastasya" },
-  { key: 5, short: "T6", title: "Thứ 6", chars: ["Anastasya", "Furina", "Nilou"], resinChips: ["Boss / Sách Anastasya (E3→9+)", "4pc Đoàn Kịch (Furina)", "Chốt Bến Tàu 90"], extra: "Kéo Băng Thần Anastasya lên 80/90 + E/Q 8+ dứt điểm Tầng 12 La Hoàn" },
-  { key: 6, short: "T7", title: "Thứ 7", chars: ["Anastasya", "Mitya", "Yae Miko"], resinChips: ["4pc Epochal Advent (Anastasya)", "4pc Ảo Tưởng (Mitya + Yae)", "Leo Tầng 12 & 11-1 (25→36★)"], extra: "Đẩy nốt 2★ phòng 11-1 & càn quét Tầng 12 kỳ 126" },
-  { key: 0, short: "CN", title: "Chủ Nhật", chars: ["Anastasya", "Mitya", "Valeriy"], resinChips: ["Tất cả sách (Anastasya & Mitya)", "4pc Epochal Advent", "4pc Ảo Tưởng"], extra: "Anastasya đang 2,139 ATK (49/202) ✓ — kéo Lv.90 + E/Q + 4pc Epochal!" },
+  { key: 1, short: "T2", title: "Thứ 2", chars: ["Anastasya", "Mitya", "Chiori"], resinChips: ["3× Boss Tuần", "Anastasya (E/Q 6→9+)", "Boss Snezhnaya (Mitya)"], extra: "✓ Xilonen 4pc Dũng Sĩ + 52.4% CR xong 100%! Dồn nhựa sang Anastasya E/Q→9+" },
+  { key: 2, short: "T3", title: "Thứ 3", chars: ["Anastasya", "Furina", "Nilou"], resinChips: ["4pc Epochal Advent (7.3)", "4pc Đoàn Kịch (Furina)", "Kiếm Bến Tàu 70→90 (Nilou)"], extra: "Farm thêm 4pc Epochal (Anastasya) hoặc 4pc Đoàn Kịch (Furina)" },
+  { key: 3, short: "T4", title: "Thứ 4", chars: ["Anastasya", "Chiori", "Mitya"], resinChips: ["4pc Ảo Tưởng / Epochal (Anastasya)", "Sách Ánh Sáng (Chiori E8→9)", "4pc Ảo Tưởng (Mitya)"], extra: "Kéo E/Q Anastasya 6→9+ & hoàn thiện 4pc Ảo Tưởng cho Mitya/Yae" },
+  { key: 4, short: "T5", title: "Thứ 5", chars: ["Anastasya", "Furina", "Neuvillette"], resinChips: ["4pc Epochal Advent (Anastasya)", "Bí cảnh Tội Lỗi (Furina)"], extra: "Xianyun đã 210% ER ✓ · Dồn nhựa sang Anastasya & Furina" },
+  { key: 5, short: "T6", title: "Thứ 6", chars: ["Anastasya", "Furina", "Nilou"], resinChips: ["Sách Charity (Anastasya E/Q 6→9+)", "4pc Đoàn Kịch (Furina)", "Chốt Bến Tàu 90"], extra: "Kéo Băng Thần Anastasya E/Q 8–9 dứt điểm 12-3 (29→33★+)" },
+  { key: 6, short: "T7", title: "Thứ 7", chars: ["Anastasya", "Mitya", "Yae Miko"], resinChips: ["Sách Charity (Anastasya · Mitya)", "4pc Ảo Tưởng (Mitya + Yae)", "Vét 12-3 & 11-1 (29→36★)"], extra: "Đẩy nốt 12-3 & 11-1 kỳ 126" },
+  { key: 0, short: "CN", title: "Chủ Nhật", chars: ["Anastasya", "Mitya", "Valeriy"], resinChips: ["Tất cả sách (Anastasya & Mitya)", "4pc Epochal Advent", "4pc Ảo Tưởng"], extra: "Xilonen & Xianyun đã vào guồng ✓ — dồn Chủ Nhật cho Anastasya & Mitya!" },
 ];
 
 const THEATER_SPECIAL = {
@@ -678,16 +678,16 @@ const MODES = {
     items: [
       {
         title: "Neuvillette + Furina + Xilonen",
-        sub: "✓ Xilonen 4pc Dũng Sĩ (3,101 DEF · E10) · Đổi Nón CR% (đang 24.4%)",
-        note: "✓ Xilonen đã đủ 4pc Dũng Sĩ Thành Tro (Lv.90 · 2/10/8 · Tây Phong 90 · 3,101 DEF · 201.4% ER) — chỉ cần đổi Nón off-set DEF% → Nón CR% (24.4%→55%) để Tây Phong nổ hạt đều cho Neuv/Furina!",
+        sub: "✓ Xilonen 4pc Dũng Sĩ (2,816 DEF · 52.4% CR · E10) ✓ · Furina 55.7/172.0",
+        note: "✓ Xilonen đã hoàn thiện 100% (Lv.90 · 2/10/8 · Tây Phong 90 · 4pc Dũng Sĩ · 2,816 DEF · 52.4% CR ✓ · 207.9% ER)! Chỉ còn Furina sang 4pc Đoàn Kịch để chạm trần 98+",
         status: "ok",
         members: ["Neuvillette", "Furina", "Kaedehara Kazuha", "Xilonen"],
         power: {
-          cur: 95, proj: 98, curTier: "S+", projTier: "S+",
-          role: "AOE · Đơn", tags: ["st", "aoe", "upgrade"], badge: "✓ Xilonen 4pc Dũng Sĩ",
-          short: "Neuv+Xilonen", labelPos: "left", cost: "0 Nhựa",
-          chips: ["Xilonen Nón CR% (Tây Phong)", "Furina 4pc Đoàn Kịch"],
-          upgrade: "✓ Xilonen đã chốt Lv.90 + Crown E10 + 4pc Dũng Sĩ (3,101 DEF) · Đổi Nón CR% & Furina 4pc Đoàn Kịch",
+          cur: 97, proj: 98, curTier: "S+", projTier: "S+",
+          role: "AOE · Đơn", tags: ["st", "aoe", "upgrade"], badge: "✓ Xilonen 4pc Dũng Sĩ 52% CR",
+          short: "Neuv+Xilonen", labelPos: "left", cost: "Gần hoàn thiện",
+          chips: ["Furina 4pc Đoàn Kịch"],
+          upgrade: "✓ Xilonen đã hoàn thiện 100% (4pc Dũng Sĩ · 52.4% CR · 2,816 DEF · E10) · Chỉ còn Furina 4pc Đoàn Kịch",
         },
       },
       {
@@ -762,16 +762,16 @@ const MODES = {
       },
       {
         title: "Hu Tao Đánh Đáp",
-        sub: "Tạm 4pc Hồi Ức · 62k → 82k (S)",
-        note: "Chưa farm Thợ Săn vẫn đánh tạm 4pc Hồi Ức được · ✓ Xianyun đã lên 3,149 ATK (151.2% ER) · Farm ké Thợ Săn sau",
+        sub: "✓ Xianyun 210.1% ER (Cát ER%) · Tạm 4pc Hồi Ức · 62k → 82k (S)",
+        note: "✓ Xianyun đã lên Cát ER% (210.1% ER · 2,675 ATK · xoay Nộ cực mượt) · Hu Tao đánh tạm 4pc Hồi Ức được ngay, farm ké Thợ Săn sau",
         status: "warn",
         members: ["Hu Tao", "Furina", "Yelan", "Xianyun"],
         power: {
-          cur: 62, proj: 82, curTier: "A+", projTier: "S",
-          role: "Đơn · Đánh Đáp", tags: ["st", "upgrade"], badge: "✓ Xianyun 3.1k ATK",
+          cur: 65, proj: 82, curTier: "A+", projTier: "S",
+          role: "Đơn · Đánh Đáp", tags: ["st", "upgrade"], badge: "✓ Xianyun 210% ER",
           short: "Hu Tao Plunge", labelPos: "right", cost: "1 bí cảnh",
-          chips: ["Xianyun thêm ~10% ER", "Farm ké 4pc Thợ Săn + Cát EM", "Furina 4pc Đoàn Kịch"],
-          upgrade: "✓ Xianyun đã đạt 3,149 ATK (Ly ATK%) — Farm ké 4pc Thợ Săn + Cát EM khi farm Fontaine cho Neuv/Furina",
+          chips: ["Farm ké 4pc Thợ Săn + Cát EM", "Furina 4pc Đoàn Kịch"],
+          upgrade: "✓ Xianyun đã đạt 210.1% ER (Cát ER%) — Farm ké 4pc Thợ Săn + Cát EM khi farm Fontaine cho Neuv/Furina",
         },
       },
       {
@@ -860,16 +860,16 @@ const MODES = {
       },
       {
         title: "Navia + Xilonen + Furina",
-        sub: "✓ Navia 61.0/220.5 + Xilonen 4pc Dũng Sĩ E10 + Furina 4/10/10",
-        note: "Navia 6/10/10 (61.0/220.5) + Xilonen Lv.90 E10 4pc Dũng Sĩ (3,101 DEF · -36% kháng, đổi Nón CR% nổ Tây Phong) + Furina 4/10/10 + Bennett",
+        sub: "✓ Navia 61.0/220.5 + Xilonen 4pc Dũng Sĩ (52.4% CR · E10) ✓ + Furina 4/10/10",
+        note: "Navia 6/10/10 (61.0/220.5) + Xilonen Lv.90 E10 4pc Dũng Sĩ (2,816 DEF · 52.4% CR ✓ nổ Tây Phong đều) + Furina 4/10/10 + Bennett",
         status: "ok",
         members: ["Navia", "Xilonen", "Furina", "Bennett"],
         power: {
-          cur: 78, proj: 86, curTier: "S", projTier: "S",
+          cur: 80, proj: 86, curTier: "S", projTier: "S",
           role: "Phá khiên · Nuke Nham", tags: ["st", "upgrade"], badge: "✓ Xilonen 4pc Dũng Sĩ",
           short: "Navia+Xilonen", labelPos: "left", cost: "Trung bình",
-          chips: ["Xilonen Nón CR%", "Đẩy lại CR Navia 61%→70%+"],
-          upgrade: "✓ Xilonen đã E10 + 4pc Dũng Sĩ · Đổi Nón CR% Xilonen · Navia đẩy CR 70%+ & 4pc Tiếng Đêm · Furina 4pc Đoàn Kịch",
+          chips: ["Đẩy lại CR Navia 61%→70%+ · 4pc Tiếng Đêm", "Furina 4pc Đoàn Kịch"],
+          upgrade: "✓ Xilonen đã xong 100% (E10 + 4pc Dũng Sĩ + 52.4% CR) · Navia đẩy CR 70%+ & 4pc Tiếng Đêm · Furina 4pc Đoàn Kịch",
         },
       },
       {
@@ -916,30 +916,30 @@ const MODES = {
       },
       {
         title: "Mitya + Anastasya · Tinh-Siêu Dẫn",
-        sub: "✓ Anastasya Lv.90 (2/4/4 · Elegy 90 · 4pc Ảo Tưởng) + Mitya 10/8/8 + Yae 82/226",
-        note: "✓ Anastasya đã lên Lv.90 + Elegy R1 (+100 EM & +20% ATK cho Mitya) + 4pc Ảo Tưởng (2,439 ATK · 162.9% ER)! Nâng Ly +16→+20, đổi Nón CR% (29.6%→55%+) & kéo E/Q 4→9+ chạm trần 100+",
+        sub: "✓ Anastasya Lv.90 (2/6/6 · Elegy 90 · 4pc Ảo Tưởng) + Mitya 10/8/8 + Yae 82/226",
+        note: "✓ Đã gánh thẳng La Hoàn 12-1 & 12-2 (2★/2★ · tổng 29★)! Anastasya 2/6/6 + Elegy R1 (+100 EM & +20% ATK cho Mitya) + 4pc Ảo Tưởng (2,439 ATK · 162.9% ER). Nâng Ly +20, Nón CR% & E/Q 6→9+ chạm trần 100+",
         status: "ok",
         members: ["Mitya", "Anastasya", "Yae Miko", "Diona"],
         power: {
-          cur: 80, proj: 100, curTier: "S", projTier: "S+",
-          role: "Meta 7.3 · Băng Thần", tags: ["st", "aoe", "upgrade"], badge: "✓ Lv.90 · Elegy + 4pc Ảo Tưởng",
-          short: "Mitya+Anastasya", labelPos: "right", cost: "Sách E/Q 4→9+",
-          chips: ["Anastasya E/Q 4→9+ · Ly +20 · Nón CR%", "Mitya + Yae 4pc Ảo Tưởng"],
-          upgrade: "✓ Anastasya Lv.90 + Elegy 90 + 4pc Ảo Tưởng · Nâng Ly +20, Nón CR% & E/Q 4→9+ · Farm 4pc Ảo Tưởng (Mitya & Yae)",
+          cur: 83, proj: 100, curTier: "S", projTier: "S+",
+          role: "Meta 7.3 · Băng Thần", tags: ["st", "aoe", "upgrade"], badge: "✓ 2/6/6 · Clear 12-2 (29★)",
+          short: "Mitya+Anastasya", labelPos: "right", cost: "Sách E/Q 6→9+",
+          chips: ["Anastasya E/Q 6→9+ · Ly +20 · Nón CR%", "Mitya + Yae 4pc Ảo Tưởng"],
+          upgrade: "✓ Anastasya Lv.90 (2/6/6) + Elegy 90 + 4pc Ảo Tưởng · Nâng Ly +20, Nón CR% & E/Q 6→9+ · Farm 4pc Ảo Tưởng (Mitya & Yae)",
         },
       },
       {
         title: "Anastasya + Furina + Xilonen",
-        sub: "Anastasya Lv.90 (2/4/4 · 4pc Ảo Tưởng) · Furina 4/10/10 · Xilonen 4pc Dũng Sĩ",
-        note: "Anastasya Nhấn giữ E (Honor · chơi đứng sân nên mượn lại Cánh Thiên Không từ Venti) hưởng trọn Furina 4/10/10 + Kazuha 4pc VV + Xilonen Lv.90 E10 4pc Dũng Sĩ (-36% kháng & +40% DMG)",
+        sub: "Anastasya Lv.90 (2/6/6 · 4pc Ảo Tưởng) · Furina 4/10/10 · Xilonen 4pc Dũng Sĩ ✓",
+        note: "Anastasya Nhấn giữ E (Honor · chơi đứng sân mượn lại Cánh Thiên Không từ Venti) hưởng trọn Furina 4/10/10 + Kazuha 4pc VV + Xilonen Lv.90 E10 4pc Dũng Sĩ (52.4% CR ✓ · 2,816 DEF)",
         status: "warn",
         members: ["Anastasya", "Furina", "Kaedehara Kazuha", "Xilonen"],
         power: {
-          cur: 74, proj: 94, curTier: "S", projTier: "S+",
-          role: "Meta 7.3 · Đứng sân", tags: ["st", "aoe", "upgrade"], badge: "Lv.90 + Xilonen 4pc Dũng Sĩ",
-          short: "Anastasya Carry", labelPos: "left", cost: "Sách E/Q 4→9+ · Nón CR%",
-          chips: ["Anastasya E/Q 4→9+ · Nón CR%", "Mượn Cánh Thiên Không (nếu đứng sân)", "Furina 4pc Đoàn Kịch"],
-          upgrade: "✓ Anastasya Lv.90 + 4pc Ảo Tưởng · ✓ Xilonen 4pc Dũng Sĩ (đổi Nón CR%) · Kéo E/Q 4→9+ & mượn lại Cánh Thiên Không khi đứng sân",
+          cur: 77, proj: 94, curTier: "S", projTier: "S+",
+          role: "Meta 7.3 · Đứng sân", tags: ["st", "aoe", "upgrade"], badge: "2/6/6 + Xilonen 52% CR ✓",
+          short: "Anastasya Carry", labelPos: "left", cost: "Sách E/Q 6→9+ · Nón CR%",
+          chips: ["Anastasya E/Q 6→9+ · Nón CR%", "Mượn Cánh Thiên Không (nếu đứng sân)", "Furina 4pc Đoàn Kịch"],
+          upgrade: "✓ Xilonen 4pc Dũng Sĩ 52.4% CR xong 100% · Kéo Anastasya E/Q 6→9+ & mượn lại Cánh Thiên Không khi đứng sân",
         },
       },
     ],
@@ -948,37 +948,37 @@ const MODES = {
     label: "La Hoàn",
     items: [
       {
-        title: "12 Nửa 1 · Mitya + Anastasya (Kỳ 126 · 19/12 vào 12-1)",
-        sub: "+75% ST Tinh-Siêu Dẫn · Uyên Nguyệt Khiên True DMG mỗi 3s",
-        note: "Mitya 10/8/8 (139k max hit) + Anastasya Lv.90 (Elegy +100 EM/20% ATK · 4pc Ảo Tưởng) + Yae 82/226 + Diona C6. Phá nhanh khiên Lôi Winged Lion 12-1, dồn Construct 12-2 & Volkodlak 12-3 (đổi Diona → Layla nếu cần khiên dày hơn).",
+        title: "12 Nửa 1 · Mitya + Anastasya (Đã qua 12-1 & 12-2 · 29/36★)",
+        sub: "+75% ST Tinh-Siêu Dẫn · 12-1 (2★) · 12-2 (2★) · Chốt nốt 12-3",
+        note: "Đội thực chiến đang chạy La Hoàn 12-1 & 12-2: Mitya 10/8/8 + Anastasya 2/6/6 (Elegy 90 · 4pc Ảo Tưởng) + Yae 82/226 + Diona C6. Đổi Nón off-set STBK → CR% cho Anastasya (29.6%→55%) & kéo E/Q 6→8+ để bứt 3★!",
         status: "ok",
         members: ["Mitya", "Anastasya", "Yae Miko", "Diona"],
       },
       {
-        title: "12 Nửa 1 · Mitya + Yae + Ganyu (Nếu tách Anastasya)",
-        sub: "+75% ST Tinh-Siêu Dẫn (12-1 Sư Tử · 12-2 Cỗ Máy · 12-3 Volkodlak)",
-        note: "Phương án dự phòng dùng Ganyu Lạc Hà (161% ER) + Layla khiên cơ động — dùng khi đưa Anastasya xuống Nửa 2 hoặc cần thêm khiên dày ăn True DMG Crowning Moon.",
+        title: "12 Nửa 2 · Raiden + Kazuha + Quốc Dân (Đang chạy 12-1 & 12-2 · 218k!)",
+        sub: "✓ Raiden strongest strike 218,063 · Khuếch Tán Hỏa phá Sói Băng 12-2",
+        note: "Đội Nửa 2 thực chiến đã vượt 12-1 & 12-2 (2★/2★): Raiden (218k!) + Kazuha Khuếch Tán Hỏa + Xiangling + Bennett C6 phá khiên Sói Băng 12-2 rất mượt. Lên 12-3 có thể đổi sang Neuv + Xilonen nếu cần khiên Kết Tinh phản Rồng Đất.",
         status: "ok",
-        members: ["Mitya", "Yae Miko", "Ganyu", "Layla"],
+        members: ["Raiden Shogun", "Kaedehara Kazuha", "Xiangling", "Bennett"],
       },
       {
-        title: "12 Nửa 2 · Neuv + Furina + Kazuha + Xilonen (Chủ lực)",
-        sub: "+75% ST Thủy (Khuếch Tán) · Đổi Nón CR% Xilonen trước khi vào",
-        note: "✓ Xilonen đã Lv.90 E10 4pc Dũng Sĩ (3,101 DEF) — đổi Nón off-set DEF%→CR% (24.4%→55%) cho Tây Phong nổ hạt! Kazuha Khuếch Tán kích +75% ST Thủy (12-1 Fallen Vigil · 12-2 Sói Băng); ở 12-3 Rồng Đất Băng nhặt mảnh Kết Tinh phản Mưa Nguyên Sơ (hoặc thay Xilonen → Zhongli C1 riêng 12-3).",
+        title: "12 Nửa 2 · Neuv + Furina + Kazuha + Xilonen (Chốt 3★ & 12-3)",
+        sub: "✓ Xilonen đã 52.4% CR (4pc Dũng Sĩ · 2,816 DEF) · Phản đòn 12-3",
+        note: "✓ Xilonen đã đổi sang Nón CR% (52.4% CR · 2,816 DEF · 207.9% ER · E10) — sẵn sàng cùng Neuv + Furina + Kazuha gánh sạch Tầng 12 (ở 12-2 tắt Thủy pha Hồn Sói dùng Hỏa/Khuếch Tán, ở 12-3 nhặt Kết Tinh phản Mưa Nguyên Sơ)!",
         status: "ok",
         members: ["Neuvillette", "Furina", "Kaedehara Kazuha", "Xilonen"],
       },
       {
-        title: "12 Nửa 2 · Diluc Đánh Đáp (Phá khiên Sói Băng 12-2)",
-        sub: "Khuếch Tán Hỏa (+75% ST Hỏa) trị Sói Băng 12-2",
-        note: "Nếu Sói Băng 12-2 cần phá khiên Băng tốc độ cao, dùng Diluc (4pc Ma Nữ) + Xianyun 3.1k ATK (Khuếch Tán Hỏa kích +75% ST) + Furina 4/10/10 + Bennett C6.",
+        title: "12 Nửa 2 · Diluc Đánh Đáp (Xianyun 210% ER · Phá khiên Sói Băng)",
+        sub: "✓ Xianyun vừa lên 210.1% ER · Khuếch Tán Hỏa trị 12-2",
+        note: "Nếu muốn phá khiên Băng Sói 12-2 nhanh nhất mà giữ đội: Diluc (4pc Ma Nữ · 58.4% CR) + Xianyun 210.1% ER + Furina 4/10/10 + Bennett C6.",
         status: "ok",
         members: ["Diluc", "Furina", "Xianyun", "Bennett"],
       },
       {
-        title: "11-1 Vét 2★ → 27★ (Lấy 50 NT) · Gom Quái + Dồn DPS",
-        sub: "Chi tiết HoYoLAB 11-3 (25/36★) · Còn 2★ phòng 11-1",
-        note: "Phòng 11-1 hiện mới 1/3★ (11-2 & 11-3 đã 3/3★): mang Neuv + Furina + Kazuha (gom quái) + Xilonen (đổi Nón CR%) kèm Mitya + Anastasya + Yae + Diona để chốt nốt 2★ (50 NT).",
+        title: "11-1 Vét 2★ → 31★+ (Tầng 11 đang 7/9★ · Còn 50 NT)",
+        sub: "La Hoàn 126 đang 12-2 (29/36★) · Còn 2★ phòng 11-1 & 5★ Tầng 12",
+        note: "Phòng 11-1 mới 1/3★ (11-2 & 11-3 đã 3/3★): mang Neuv + Furina + Kazuha (gom quái) + Xilonen (đã 52.4% CR ✓) kèm Mitya + Anastasya + Yae + Diona để chốt nốt 2★ (50 NT).",
         status: "ok",
         members: ["Neuvillette", "Furina", "Kaedehara Kazuha", "Xilonen"],
       },
@@ -991,9 +991,9 @@ const MODES = {
   meta: {
     label: "Meta 7.3",
     items: [
-      { title: "Build Ngay (7.3 · Ưu tiên #1)", sub: "✓ Anastasya Lv.90 (Elegy · 4pc Ảo Tưởng) · Xilonen 4pc Dũng Sĩ", note: "✓ Anastasya đã lên Lv.90 (2/4/4 · 2,439 ATK · 162.9% ER), nâng Ly +16→+20, đổi Nón CR% & kéo E/Q→9+ · Xilonen 3,101 DEF cần đổi Nón off-set → CR% (đang 24.4%)", status: "ok", members: ["Anastasya", "Xilonen", "Furina", "Neuvillette"] },
-      { title: "Snezhnaya 63% (170 Băng Đồng) · Natlan 21%", sub: "Thành tựu 1,239 · Bí cảnh 70 · La Hoàn 12-1", note: "✓ Đã cập nhật 19/12: Thành tựu 1,227→1,239 (+12), Băng Đồng 168→170, La Hoàn 126 tiến từ 11-3 → 12-1 (Mitya max hit 139k)", status: "ok", members: ["Mitya", "Anastasya", "Yae Miko", "Xilonen"] },
-      { title: "Mục Tiêu Roll Tiếp (77 NV · 311 roll)", sub: "301: 1/90 (50/50 · sau Anastasya @77) · 302: 20/80 · 200: 26/90", note: "311 roll (19/12 · +37: nổ Anastasya @77 thắng 50/50, Collei @70, +19 roll vũ khí) · Tích tiếp cho Odette / Columbina", status: "ok", members: ["Anastasya", "Xilonen", "Odette", "Columbina"] },
+      { title: "Build Ngay (7.3 · Ưu tiên #1)", sub: "✓ Xilonen 4pc Dũng Sĩ 52% CR xong! · Anastasya 2/6/6 · Xianyun 210% ER", note: "✓ Xilonen (2,816 DEF · 52.4% CR) & ✓ Xianyun (210.1% ER) đã chuẩn! Tiếp tục kéo Anastasya E/Q 6→8–9, nâng Ly +20, Nón CR% & Furina 4pc Đoàn Kịch", status: "ok", members: ["Anastasya", "Xilonen", "Xianyun", "Furina"] },
+      { title: "Snezhnaya 64% · Biển Kỷ Nguyên Cũ 19% · Nod-Krai 29% · Natlan 22%", sub: "Thành tựu 1,246 (+7) · +40 Rương · +14 Điểm dịch chuyển · La Hoàn 12-2 (29★)", note: "✓ Cập nhật 20/12: Biển Kỷ Nguyên Cũ 0→19.1% (Lucine 35), Nod-Krai mở 2 điểm cúng mới (Nuur 2 · Phòng TN 4), Lửa Tona 9, Snezhnaya 64% (171 Băng Đồng), La Hoàn 126 tiến lên 12-2 (29★)", status: "ok", members: ["Mitya", "Anastasya", "Raiden Shogun", "Xilonen"] },
+      { title: "Mục Tiêu Roll Tiếp (78 NV · +Lan Yan C0)", sub: "✓ Nhân vật thứ 78: Lan Yan C0 (Lv.20) · La Hoàn 29★ (Raiden 218k)", note: "311 roll (19/12) + tiếp tục tích từ mỏ map (Biển Kỷ Nguyên Cũ 19%, Natlan 22%, Nod-Krai 29%) — mục tiêu tiếp: Danica / Odette / Columbina", status: "ok", members: ["Anastasya", "Xilonen", "Lan Yan", "Columbina"] },
     ],
   },
 };
@@ -2832,17 +2832,17 @@ function renderFoot() {
     return `
       <div class="stage-foot">
         <div class="foot-title">
-          <span><strong>La Hoàn</strong> · ${esc(ab?.max_floor || "11-3")} (${esc(ab?.total_star ?? 25)}/36★)</span>
-          <span>Kỳ 16/12–16/01 (7.3 · Schedule 126): Nửa 1 +75% ST Tinh Quang · Nửa 2 +75% ST Phong</span>
+          <span><strong>La Hoàn</strong> · ${esc(ab?.max_floor || "12-2")} (${esc(ab?.total_star ?? 29)}/36★)</span>
+          <span>Kỳ 16/12–16/01 (7.3 · Schedule 126): Nửa 1 +75% ST Tinh-Siêu Dẫn · Nửa 2 Khuếch Tán +75% ST cùng nguyên tố</span>
         </div>
         <div class="abyss-chamber-grid">
           <div class="abyss-chamber-card">
-            <strong>12-1 · Sư Tử / Fallen Vigil</strong>
-            <span>Nửa 1: Mitya + Yae + Anastasya · Nửa 2: Neuv + Furina + Kazuha + Xilonen</span>
+            <strong>12-1 · Sư Tử / Fallen Vigil (2/3★)</strong>
+            <span>Nửa 1: Mitya + Yae + Anastasya · Nửa 2: Raiden Quốc Dân Kazuha (218k)</span>
           </div>
           <div class="abyss-chamber-card">
-            <strong>12-2 · Cỗ Máy / Sói Băng</strong>
-            <span>Nửa 1: Tinh-Siêu Dẫn · Nửa 2: Kazuha/Sunfire Jean Khuếch Tán Hỏa (tắt Thủy pha Hồn Sói!)</span>
+            <strong>12-2 · Cỗ Máy / Sói Băng (2/3★)</strong>
+            <span>Nửa 1: Tinh-Siêu Dẫn · Nửa 2: Kazuha Khuếch Tán Hỏa / Diluc Đánh Đáp</span>
           </div>
           <div class="abyss-chamber-card">
             <strong>12-3 · Volkodlak / Rồng Đất Cổ</strong>
@@ -2851,7 +2851,7 @@ function renderFoot() {
         </div>
         <div class="abyss-preview-bar">
           <span class="kpi-pill kpi-gold">Kỳ trước 16/11–16/12 (7.2)</span>
-          <span>Chốt ${esc(prev?.max_floor || "12-1")} (${esc(prev?.total_star ?? 28)}/36★) · Kỳ mới 16/12 đã lên ${esc(ab?.max_floor || "11-3")} (${esc(ab?.total_star ?? 25)}/36★: T10 9★ · T11 7★), còn 11-1 (+2★) & T12</span>
+          <span>Chốt ${esc(prev?.max_floor || "12-1")} (${esc(prev?.total_star ?? 28)}/36★) · Kỳ mới 16/12 đã lên ${esc(ab?.max_floor || "12-2")} (${esc(ab?.total_star ?? 29)}/36★: T10 9★ · T11 7★ · T12 4★), còn 11-1 (+2★) & 12-3!</span>
         </div>
       </div>
     `;

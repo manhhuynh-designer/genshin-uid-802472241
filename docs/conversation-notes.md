@@ -1,10 +1,19 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **19/12/2026 (`13:34`)** & lịch sử roll mới nhất (**311** lượt trên file export `19/12`, Version **7.3**, **77 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **20/12/2026 (`15:52`)** & lịch sử roll mới nhất (**311** lượt trên file export `19/12`, Version **7.3**, **78 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–19/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–20/12/2026
+
+- **Cập nhật chiều `20/12 15:52` (`+Lan Yan C0 [78 NV] · La Hoàn 126: 12-2 [29★] · Xilonen 4pc Dũng Sĩ 52.4% CR ✓ [2,816 DEF] · Anastasya 2/6/6 · Xianyun 210.1% ER · Biển Kỷ Nguyên Cũ 19.1%`):**
+  - **Nhân vật mới thứ 78 — `Lan Yan` (`Phong` 4★ Pháp Khí · `C0 · Lv.20 · 1/1/1 · Nhật Ký Học Sinh Lv.1`).**
+  - **`Xilonen` (`Lv.90 · 2/10/8 · Tây Phong 90 R5`):** ✓ **Đã đổi Nón `CR%` off-set (`Giấc Mộng Thủy Tiên`)** trên `4pc Bức Tranh Dũng Sĩ Thành Tro Tàn` — khắc phục triệt để cảnh báo CR thấp: **`24.4% → 52.4% CR`** (`2,816 DEF · 207.9% ER`), hoàn thiện 100%!
+  - **`Anastasya` (`Lv.90 · Elegy 90 · 4pc Ảo Tưởng`):** Nâng **E & Q `4 → 6`** (**`2/6/6`**), Hảo cảm `2 → 3`. Vẫn giữ `2,439 ATK · 29.6/203.5 CRIT · 162.9% ER` (nên nâng nốt Ly ATK% `+16→+20` & đổi Nón `CR%`).
+  - **`Xianyun` (`4pc Bóng Hình`):** Chuyển sang **Cát Hiệu Quả Nạp (`ER%`)** — Nạp nhảy **`151.2% → 210.1% ER`** (`2,675 ATK · 66.1/88.1`), xoay Nộ mượt 100%.
+  - **Điều chỉnh TDV khác:** `Diluc` đổi Ly Hỏa `Giấc Mộng Hoàng Kim` (**`51.8% → 58.4% CR`**, `2,616 ATK`); `Yoimiya` gắn tạm Ly Hỏa `Lửa Trắng Xám` (`45.6/186.0`); `Venti` tăng lên **`1,361 ATK · 42.6/98.7 CRIT · 135.7% ER`**; `Candace` **`124.6% → 135.0% ER`**.
+  - **La Hoàn Thâm Cảnh (`Schedule 126`):** Đẩy lên **`12-2 · 29/36★`** (Tầng 12-1 `2/3★` & 12-2 `2/3★` — *Nửa 1* `Mitya + Yae + Anastasya + Diona`, *Nửa 2* `Raiden + Kazuha + Xiangling + Bennett`, **`Raiden` strongest strike `218,063`**!).
+  - **Thám hiểm & Rương (`19/12 → 20/12`):** **Biển Kỷ Nguyên Cũ `0.0% → 19.1%`**, Fontaine `72.7% → 73.9%` (*Khu Nostoi* `17.4% → 46.0%`, *Lucine* `34 → 35`, Thủy Đồng `164 → 174` `+10`), **Nod-Krai `28.0% → 29.0%`** (*Mảng Đá Nuur* `0 → 2`, *Phòng Thí Nghiệm Lồng Vật Chất Hắc Thể Dạng Màn* `0 → 4`, *Biển Trăng Dạt Dào* `59.5% → 68.5%`, Nguyệt Đồng `84 → 87`), **Natlan `21.0% → 22.0%`** (*Lửa Tona* `8 → 9`, Hỏa Đồng `74 → 76`), **Snezhnaya `63.0% → 64.0%`** (Băng Đồng `170 → 171`), Thành tựu **`1,239 → 1,246`** (`+7`), Điểm dịch chuyển **`666 → 680`** (`+14`), Rương **`+1` Siêu Cấp / `+5` Hiếm / `+1` Kỳ Dị / `+20` Cao Cấp / `+13` Thường** (`+40` rương).
 
 - **Cập nhật trưa `19/12 13:34` (`Anastasya Lv.90 2/4/4 Elegy 90 4pc Ảo Tưởng · Xilonen 4pc Dũng Sĩ [3,101 DEF · CR 24.4%] · 311 roll · La Hoàn 126: 12-1`):**
   - **Lịch sử roll `19/12` (`311` lượt, `+37` so với `13/12`):** Thắng 50/50 nổ **`Anastasya` @77** (`16/12`), `Collei @70` ở `301`; thêm `19` roll Vũ Khí `302` (`Giai Điệu Gió Thoảng @14`, `Thương Tây Phong @5`) & `5` roll Thường `200`. Pity hiện tại: **`301: 1/90 (50/50)` · `302: 20/80` · `200: 26/90` · `500: 6/90`**.
