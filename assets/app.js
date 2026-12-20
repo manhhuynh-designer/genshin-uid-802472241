@@ -35,10 +35,10 @@ const ACTIONS = [
   { id: "a_gorou", bucket: "now", tag: "Nhà Hát", shortFix: "Bỏ cung 1★ · Lắp cung Nạp + Ly", name: "Gorou", swapFrom: null, swapNote: "Đang cầm Cung Săn Bắn 1★ Lv.1", fixTitle: "Lắp cung Nạp tạm & thêm Ly (đang 4 món)", fixSub: "Đủ đồ dự bị slot Nham cho Nhà Hát Giả Tưởng 7.2", setKey: null },
   { id: "a_aino", bucket: "now", tag: "0 Nhựa", shortFix: "C3 (1/5/7) · Đổi Nón CR% nổ Tây Phong · Dừng farm", name: "Aino", swapFrom: null, swapNote: "✓ Đã Lv.80 C3 · 1/5/7 · Đại Kiếm Tây Phong Lv.90 R5 (40.0% CR · 191.6% ER · 464 EM)", fixTitle: "Đổi Nón STBK → Nón CR% (~60%+ nổ Tây Phong) · Dừng tốn nhựa", fixSub: "Đã lên C3 (Q Lv.7) · Chưa có đồng đội Nod-Krai 5★, giữ Lv.80 đi Nhà Hát, tạm hoãn 4pc Khúc Ca", setKey: null },
   { id: "a_ganyu", bucket: "now", tag: "Quickswap", shortFix: "✓ Lạc Hà 161% ER · Hoàn thiện 4pc Dấu Ấn", name: "Ganyu", swapFrom: null, swapNote: "✓ Đã đổi Lạc Hà Lv.90 R5 + 2pc Dấu Ấn (161.0% ER · 59.4/162.2 · 1,847 ATK)", fixTitle: "Thay 3pc Đoàn Hát còn lại (Cát/Ly/Nón) → đủ 4pc Dấu Ấn / Tông Thất", fixSub: "✓ Đã đạt 161.0% ER · Rất hợp cả Ayaka Đóng Băng lẫn đội 2 Băng Mitya + Yae + Diona C6 Ma Nữ", setKey: "esf" },
-  { id: "a_diona", bucket: "now", tag: "Ma Nữ ✓", shortFix: "✓ Đã Ma Nữ · Đổi 4pc Thiên Nham / Tông Thất", name: "Diona", swapFrom: null, swapNote: "✓ Đã mở Ma Nữ (+3 Trảo Băng · +40% ST Tinh-Siêu Dẫn · +200 EM) · Cung Tế Lễ R3 · 24.4k HP · 199.8% ER", fixTitle: "Thay 2pc Thiếu Nữ (Hoa/Lông) → đủ 4pc Thiên Nham hoặc 4pc Tông Thất", fixSub: "Trảo Băng Ma Nữ tự bắn mỗi 3.5s ngoài sân kích 4pc Thiên Nham liên tục & kích 2 Ma Nữ cùng Yae Miko", setKey: "totm" },
+  { id: "a_diona", bucket: "now", tag: "Ma Nữ ✓", shortFix: "✓ Đã Ma Nữ · Lấy Lông Thiên Nham từ Thoma/Noelle đủ 4pc", name: "Diona", swapFrom: null, swapNote: "✓ Đã mở Ma Nữ (+3 Trảo Băng · +40% ST Tinh-Siêu Dẫn · +200 EM) · Cung Tế Lễ R3 · 24.4k HP · 199.8% ER", fixTitle: "0 Nhựa: Chuyển Lông Thiên Nham (Thoma/Noelle) thay Lông Thiếu Nữ → đủ 4pc Thiên Nham", fixSub: "Bật ngay +20% ATK toàn đội (Trảo Băng Ma Nữ tự bắn mỗi 3.5s ngoài sân kích 4pc Thiên Nham liên tục)", setKey: "totm" },
 
   // Bucket 2: Farm in unlocked regions (Snezhnaya 64%, Fontaine 73.9% [Biển Kỷ Nguyên Cũ 19.1%], Nod-Krai 29%, Natlan 22%)
-  { id: "a_anastasya", bucket: "farm", tag: "7.3 · Ưu tiên #1", shortFix: "✓ Lv.90 · 2/6/6 · Elegy 90 · 4pc Ảo Tưởng · Ly+20 & Nón CR% · E/Q→9", name: "Anastasya", swapFrom: null, swapNote: "✓ Đã Lv.90 (2/6/6 · Tiếng Thở Dài Vô Tận Lv.90 R1 · 4pc Ảo Tưởng Vụn Vỡ · 2,439 ATK · 29.6/203.5 · 162.9% ER · Ly ATK% +16)", fixTitle: "0 Nhựa: Ly ATK% +16→+20 & Nón off-set → CR% · Nhựa: E/Q 6→8–9", fixSub: "CR nền đang 29.6% (cần Nón CR% ~55%+) · E/Q 6→8–9 để chốt nốt Tầng 12 kỳ 126 (Elegy buff cực đẹp cho Mitya)", setKey: "epochal" },
+  { id: "a_anastasya", bucket: "farm", tag: "7.3 · Sp Mitya", shortFix: "✓ Lv.90 · 2/6/6 · Elegy 90 · 4pc Ảo Tưởng (nên đổi 4pc Lửa Nung cho sp Mitya)", name: "Anastasya", swapFrom: null, swapNote: "✓ Đã Lv.90 (2/6/6 · Tiếng Thở Dài Vô Tận Lv.90 R1 · 4pc Ảo Tưởng · 2,439 ATK · 29.6/203.5 · 162.9% ER · Ly +16)", fixTitle: "0 Nhựa: Ly+20 & Nón CR% · Đích đến khi làm sp Mitya: 4pc Trái Tim Lửa Nung (+50% Tinh Quang toàn đội)", fixSub: "4pc Ảo Tưởng chỉ buff người mặc (Mitya cần), còn Anastasya sp Mitya hợp 4pc Trái Tim Lửa Nung (tạm 4pc Giáo Quan + Cát 5★ ER) & kéo E/Q 6→8+", setKey: "furnace" },
   { id: "a_xilonen", bucket: "farm", tag: "Natlan ✓", shortFix: "✓ Lv.90 E10 · 4pc Dũng Sĩ (2,816 DEF · 52.4% CR ✓ · 207.9% ER)", name: "Xilonen", swapFrom: null, swapNote: "✓ Đã đổi Nón CR% (Giấc Mộng Thủy Tiên) trên 4pc Bức Tranh Dũng Sĩ Thành Tro Tàn (Lv.90 · 2/10/8 · Tây Phong 90 R5 · 2,816 DEF · 52.4/90.4 · 207.9% ER)", fixTitle: "✓ Đã hoàn thiện trọn bộ 4pc Dũng Sĩ + 52.4% CR + 207.9% ER + 2,816 DEF!", fixSub: "✓ Đã khắc phục cảnh báo CR (Tây Phong nổ hạt mượt 100%, DEF >2,800, E10) — dồn nhựa sang Anastasya", setKey: "cc" },
   { id: "a_furina", bucket: "farm", tag: "Fontaine", shortFix: "✓ Double Crown 4/10/10 (Q10!) · Mượn Lông Candace · 4pc Đoàn Kịch", name: "Furina", swapFrom: null, swapNote: "✓ Đã vương miện Q10 (4/10/10!) · 40,538 HP · 53.0/161.2 · 4pc Thiên Nham", fixTitle: "Mượn Lông Thiên Nham của Candace (12.8 CR/17.1 CD) · Farm 4pc Đoàn Kịch", fixSub: "Đã chốt trọn 4/10/10 · Nhựa ưu tiên 4pc Ảo Tưởng (Mitya + Yae), 4pc Dũng Sĩ (Xilonen) & 4pc Đoàn Kịch", setKey: "gt" },
   { id: "a_neuv", bucket: "farm", tag: "Fontaine", shortFix: "✓ Đã chốt 4pc Thợ Săn (35.4k HP · 62.9/224.8)", name: "Neuvillette", swapFrom: null, swapNote: "✓ Đã sang 4pc Thợ Săn + Ly ST Thủy (35,458 HP · 62.9/224.8 = 98.9% CR thực · 116.8% ER · 68 EM)", fixTitle: "✓ Đã chốt 4pc Thợ Săn Marechaussee + Ly ST Thủy (98.9% CR thực)", fixSub: "35.4k HP · 62.9% CR (+36% Thợ Săn = 98.9% CR) / 224.8% CD · Chốt rất đẹp, chuyển nhựa sang Xilonen & Furina", setKey: "mh" },
@@ -135,12 +135,12 @@ const CHAR_GUIDES = {
     ],
   },
   Anastasya: {
-    mainStats: "Cát ATK% (hoặc ER%) · Ly ATK% / ST Băng · Nón CR% (tạm 4pc Ảo Tưởng) hoặc STBK (4pc Epochal)",
-    targets: "✓ Đã Lv.90 C0 (2/6/6 · Elegy 90 · 4pc Ảo Tưởng · 2,439 ATK · 29.6/203.5 · 162.9% ER) · Mục tiêu: E/Q 8–10 · CR ~55%+",
+    mainStats: "Sp Mitya: 4pc Trái Tim Lửa Nung (Cát ER%/ATK% · giữ 160%+ ER) · Đứng sân DPS: 4pc Epochal Advent",
+    targets: "✓ Đã Lv.90 C0 (2/6/6 · Elegy 90 · 2,439 ATK · 29.6/203.5 · 162.9% ER) · Mục tiêu Sp: 4pc Lửa Nung · E/Q 8+",
     steps: [
-      "✓ Đã lên Lv.90, kéo thiên phú 2/4/4 → 2/6/6, cầm Tiếng Thở Dài Vô Tận Lv.90 R1 (buff +100 EM & +20% ATK cho Mitya) & đủ 4pc Ảo Tưởng (2,439 ATK · 162.9% ER) vừa clear 12-2 (29★).",
-      "0 Nhựa ngay trước 12-3: nâng nốt Ly ATK% +16 → +20 và đổi Nón off-set STBK → Nón CR% để kéo CR 29.6% → ~55% (ổn định hơn nhiều).",
-      "Nhựa ưu tiên kéo thiên phú E (6 → 8–10) & Q (6 → 8–9) bằng sách Charity; dài hạn nếu chơi đứng sân Honor thì mượn lại Cánh Thiên Không từ Venti.",
+      "✓ Đã lên Lv.90 (2/6/6) + Tiếng Thở Dài Vô Tận Lv.90 R1 (buff +100 EM & +20% ATK cho Mitya) — 4pc Ảo Tưởng hiện tại chỉ buff bản thân chứ không buff Mitya.",
+      "Khi dùng Anastasya thuần sp cấp Băng cho Mitya: mục tiêu lâu dài là 4pc Trái Tim Lửa Nung (+50% ST Tinh Quang toàn đội ngoài sân) — hoặc tạm 4pc Giáo Quan (+120 EM); giữ Nón CR% + Ly +20 nếu dư.",
+      "Ưu tiên E/Q 6 → 8+; dài hạn nếu muốn chuyển sang lối đứng sân Hold E thì mới farm 4pc Epochal Advent & mượn lại Cánh Thiên Không.",
     ],
   },
   Xilonen: {
@@ -916,16 +916,16 @@ const MODES = {
       },
       {
         title: "Mitya + Anastasya · Tinh-Siêu Dẫn",
-        sub: "✓ Anastasya Lv.90 (2/6/6 · Elegy 90 · 4pc Ảo Tưởng) + Mitya 10/8/8 + Yae 82/226",
-        note: "✓ Đã gánh thẳng La Hoàn 12-1 & 12-2 (2★/2★ · tổng 29★)! Anastasya 2/6/6 + Elegy R1 (+100 EM & +20% ATK cho Mitya) + 4pc Ảo Tưởng (2,439 ATK · 162.9% ER). Nâng Ly +20, Nón CR% & E/Q 6→9+ chạm trần 100+",
+        sub: "✓ Dọn Nửa 1 còn 8p30s+ (12-1: 59s · 12-2: 83s)! · Nâng 4pc cho Mitya & Lửa Nung cho Anas",
+        note: "✓ Nửa 1 đã ĐỦ chuẩn 3★ (59s ở 12-1, 83s ở 12-2)! Anastasya cầm Elegy R1 làm sp cấp Băng cho Mitya 10/8/8 + Yae 82/226; bước đẩy trần tiếp theo là 4pc Ảo Tưởng cho Mitya & 4pc Trái Tim Lửa Nung (+50% Tinh Quang) cho Anastasya + 4pc Thiên Nham cho Diona",
         status: "ok",
         members: ["Mitya", "Anastasya", "Yae Miko", "Diona"],
         power: {
           cur: 83, proj: 100, curTier: "S", projTier: "S+",
-          role: "Meta 7.3 · Băng Thần", tags: ["st", "aoe", "upgrade"], badge: "✓ 2/6/6 · Clear 12-2 (29★)",
-          short: "Mitya+Anastasya", labelPos: "right", cost: "Sách E/Q 6→9+",
-          chips: ["Anastasya E/Q 6→9+ · Ly +20 · Nón CR%", "Mitya + Yae 4pc Ảo Tưởng"],
-          upgrade: "✓ Anastasya Lv.90 (2/6/6) + Elegy 90 + 4pc Ảo Tưởng · Nâng Ly +20, Nón CR% & E/Q 6→9+ · Farm 4pc Ảo Tưởng (Mitya & Yae)",
+          role: "Meta 7.3 · Băng Thần", tags: ["st", "aoe", "upgrade"], badge: "✓ 59s 12-1 · 83s 12-2",
+          short: "Mitya+Anastasya", labelPos: "right", cost: "4pc Lửa Nung + 4pc Ảo Tưởng",
+          chips: ["Anastasya 4pc Lửa Nung (+50% Tinh Quang)", "Mitya + Yae 4pc Ảo Tưởng", "Diona 4pc Thiên Nham"],
+          upgrade: "✓ Nửa Mitya đã thừa tốc độ 3★ · Đẩy trần tiếp: Anastasya 4pc Trái Tim Lửa Nung (+50% Tinh Quang) · Mitya & Yae 4pc Ảo Tưởng · Diona 4pc Thiên Nham",
         },
       },
       {
@@ -948,25 +948,25 @@ const MODES = {
     label: "La Hoàn",
     items: [
       {
-        title: "12 Nửa 1 · Mitya + Anastasya (Đã qua 12-1 & 12-2 · 29/36★)",
-        sub: "+75% ST Tinh-Siêu Dẫn · 12-1 (2★) · 12-2 (2★) · Chốt nốt 12-3",
-        note: "Đội thực chiến đang chạy La Hoàn 12-1 & 12-2: Mitya 10/8/8 + Anastasya 2/6/6 (Elegy 90 · 4pc Ảo Tưởng) + Yae 82/226 + Diona C6. Đổi Nón off-set STBK → CR% cho Anastasya (29.6%→55%) & kéo E/Q 6→8+ để bứt 3★!",
+        title: "12 Nửa 1 · Mitya + Anastasya (59s 12-1 · 83s 12-2 — Đạt chuẩn 3★)",
+        sub: "Nửa Mitya đã thừa tốc độ (dư ~8p37s+) · Tối ưu thêm 4pc Thiên Nham Diona",
+        note: "Log La Hoàn 126: Nửa 1 dọn 12-1 trong 59s & 12-2 trong 83s! Giữ nguyên khung Mitya 10/8/8 + Yae 82/226 + Anastasya Elegy + Diona C6 (chuyển Lông Thiên Nham từ Thoma/Noelle cho Diona +20% ATK).",
         status: "ok",
         members: ["Mitya", "Anastasya", "Yae Miko", "Diona"],
       },
       {
-        title: "12 Nửa 2 · Raiden + Kazuha + Quốc Dân (Đang chạy 12-1 & 12-2 · 218k!)",
-        sub: "✓ Raiden strongest strike 218,063 · Khuếch Tán Hỏa phá Sói Băng 12-2",
-        note: "Đội Nửa 2 thực chiến đã vượt 12-1 & 12-2 (2★/2★): Raiden (218k!) + Kazuha Khuếch Tán Hỏa + Xiangling + Bennett C6 phá khiên Sói Băng 12-2 rất mượt. Lên 12-3 có thể đổi sang Neuv + Xilonen nếu cần khiên Kết Tinh phản Rồng Đất.",
-        status: "ok",
-        members: ["Raiden Shogun", "Kaedehara Kazuha", "Xiangling", "Bennett"],
-      },
-      {
-        title: "12 Nửa 2 · Neuv + Furina + Kazuha + Xilonen (Chốt 3★ & 12-3)",
-        sub: "✓ Xilonen đã 52.4% CR (4pc Dũng Sĩ · 2,816 DEF) · Phản đòn 12-3",
-        note: "✓ Xilonen đã đổi sang Nón CR% (52.4% CR · 2,816 DEF · 207.9% ER · E10) — sẵn sàng cùng Neuv + Furina + Kazuha gánh sạch Tầng 12 (ở 12-2 tắt Thủy pha Hồn Sói dùng Hỏa/Khuếch Tán, ở 12-3 nhặt Kết Tinh phản Mưa Nguyên Sơ)!",
+        title: "12 Nửa 2 · Neuv + Furina + Kazuha + Xilonen (Đội bù damage chính)",
+        sub: "✓ Giữ Kazuha 1,011 EM (hơn Venti/Sucrose) · Chốt 12-1, 12-3 & 11-1",
+        note: "Chỗ hụt 2★ nằm ở Nửa 2 (Raiden + Kazuha thiếu Thủy Bốc Hơi): đưa bộ tứ Neuv 98.9% CR + Furina 4/10/10 + Kazuha (Lời Thề Tự Do) + Xilonen E10 (52.4% CR ✓) xuống gánh 12-1/12-3 (nhặt Kết Tinh phản 15% HP Rồng Đất). Riêng 12-2 Sói Băng thử Neuv + Furina + Kazuha + Bennett (Khuếch Tán Hỏa phá khiên 12U).",
         status: "ok",
         members: ["Neuvillette", "Furina", "Kaedehara Kazuha", "Xilonen"],
+      },
+      {
+        title: "12 Nửa 2 · Raiden + Kazuha + Quốc Dân (Đã qua 12-1 & 12-2 · 218k!)",
+        sub: "Hụt DPS vì thiếu Thủy Bốc Hơi · Dùng riêng để mở khóa 12-2 nếu cần",
+        note: "Đội vừa chạy 12-1 & 12-2 (2★/2★ · Raiden 218k): Xiangling không có Thủy Bốc Hơi nên khó rút xuống dưới 1p30s; ưu tiên thay bằng đội Neuvillette + Xilonen (hoặc trả Yelan cho Raiden ở 12-1/12-3).",
+        status: "warn",
+        members: ["Raiden Shogun", "Kaedehara Kazuha", "Xiangling", "Bennett"],
       },
       {
         title: "12 Nửa 2 · Diluc Đánh Đáp (Xianyun 210% ER · Phá khiên Sói Băng)",
