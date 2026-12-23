@@ -1,10 +1,17 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **20/12/2026 (`15:52`)** & lịch sử roll mới nhất (**311** lượt trên file export `19/12`, Version **7.3**, **78 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **23/12/2026 (`14:03`)** & lịch sử roll mới nhất (**311** lượt trên file export `19/12`, Version **7.3**, **78 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–20/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–23/12/2026
+
+- **Cập nhật chiều `23/12 14:03` (`Anastasya 2/8/8 · 4pc Tông Thất · Xilonen 2/10/9 · Diona 4pc Thiên Nham ✓ · Gorou C6 · Biển Kỷ Nguyên Cũ 28.3% · Snezhnaya 65%`):**
+  - **`Anastasya` (`Lv.90 · Elegy 90`):** Nâng **E & Q `6 → 8`** (**`2/8/8`**), đổi sang **`4pc Nghi Thức Tông Thất Cổ`** (`2,420 ATK · 21.3/173.1 CRIT · 182.3% ER · 104 EM`) — buff chồng `+20% ATK (Tông Thất) + 20% ATK & 100 EM (Elegy)` cho `Mitya`. Đích dài hạn: `4pc Trái Tim Lửa Nung`.
+  - **`Xilonen` (`Lv.90 · 4pc Dũng Sĩ`):** Nâng **Q `8 → 9`** (**`2/10/9`**).
+  - **`Diona` (`C6 · Ma Nữ`):** ✓ **Đã đủ `4pc Thiên Nham Vững Chắc`** (`22,939 HP · 205.6% ER`) — lưu ý `Layla` hiện tạm còn `3pc Thiên Nham` (`30,118 HP · 52.4% CR`).
+  - **`Gorou`:** Mở **`C5 → C6`**.
+  - **Thám hiểm & Tài khoản (`20/12 → 23/12`):** *Biển Kỷ Nguyên Cũ* **`19.1% → 28.3%`** (Thủy Đồng `174 → 178`, *Đài Phun Nước Lucine* `35 → 36`); *Snezhnaya* **`64.0% → 65.0%`** (Băng Đồng `171 → 175`); Hỏa Đồng `76 → 77`; Điểm dịch chuyển `680 → 683`; Rương `+15` (`+1` Hiếm, `+3` Kỳ Dị, `+8` Cao Cấp, `+3` Thường); Ngày hoạt động `1,338 → 1,340`. La Hoàn `126` (`12-2 · 29★`), Nhà Hát & Ảo Cảnh giữ nguyên.
 
 - **Cập nhật chiều `20/12 15:52` (`+Lan Yan C0 [78 NV] · La Hoàn 126: 12-2 [29★] · Xilonen 4pc Dũng Sĩ 52.4% CR ✓ [2,816 DEF] · Anastasya 2/6/6 · Xianyun 210.1% ER · Biển Kỷ Nguyên Cũ 19.1%`):**
   - **Nhân vật mới thứ 78 — `Lan Yan` (`Phong` 4★ Pháp Khí · `C0 · Lv.20 · 1/1/1 · Nhật Ký Học Sinh Lv.1`).**

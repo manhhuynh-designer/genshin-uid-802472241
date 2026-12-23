@@ -1,34 +1,30 @@
 {
-  "crawled_at": "2026-12-20T15:52:05.148956+07:00",
+  "crawled_at": "2026-12-23T14:03:35.563741+07:00",
   "account": {
     "uid": "802472241",
     "nickname": "Mahyh",
     "adventure_rank": 60,
     "server": "Asia Server (os_asia)",
     "stats": {
-      "active_day_number": 1338,
+      "active_day_number": 1340,
       "achievement_number": 1246,
       "anemoculus_number": 66,
       "geoculus_number": 131,
       "avatar_number": 78,
-      "way_point_number": 680,
+      "way_point_number": 683,
       "domain_number": 70,
       "spiral_abyss": "12-2",
-      "precious_chest_number": 673,
+      "precious_chest_number": 674,
       "luxurious_chest_number": 262,
-      "exquisite_chest_number": 2206,
-      "common_chest_number": 2751,
+      "exquisite_chest_number": 2214,
+      "common_chest_number": 2754,
       "electroculus_number": 181,
-      "magic_chest_number": 265,
+      "magic_chest_number": 268,
       "dendroculus_number": 271,
-      "hydroculus_number": 174,
-      "pyroculus_number": 76,
+      "hydroculus_number": 178,
+      "pyroculus_number": 77,
       "field_ext_map": {
-        "hard_challenge": {
-          "link": "",
-          "backup_link": ""
-        },
-        "precious_chest_number": {
+        "geoculus_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
@@ -36,19 +32,11 @@
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
-        "anemoculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+        "role_combat_pc": {
+          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/pc/home",
           "backup_link": ""
         },
-        "domain_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "magic_chest_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "geoculus_number": {
+        "common_chest_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
@@ -56,43 +44,7 @@
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
-        "iceculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694,833&center=-6637.50,-7841.50&zoom=-2.00",
-          "backup_link": ""
-        },
-        "role_combat_pc": {
-          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/pc/home",
-          "backup_link": ""
-        },
-        "avatar_number": {
-          "link": "",
-          "backup_link": ""
-        },
-        "dendroculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "role_combat": {
-          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/m/home",
-          "backup_link": ""
-        },
-        "hydroculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "spiral_abyss": {
-          "link": "",
-          "backup_link": ""
-        },
-        "pyroculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_id=2&utm_medium=tool&utm_source=hoyolab&bbs_theme=light&bbs_theme_device=1#/map/2?shown_types=493,626&center=4222.00,-8599.00&zoom=-1.00",
-          "backup_link": ""
-        },
         "way_point_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "common_chest_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
@@ -100,8 +52,56 @@
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
+        "role_combat": {
+          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/m/home",
+          "backup_link": ""
+        },
         "moonoculus_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694&center=-242.00,-10089.00&zoom=-2.00",
+          "backup_link": ""
+        },
+        "dendroculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "pyroculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_id=2&utm_medium=tool&utm_source=hoyolab&bbs_theme=light&bbs_theme_device=1#/map/2?shown_types=493,626&center=4222.00,-8599.00&zoom=-1.00",
+          "backup_link": ""
+        },
+        "magic_chest_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "domain_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "anemoculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "hydroculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "hard_challenge": {
+          "link": "",
+          "backup_link": ""
+        },
+        "avatar_number": {
+          "link": "",
+          "backup_link": ""
+        },
+        "iceculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694,833&center=-6637.50,-7841.50&zoom=-2.00",
+          "backup_link": ""
+        },
+        "precious_chest_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "spiral_abyss": {
+          "link": "",
           "backup_link": ""
         }
       },
@@ -121,7 +121,7 @@
         "is_unlock": true
       },
       "moonoculus_number": 87,
-      "iceculus_number": 171
+      "iceculus_number": 175
     },
     "banner": "https://upload-os-bbs.hoyolab.com/game_record/game_record_ys_background.png",
     "logo": "https://fastcdn.hoyoverse.com/static-resource-v2/2024/04/12/b700cce2ac4c68a520b15cafa86a03f0_2812765778371293568.png"
@@ -129,7 +129,7 @@
   "world_explorations": [
     {
       "level": 0,
-      "exploration_percentage": 640,
+      "exploration_percentage": 650,
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterIcon_Snezhnaya.png",
       "name": "Snezhnaya",
       "type": "Reputation",
@@ -213,11 +213,11 @@
         },
         {
           "name": "Novokitezhgrad",
-          "exploration_percentage": 772
+          "exploration_percentage": 817
         },
         {
           "name": "Đỉnh Sải Cánh",
-          "exploration_percentage": 794
+          "exploration_percentage": 805
         }
       ],
       "boss_list": [
@@ -469,7 +469,7 @@
         },
         {
           "name": "Núi Coatepec",
-          "exploration_percentage": 230
+          "exploration_percentage": 244
         },
         {
           "name": "Dãy Tezcatepetonco",
@@ -576,7 +576,7 @@
     },
     {
       "level": 0,
-      "exploration_percentage": 191,
+      "exploration_percentage": 283,
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterIcon_TheOldSea.png",
       "name": "Biển Kỷ Nguyên Cũ",
       "type": "TypeUnknow",
@@ -675,7 +675,7 @@
       "offerings": [
         {
           "name": "Đài Phun Nước Lucine",
-          "level": 35,
+          "level": 36,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_DewTemple.png",
           "open_state": "OfferingOpenStateUnknow",
           "offering_id": 7,
@@ -1514,7 +1514,7 @@
       "total_win_times": 11,
       "most_played": [
         {
-          "name": "Yae Miko",
+          "name": "Mitya",
           "value": 11
         },
         {
@@ -1522,7 +1522,7 @@
           "value": 11
         },
         {
-          "name": "Mitya",
+          "name": "Yae Miko",
           "value": 11
         },
         {
@@ -4237,10 +4237,10 @@
       "friendship": 3,
       "talents": [
         "Mùa Đông Dài Hửng Sáng: 2",
-        "Ánh Sao Cực Phán Xét: 6",
-        "Gửi Đến Thế Giới Mới: 6"
+        "Ánh Sao Cực Phán Xét: 8",
+        "Gửi Đến Thế Giới Mới: 8"
       ],
-      "talent_levels": "2/6/6",
+      "talent_levels": "2/8/8",
       "weapon": {
         "name": "Tiếng Thở Dài Vô Tận",
         "rarity": 5,
@@ -4254,28 +4254,28 @@
       "stats": {
         "Giới Hạn HP": {
           "base": "12736",
-          "add": "9696",
-          "final": "22431"
+          "add": "9765",
+          "final": "22501"
         },
         "Tỷ Lệ Bạo Kích": {
-          "base": "29.6%",
+          "base": "21.3%",
           "add": "",
-          "final": "29.6%"
+          "final": "21.3%"
         },
         "Tấn Công": {
           "base": "964",
-          "add": "1475",
-          "final": "2439"
+          "add": "1456",
+          "final": "2420"
         },
         "Sát Thương Bạo Kích": {
-          "base": "203.5%",
+          "base": "173.1%",
           "add": "",
-          "final": "203.5%"
+          "final": "173.1%"
         },
         "Phòng Ngự": {
           "base": "779",
-          "add": "141",
-          "final": "920"
+          "add": "100",
+          "final": "878"
         },
         "Tăng Trị Liệu": {
           "base": "0.0%",
@@ -4283,9 +4283,9 @@
           "final": "0.0%"
         },
         "Tinh Thông Nguyên Tố": {
-          "base": "90",
+          "base": "104",
           "add": "",
-          "final": "90"
+          "final": "104"
         },
         "Tăng Nhận Trị Liệu": {
           "base": "0.0%",
@@ -4298,172 +4298,172 @@
           "final": "0.0%"
         },
         "Hiệu Quả Nạp Nguyên Tố": {
-          "base": "162.9%",
+          "base": "182.3%",
           "add": "",
-          "final": "162.9%"
+          "final": "182.3%"
         }
       },
-      "artifact_sets": "4pc Ảo Tưởng Vụn Vỡ Trong Bóng Tối, 1pc Thiếu Nữ Đáng Yêu",
+      "artifact_sets": "4pc Nghi Thức Tông Thất Cổ, 1pc Dấu Ấn Ngăn Cách",
       "artifacts": [
         {
           "slot": "Hoa Sự Sống",
-          "name": "Hào Quang Ngưng Tại Vinh Dự",
-          "set": "Ảo Tưởng Vụn Vỡ Trong Bóng Tối",
+          "name": "Hoa Tông Thất",
+          "set": "Nghi Thức Tông Thất Cổ",
           "rarity": 5,
           "level": 20,
           "main_stat": "HP",
           "main_val": "4780",
           "substats": [
             {
-              "name": "Phòng Ngự",
-              "value": "16",
-              "rolls": 0
-            },
-            {
-              "name": "Tỷ Lệ Bạo Kích",
-              "value": "11.3%",
+              "name": "Tỷ Lệ Tấn Công",
+              "value": "14.6%",
               "rolls": 2
             },
             {
-              "name": "Tỷ Lệ Phòng Ngự",
-              "value": "13.1%",
-              "rolls": 1
+              "name": "Tấn Công",
+              "value": "16",
+              "rolls": 0
             },
             {
               "name": "Sát Thương Bạo Kích",
               "value": "14.8%",
               "rolls": 1
+            },
+            {
+              "name": "Phòng Ngự",
+              "value": "35",
+              "rolls": 1
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/06fa300aff19d3a5de4c4ce6048a5404.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/bd80c45d24f484036927eda40339f730.png"
         },
         {
           "slot": "Lông Vũ Tử Vong",
-          "name": "Bút Sắc Ngưng Tại Kỳ Diệu",
-          "set": "Ảo Tưởng Vụn Vỡ Trong Bóng Tối",
+          "name": "Lông Vũ Tông Thất",
+          "set": "Nghi Thức Tông Thất Cổ",
           "rarity": 5,
           "level": 20,
           "main_stat": "Tấn Công",
           "main_val": "311",
           "substats": [
             {
-              "name": "Phòng Ngự",
-              "value": "23",
-              "rolls": 0
-            },
-            {
-              "name": "Tỷ Lệ Bạo Kích",
-              "value": "3.1%",
-              "rolls": 0
-            },
-            {
-              "name": "Tỷ Lệ HP",
-              "value": "10.5%",
+              "name": "Tinh Thông Nguyên Tố",
+              "value": "44",
               "rolls": 1
             },
             {
-              "name": "Sát Thương Bạo Kích",
-              "value": "25.7%",
+              "name": "Tỷ Lệ Bạo Kích",
+              "value": "3.5%",
+              "rolls": 0
+            },
+            {
+              "name": "HP",
+              "value": "1016",
               "rolls": 3
+            },
+            {
+              "name": "Phòng Ngự",
+              "value": "16",
+              "rolls": 0
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/78cfacac47588a8472a40d5c411b4b6d.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7a7f049517a93e3b317a5c5df8892e60.png"
         },
         {
           "slot": "Cát Thời Gian",
-          "name": "Thời Khắc Ngưng Tại Thức Tỉnh",
-          "set": "Ảo Tưởng Vụn Vỡ Trong Bóng Tối",
+          "name": "Đồng Hồ Tông Thất",
+          "set": "Nghi Thức Tông Thất Cổ",
           "rarity": 5,
           "level": 20,
           "main_stat": "Tỷ Lệ Tấn Công",
           "main_val": "46.6%",
           "substats": [
             {
-              "name": "Tấn Công",
-              "value": "53",
-              "rolls": 2
+              "name": "Tỷ Lệ Bạo Kích",
+              "value": "12.8%",
+              "rolls": 3
+            },
+            {
+              "name": "Phòng Ngự",
+              "value": "16",
+              "rolls": 0
             },
             {
               "name": "HP",
-              "value": "239",
-              "rolls": 0
-            },
-            {
-              "name": "Sát Thương Bạo Kích",
-              "value": "12.4%",
-              "rolls": 1
-            },
-            {
-              "name": "Tỷ Lệ HP",
-              "value": "9.9%",
-              "rolls": 1
-            }
-          ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/fb048f9cd39a2dcec3caf61eeba5da3a.png"
-        },
-        {
-          "slot": "Ly Không Gian",
-          "name": "Rượu Lễ Ngưng Tại Chúc Mừng",
-          "set": "Ảo Tưởng Vụn Vỡ Trong Bóng Tối",
-          "rarity": 4,
-          "level": 16,
-          "main_stat": "Tỷ Lệ Tấn Công",
-          "main_val": "34.8%",
-          "substats": [
-            {
-              "name": "Tỷ Lệ Bạo Kích",
-              "value": "2.8%",
-              "rolls": 0
-            },
-            {
-              "name": "Tinh Thông Nguyên Tố",
-              "value": "30",
-              "rolls": 1
-            },
-            {
-              "name": "Tỷ Lệ HP",
-              "value": "4.7%",
+              "value": "209",
               "rolls": 0
             },
             {
               "name": "Hiệu Quả Nạp Nguyên Tố",
-              "value": "7.8%",
+              "value": "11.0%",
               "rolls": 1
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/c28506a99c203909248bf259774760c4.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a0a8d92d6fe1d956d5e1a97d6ffcd78d.png"
+        },
+        {
+          "slot": "Ly Không Gian",
+          "name": "Bình Hoa Đào",
+          "set": "Dấu Ấn Ngăn Cách",
+          "rarity": 5,
+          "level": 20,
+          "main_stat": "Tỷ Lệ Tấn Công",
+          "main_val": "46.6%",
+          "substats": [
+            {
+              "name": "Tỷ Lệ HP",
+              "value": "15.7%",
+              "rolls": 2
+            },
+            {
+              "name": "Sát Thương Bạo Kích",
+              "value": "7.8%",
+              "rolls": 0
+            },
+            {
+              "name": "HP",
+              "value": "418",
+              "rolls": 1
+            },
+            {
+              "name": "Hiệu Quả Nạp Nguyên Tố",
+              "value": "16.2%",
+              "rolls": 2
+            }
+          ],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/24b9a122db4e39e9b9e2eb1cbcf5925f.png"
         },
         {
           "slot": "Nón Lý Trí",
-          "name": "Nhan Sắc Của Thiếu Nữ",
-          "set": "Thiếu Nữ Đáng Yêu",
+          "name": "Mặt Nạ Tông Thất",
+          "set": "Nghi Thức Tông Thất Cổ",
           "rarity": 5,
           "level": 20,
           "main_stat": "Sát Thương Bạo Kích",
           "main_val": "62.2%",
           "substats": [
             {
-              "name": "Tỷ Lệ Bạo Kích",
-              "value": "7.4%",
+              "name": "Phòng Ngự",
+              "value": "32",
               "rolls": 1
-            },
-            {
-              "name": "Tỷ Lệ HP",
-              "value": "11.7%",
-              "rolls": 1
-            },
-            {
-              "name": "Tỷ Lệ Tấn Công",
-              "value": "14.0%",
-              "rolls": 2
             },
             {
               "name": "Tấn Công",
-              "value": "18",
+              "value": "51",
+              "rolls": 2
+            },
+            {
+              "name": "Tỷ Lệ Tấn Công",
+              "value": "4.1%",
               "rolls": 0
+            },
+            {
+              "name": "Tỷ Lệ HP",
+              "value": "10.5%",
+              "rolls": 1
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/37fe25ed4ab1c52a54e0c26017b1cf54.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/2e5e66807c6c65eea1918ce6465cdc74.png"
         }
       ],
       "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/20546c8ac9640ef7a6028c7619670c73.png",
@@ -8079,9 +8079,9 @@
       "talents": [
         "Tiếng Hống Ehecatl: 2",
         "Yohual Cào Xé: 10",
-        "Âm Điệu Ocelotlicue!: 8"
+        "Âm Điệu Ocelotlicue!: 9"
       ],
-      "talent_levels": "2/10/8",
+      "talent_levels": "2/10/9",
       "weapon": {
         "name": "Tây Phong Kiếm",
         "rarity": 4,
@@ -10999,8 +10999,8 @@
       "stats": {
         "Giới Hạn HP": {
           "base": "8674",
-          "add": "9641",
-          "final": "18315"
+          "add": "10147",
+          "final": "18821"
         },
         "Tỷ Lệ Bạo Kích": {
           "base": "29.1%",
@@ -11009,18 +11009,18 @@
         },
         "Tấn Công": {
           "base": "529",
-          "add": "460",
-          "final": "989"
+          "add": "441",
+          "final": "970"
         },
         "Sát Thương Bạo Kích": {
-          "base": "133.2%",
+          "base": "115.3%",
           "add": "",
-          "final": "133.2%"
+          "final": "115.3%"
         },
         "Phòng Ngự": {
           "base": "593",
-          "add": "95",
-          "final": "688"
+          "add": "160",
+          "final": "753"
         },
         "Tăng Trị Liệu": {
           "base": "35.9%",
@@ -11028,9 +11028,9 @@
           "final": "35.9%"
         },
         "Tinh Thông Nguyên Tố": {
-          "base": "532",
+          "base": "572",
           "add": "",
-          "final": "532"
+          "final": "572"
         },
         "Tăng Nhận Trị Liệu": {
           "base": "0.0%",
@@ -11188,24 +11188,24 @@
           "main_val": "35.9%",
           "substats": [
             {
-              "name": "Sát Thương Bạo Kích",
-              "value": "17.9%",
+              "name": "Tỷ Lệ Phòng Ngự",
+              "value": "16.0%",
               "rolls": 2
             },
             {
-              "name": "Tỷ Lệ Phòng Ngự",
-              "value": "5.1%",
+              "name": "Tỷ Lệ Tấn Công",
+              "value": "5.3%",
               "rolls": 0
             },
             {
               "name": "Tỷ Lệ HP",
-              "value": "4.7%",
-              "rolls": 0
+              "value": "10.5%",
+              "rolls": 1
             },
             {
-              "name": "Tấn Công",
-              "value": "47",
-              "rolls": 2
+              "name": "Tinh Thông Nguyên Tố",
+              "value": "40",
+              "rolls": 1
             }
           ],
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/dcdf1f408c923028f4565bcb1f2d12ae.png"
@@ -11667,38 +11667,38 @@
       "stats": {
         "Giới Hạn HP": {
           "base": "8481",
-          "add": "15941",
-          "final": "24422"
+          "add": "14457",
+          "final": "22939"
         },
         "Tỷ Lệ Bạo Kích": {
-          "base": "11.6%",
+          "base": "8.5%",
           "add": "",
-          "final": "11.6%"
+          "final": "8.5%"
         },
         "Tấn Công": {
           "base": "711",
-          "add": "348",
-          "final": "1059"
+          "add": "358",
+          "final": "1069"
         },
         "Sát Thương Bạo Kích": {
-          "base": "74.1%",
+          "base": "99.7%",
           "add": "",
-          "final": "74.1%"
+          "final": "99.7%"
         },
         "Phòng Ngự": {
           "base": "532",
-          "add": "199",
-          "final": "731"
+          "add": "226",
+          "final": "759"
         },
         "Tăng Trị Liệu": {
-          "base": "50.9%",
+          "base": "35.9%",
           "add": "",
-          "final": "50.9%"
+          "final": "35.9%"
         },
         "Tinh Thông Nguyên Tố": {
-          "base": "140",
+          "base": "42",
           "add": "",
-          "final": "140"
+          "final": "42"
         },
         "Tăng Nhận Trị Liệu": {
           "base": "0.0%",
@@ -11711,44 +11711,44 @@
           "final": "18.0%"
         },
         "Hiệu Quả Nạp Nguyên Tố": {
-          "base": "199.8%",
+          "base": "205.6%",
           "add": "",
-          "final": "199.8%"
+          "final": "205.6%"
         }
       },
-      "artifact_sets": "3pc Thiên Nham Vững Chắc, 2pc Thiếu Nữ Đáng Yêu",
+      "artifact_sets": "4pc Thiên Nham Vững Chắc, 1pc Thiếu Nữ Đáng Yêu",
       "artifacts": [
         {
           "slot": "Hoa Sự Sống",
-          "name": "Trái Tim Thiếu Nữ Phương Xa",
-          "set": "Thiếu Nữ Đáng Yêu",
+          "name": "Hoa Chiến Công",
+          "set": "Thiên Nham Vững Chắc",
           "rarity": 5,
           "level": 20,
           "main_stat": "HP",
           "main_val": "4780",
           "substats": [
             {
-              "name": "Tỷ Lệ HP",
-              "value": "11.7%",
-              "rolls": 1
+              "name": "Phòng Ngự",
+              "value": "86",
+              "rolls": 3
+            },
+            {
+              "name": "Hiệu Quả Nạp Nguyên Tố",
+              "value": "5.8%",
+              "rolls": 0
             },
             {
               "name": "Sát Thương Bạo Kích",
-              "value": "11.7%",
-              "rolls": 1
+              "value": "19.4%",
+              "rolls": 2
             },
             {
               "name": "Tỷ Lệ Bạo Kích",
-              "value": "6.6%",
-              "rolls": 1
-            },
-            {
-              "name": "Tinh Thông Nguyên Tố",
-              "value": "58",
-              "rolls": 2
+              "value": "3.5%",
+              "rolls": 0
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/4c8a4c6d40add9e2437f556163501b83.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/e52f0d8928f3982864ecc8ea13165ebf.png"
         },
         {
           "slot": "Lông Vũ Tử Vong",
@@ -11856,24 +11856,24 @@
           "main_val": "35.9%",
           "substats": [
             {
-              "name": "Tỷ Lệ Phòng Ngự",
-              "value": "16.0%",
+              "name": "Sát Thương Bạo Kích",
+              "value": "17.9%",
               "rolls": 2
             },
             {
-              "name": "Tỷ Lệ Tấn Công",
-              "value": "5.3%",
+              "name": "Tỷ Lệ Phòng Ngự",
+              "value": "5.1%",
               "rolls": 0
             },
             {
               "name": "Tỷ Lệ HP",
-              "value": "10.5%",
-              "rolls": 1
+              "value": "4.7%",
+              "rolls": 0
             },
             {
-              "name": "Tinh Thông Nguyên Tố",
-              "value": "40",
-              "rolls": 1
+              "name": "Tấn Công",
+              "value": "47",
+              "rolls": 2
             }
           ],
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/dcdf1f408c923028f4565bcb1f2d12ae.png"
@@ -12399,28 +12399,28 @@
       "stats": {
         "Giới Hạn HP": {
           "base": "11438",
-          "add": "6692",
-          "final": "18130"
+          "add": "4780",
+          "final": "16218"
         },
         "Tỷ Lệ Bạo Kích": {
-          "base": "74.2%",
+          "base": "33.8%",
           "add": "",
-          "final": "74.2%"
+          "final": "33.8%"
         },
         "Tấn Công": {
           "base": "788",
-          "add": "984",
-          "final": "1772"
+          "add": "314",
+          "final": "1102"
         },
         "Sát Thương Bạo Kích": {
-          "base": "62.4%",
+          "base": "124.6%",
           "add": "",
-          "final": "62.4%"
+          "final": "124.6%"
         },
         "Phòng Ngự": {
           "base": "661",
-          "add": "72",
-          "final": "732"
+          "add": "34",
+          "final": "694"
         },
         "Tăng Trị Liệu": {
           "base": "0.0%",
@@ -12428,9 +12428,9 @@
           "final": "0.0%"
         },
         "Tinh Thông Nguyên Tố": {
-          "base": "126",
+          "base": "54",
           "add": "",
-          "final": "126"
+          "final": "54"
         },
         "Tăng Nhận Trị Liệu": {
           "base": "0.0%",
@@ -12443,12 +12443,12 @@
           "final": "46.6%"
         },
         "Hiệu Quả Nạp Nguyên Tố": {
-          "base": "164.3%",
+          "base": "153.3%",
           "add": "",
-          "final": "164.3%"
+          "final": "153.3%"
         }
       },
-      "artifact_sets": "4pc Nghi Thức Tông Thất Cổ, 1pc Lửa Trắng Xám",
+      "artifact_sets": "2pc Nghi Thức Tông Thất Cổ, 1pc Lửa Trắng Xám",
       "artifacts": [
         {
           "slot": "Hoa Sự Sống",
@@ -12481,70 +12481,6 @@
             }
           ],
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/bd80c45d24f484036927eda40339f730.png"
-        },
-        {
-          "slot": "Lông Vũ Tử Vong",
-          "name": "Lông Vũ Tông Thất",
-          "set": "Nghi Thức Tông Thất Cổ",
-          "rarity": 5,
-          "level": 20,
-          "main_stat": "Tấn Công",
-          "main_val": "311",
-          "substats": [
-            {
-              "name": "Tinh Thông Nguyên Tố",
-              "value": "44",
-              "rolls": 1
-            },
-            {
-              "name": "Tỷ Lệ Bạo Kích",
-              "value": "3.5%",
-              "rolls": 0
-            },
-            {
-              "name": "HP",
-              "value": "1016",
-              "rolls": 3
-            },
-            {
-              "name": "Phòng Ngự",
-              "value": "16",
-              "rolls": 0
-            }
-          ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7a7f049517a93e3b317a5c5df8892e60.png"
-        },
-        {
-          "slot": "Cát Thời Gian",
-          "name": "Đồng Hồ Tông Thất",
-          "set": "Nghi Thức Tông Thất Cổ",
-          "rarity": 5,
-          "level": 20,
-          "main_stat": "Tỷ Lệ Tấn Công",
-          "main_val": "46.6%",
-          "substats": [
-            {
-              "name": "Tỷ Lệ Bạo Kích",
-              "value": "12.8%",
-              "rolls": 3
-            },
-            {
-              "name": "Phòng Ngự",
-              "value": "16",
-              "rolls": 0
-            },
-            {
-              "name": "HP",
-              "value": "209",
-              "rolls": 0
-            },
-            {
-              "name": "Hiệu Quả Nạp Nguyên Tố",
-              "value": "11.0%",
-              "rolls": 1
-            }
-          ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a0a8d92d6fe1d956d5e1a97d6ffcd78d.png"
         },
         {
           "slot": "Ly Không Gian",
@@ -12584,27 +12520,27 @@
           "set": "Nghi Thức Tông Thất Cổ",
           "rarity": 5,
           "level": 20,
-          "main_stat": "Tỷ Lệ Bạo Kích",
-          "main_val": "31.1%",
+          "main_stat": "Sát Thương Bạo Kích",
+          "main_val": "62.2%",
           "substats": [
             {
-              "name": "Phòng Ngự",
-              "value": "39",
+              "name": "Tinh Thông Nguyên Tố",
+              "value": "33",
               "rolls": 1
             },
             {
-              "name": "Tỷ Lệ Tấn Công",
-              "value": "5.8%",
+              "name": "Tỷ Lệ Phòng Ngự",
+              "value": "5.1%",
               "rolls": 0
             },
             {
-              "name": "Tinh Thông Nguyên Tố",
-              "value": "61",
-              "rolls": 2
+              "name": "Tỷ Lệ Bạo Kích",
+              "value": "7.0%",
+              "rolls": 1
             },
             {
-              "name": "HP",
-              "value": "687",
+              "name": "Tấn Công",
+              "value": "54",
               "rolls": 2
             }
           ],
@@ -15295,13 +15231,13 @@
       "stats": {
         "Giới Hạn HP": {
           "base": "9831",
-          "add": "19142",
-          "final": "28972"
+          "add": "20288",
+          "final": "30118"
         },
         "Tỷ Lệ Bạo Kích": {
-          "base": "49.3%",
+          "base": "52.4%",
           "add": "",
-          "final": "49.3%"
+          "final": "52.4%"
         },
         "Tấn Công": {
           "base": "539",
@@ -15309,14 +15245,14 @@
           "final": "1024"
         },
         "Sát Thương Bạo Kích": {
-          "base": "101.3%",
+          "base": "93.5%",
           "add": "",
-          "final": "101.3%"
+          "final": "93.5%"
         },
         "Phòng Ngự": {
           "base": "581",
-          "add": "226",
-          "final": "807"
+          "add": "141",
+          "final": "721"
         },
         "Tăng Trị Liệu": {
           "base": "0.0%",
@@ -15324,9 +15260,9 @@
           "final": "0.0%"
         },
         "Tinh Thông Nguyên Tố": {
-          "base": "61",
+          "base": "119",
           "add": "",
-          "final": "61"
+          "final": "119"
         },
         "Tăng Nhận Trị Liệu": {
           "base": "0.0%",
@@ -15339,44 +15275,44 @@
           "final": "0.0%"
         },
         "Hiệu Quả Nạp Nguyên Tố": {
-          "base": "168.6%",
+          "base": "162.8%",
           "add": "",
-          "final": "168.6%"
+          "final": "162.8%"
         }
       },
-      "artifact_sets": "4pc Thiên Nham Vững Chắc, 1pc Diệm Liệt Ma Nữ Cháy Rực",
+      "artifact_sets": "3pc Thiên Nham Vững Chắc, 1pc Thiếu Nữ Đáng Yêu, 1pc Diệm Liệt Ma Nữ Cháy Rực",
       "artifacts": [
         {
           "slot": "Hoa Sự Sống",
-          "name": "Hoa Chiến Công",
-          "set": "Thiên Nham Vững Chắc",
+          "name": "Trái Tim Thiếu Nữ Phương Xa",
+          "set": "Thiếu Nữ Đáng Yêu",
           "rarity": 5,
           "level": 20,
           "main_stat": "HP",
           "main_val": "4780",
           "substats": [
             {
-              "name": "Phòng Ngự",
-              "value": "86",
-              "rolls": 3
-            },
-            {
-              "name": "Hiệu Quả Nạp Nguyên Tố",
-              "value": "5.8%",
-              "rolls": 0
+              "name": "Tỷ Lệ HP",
+              "value": "11.7%",
+              "rolls": 1
             },
             {
               "name": "Sát Thương Bạo Kích",
-              "value": "19.4%",
-              "rolls": 2
+              "value": "11.7%",
+              "rolls": 1
             },
             {
               "name": "Tỷ Lệ Bạo Kích",
-              "value": "3.5%",
-              "rolls": 0
+              "value": "6.6%",
+              "rolls": 1
+            },
+            {
+              "name": "Tinh Thông Nguyên Tố",
+              "value": "58",
+              "rolls": 2
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/e52f0d8928f3982864ecc8ea13165ebf.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/4c8a4c6d40add9e2437f556163501b83.png"
         },
         {
           "slot": "Lông Vũ Tử Vong",
@@ -16483,225 +16419,13 @@
       "splash": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/image_7/3a92a219f25c707f3acb2f3dac2d5ffd.png"
     },
     {
-      "id": 10000044,
-      "name": "Xinyan",
-      "element": "Pyro",
-      "rarity": 4,
-      "rarity_raw": 4,
-      "level": 70,
-      "constellation": 6,
-      "friendship": 5,
-      "talents": [
-        "Viêm Vũ: 2",
-        "Khuấy Động Nhiệt Huyết: 11",
-        "Cung Đàn Ngỗ Ngược: 7"
-      ],
-      "talent_levels": "2/11/7",
-      "weapon": {
-        "name": "Kiếm Huấn Luyện",
-        "rarity": 1,
-        "level": 1,
-        "refinement": 1,
-        "base_atk": "23",
-        "substat_name": null,
-        "substat_val": null,
-        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b1e284917f1ca8330ba929ef8f116aba.png"
-      },
-      "stats": {
-        "Giới Hạn HP": {
-          "base": "9151",
-          "add": "7255",
-          "final": "16406"
-        },
-        "Tỷ Lệ Bạo Kích": {
-          "base": "47.0%",
-          "add": "",
-          "final": "47.0%"
-        },
-        "Tấn Công": {
-          "base": "226",
-          "add": "234",
-          "final": "461"
-        },
-        "Sát Thương Bạo Kích": {
-          "base": "85.0%",
-          "add": "",
-          "final": "85.0%"
-        },
-        "Phòng Ngự": {
-          "base": "652",
-          "add": "67",
-          "final": "720"
-        },
-        "Tăng Trị Liệu": {
-          "base": "0.0%",
-          "add": "",
-          "final": "0.0%"
-        },
-        "Tinh Thông Nguyên Tố": {
-          "base": "61",
-          "add": "",
-          "final": "61"
-        },
-        "Tăng Nhận Trị Liệu": {
-          "base": "0.0%",
-          "add": "",
-          "final": "0.0%"
-        },
-        "Tăng Sát Thương Nguyên Tố Hỏa": {
-          "base": "0.0%",
-          "add": "",
-          "final": "0.0%"
-        },
-        "Hiệu Quả Nạp Nguyên Tố": {
-          "base": "106.5%",
-          "add": "",
-          "final": "106.5%"
-        }
-      },
-      "artifact_sets": "2pc Lửa Trắng Xám, 1pc Nghi Thức Tông Thất Cổ, 1pc Dũng Sĩ Trong Băng Giá",
-      "artifacts": [
-        {
-          "slot": "Hoa Sự Sống",
-          "name": "Hoa Tông Thất",
-          "set": "Nghi Thức Tông Thất Cổ",
-          "rarity": 5,
-          "level": 20,
-          "main_stat": "HP",
-          "main_val": "4780",
-          "substats": [
-            {
-              "name": "Tỷ Lệ Tấn Công",
-              "value": "14.6%",
-              "rolls": 2
-            },
-            {
-              "name": "Tấn Công",
-              "value": "16",
-              "rolls": 0
-            },
-            {
-              "name": "Sát Thương Bạo Kích",
-              "value": "14.8%",
-              "rolls": 1
-            },
-            {
-              "name": "Phòng Ngự",
-              "value": "35",
-              "rolls": 1
-            }
-          ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/bd80c45d24f484036927eda40339f730.png"
-        },
-        {
-          "slot": "Cát Thời Gian",
-          "name": "Đồng Hồ Ngưng Đọng",
-          "set": "Lửa Trắng Xám",
-          "rarity": 5,
-          "level": 20,
-          "main_stat": "Tỷ Lệ Tấn Công",
-          "main_val": "46.6%",
-          "substats": [
-            {
-              "name": "Sát Thương Bạo Kích",
-              "value": "5.4%",
-              "rolls": 0
-            },
-            {
-              "name": "Tỷ Lệ HP",
-              "value": "14.0%",
-              "rolls": 2
-            },
-            {
-              "name": "Tinh Thông Nguyên Tố",
-              "value": "21",
-              "rolls": 0
-            },
-            {
-              "name": "Tỷ Lệ Bạo Kích",
-              "value": "10.9%",
-              "rolls": 2
-            }
-          ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/22be2edca2dccded53c85f524b860631.png"
-        },
-        {
-          "slot": "Ly Không Gian",
-          "name": "Ly Siêu Việt",
-          "set": "Lửa Trắng Xám",
-          "rarity": 5,
-          "level": 20,
-          "main_stat": "Tăng Sát Thương Vật Lý",
-          "main_val": "58.3%",
-          "substats": [
-            {
-              "name": "Tỷ Lệ Tấn Công",
-              "value": "17.5%",
-              "rolls": 3
-            },
-            {
-              "name": "HP",
-              "value": "478",
-              "rolls": 1
-            },
-            {
-              "name": "Hiệu Quả Nạp Nguyên Tố",
-              "value": "6.5%",
-              "rolls": 0
-            },
-            {
-              "name": "Tinh Thông Nguyên Tố",
-              "value": "23",
-              "rolls": 0
-            }
-          ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/86f0c7fcf7afe2813a3d463ab1a5848f.png"
-        },
-        {
-          "slot": "Nón Lý Trí",
-          "name": "Tiếng Vọng Băng Vỡ Tuyết Rơi",
-          "set": "Dũng Sĩ Trong Băng Giá",
-          "rarity": 5,
-          "level": 20,
-          "main_stat": "Tỷ Lệ Bạo Kích",
-          "main_val": "31.1%",
-          "substats": [
-            {
-              "name": "HP",
-              "value": "717",
-              "rolls": 2
-            },
-            {
-              "name": "Phòng Ngự",
-              "value": "32",
-              "rolls": 1
-            },
-            {
-              "name": "Sát Thương Bạo Kích",
-              "value": "14.8%",
-              "rolls": 1
-            },
-            {
-              "name": "Tinh Thông Nguyên Tố",
-              "value": "16",
-              "rolls": 0
-            }
-          ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/9ecabf53a38ca54ef43b7f614b5f9375.png"
-        }
-      ],
-      "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/699e3449/b3085c5955360785fc5a1c25ab1a15f4.png",
-      "card_image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/699e3449/6a71c0d330549777b5c77204c3cc0f99.png",
-      "splash": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/image_7/06875a6a45f98628eac5c8056fdb51b2.png"
-    },
-    {
       "id": 10000055,
       "name": "Gorou",
       "element": "Geo",
       "rarity": 4,
       "rarity_raw": 4,
       "level": 70,
-      "constellation": 5,
+      "constellation": 6,
       "friendship": 2,
       "talents": [
         "Mũi Tên Cào Xé: 1",
@@ -16907,6 +16631,186 @@
       "splash": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/image_7/bf916ae0f5a292ef46a279bce7ae66ac.png"
     },
     {
+      "id": 10000044,
+      "name": "Xinyan",
+      "element": "Pyro",
+      "rarity": 4,
+      "rarity_raw": 4,
+      "level": 70,
+      "constellation": 6,
+      "friendship": 5,
+      "talents": [
+        "Viêm Vũ: 2",
+        "Khuấy Động Nhiệt Huyết: 11",
+        "Cung Đàn Ngỗ Ngược: 7"
+      ],
+      "talent_levels": "2/11/7",
+      "weapon": {
+        "name": "Kiếm Huấn Luyện",
+        "rarity": 1,
+        "level": 1,
+        "refinement": 1,
+        "base_atk": "23",
+        "substat_name": null,
+        "substat_val": null,
+        "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b1e284917f1ca8330ba929ef8f116aba.png"
+      },
+      "stats": {
+        "Giới Hạn HP": {
+          "base": "9151",
+          "add": "2475",
+          "final": "11626"
+        },
+        "Tỷ Lệ Bạo Kích": {
+          "base": "47.0%",
+          "add": "",
+          "final": "47.0%"
+        },
+        "Tấn Công": {
+          "base": "226",
+          "add": "186",
+          "final": "412"
+        },
+        "Sát Thương Bạo Kích": {
+          "base": "70.2%",
+          "add": "",
+          "final": "70.2%"
+        },
+        "Phòng Ngự": {
+          "base": "652",
+          "add": "32",
+          "final": "685"
+        },
+        "Tăng Trị Liệu": {
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        "Tinh Thông Nguyên Tố": {
+          "base": "61",
+          "add": "",
+          "final": "61"
+        },
+        "Tăng Nhận Trị Liệu": {
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        "Tăng Sát Thương Nguyên Tố Hỏa": {
+          "base": "0.0%",
+          "add": "",
+          "final": "0.0%"
+        },
+        "Hiệu Quả Nạp Nguyên Tố": {
+          "base": "106.5%",
+          "add": "",
+          "final": "106.5%"
+        }
+      },
+      "artifact_sets": "2pc Lửa Trắng Xám, 1pc Dũng Sĩ Trong Băng Giá",
+      "artifacts": [
+        {
+          "slot": "Cát Thời Gian",
+          "name": "Đồng Hồ Ngưng Đọng",
+          "set": "Lửa Trắng Xám",
+          "rarity": 5,
+          "level": 20,
+          "main_stat": "Tỷ Lệ Tấn Công",
+          "main_val": "46.6%",
+          "substats": [
+            {
+              "name": "Sát Thương Bạo Kích",
+              "value": "5.4%",
+              "rolls": 0
+            },
+            {
+              "name": "Tỷ Lệ HP",
+              "value": "14.0%",
+              "rolls": 2
+            },
+            {
+              "name": "Tinh Thông Nguyên Tố",
+              "value": "21",
+              "rolls": 0
+            },
+            {
+              "name": "Tỷ Lệ Bạo Kích",
+              "value": "10.9%",
+              "rolls": 2
+            }
+          ],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/22be2edca2dccded53c85f524b860631.png"
+        },
+        {
+          "slot": "Ly Không Gian",
+          "name": "Ly Siêu Việt",
+          "set": "Lửa Trắng Xám",
+          "rarity": 5,
+          "level": 20,
+          "main_stat": "Tăng Sát Thương Vật Lý",
+          "main_val": "58.3%",
+          "substats": [
+            {
+              "name": "Tỷ Lệ Tấn Công",
+              "value": "17.5%",
+              "rolls": 3
+            },
+            {
+              "name": "HP",
+              "value": "478",
+              "rolls": 1
+            },
+            {
+              "name": "Hiệu Quả Nạp Nguyên Tố",
+              "value": "6.5%",
+              "rolls": 0
+            },
+            {
+              "name": "Tinh Thông Nguyên Tố",
+              "value": "23",
+              "rolls": 0
+            }
+          ],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/86f0c7fcf7afe2813a3d463ab1a5848f.png"
+        },
+        {
+          "slot": "Nón Lý Trí",
+          "name": "Tiếng Vọng Băng Vỡ Tuyết Rơi",
+          "set": "Dũng Sĩ Trong Băng Giá",
+          "rarity": 5,
+          "level": 20,
+          "main_stat": "Tỷ Lệ Bạo Kích",
+          "main_val": "31.1%",
+          "substats": [
+            {
+              "name": "HP",
+              "value": "717",
+              "rolls": 2
+            },
+            {
+              "name": "Phòng Ngự",
+              "value": "32",
+              "rolls": 1
+            },
+            {
+              "name": "Sát Thương Bạo Kích",
+              "value": "14.8%",
+              "rolls": 1
+            },
+            {
+              "name": "Tinh Thông Nguyên Tố",
+              "value": "16",
+              "rolls": 0
+            }
+          ],
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/9ecabf53a38ca54ef43b7f614b5f9375.png"
+        }
+      ],
+      "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/699e3449/b3085c5955360785fc5a1c25ab1a15f4.png",
+      "card_image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/699e3449/6a71c0d330549777b5c77204c3cc0f99.png",
+      "splash": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/image_7/06875a6a45f98628eac5c8056fdb51b2.png"
+    },
+    {
       "id": 10000076,
       "name": "Faruzan",
       "element": "Anemo",
@@ -16934,18 +16838,18 @@
       "stats": {
         "Giới Hạn HP": {
           "base": "7818",
-          "add": "7204",
-          "final": "15022"
+          "add": "5555",
+          "final": "13373"
         },
         "Tỷ Lệ Bạo Kích": {
-          "base": "23.7%",
+          "base": "26.4%",
           "add": "",
-          "final": "23.7%"
+          "final": "26.4%"
         },
         "Tấn Công": {
           "base": "184",
-          "add": "463",
-          "final": "647"
+          "add": "390",
+          "final": "574"
         },
         "Sát Thương Bạo Kích": {
           "base": "80.3%",
@@ -16954,8 +16858,8 @@
         },
         "Phòng Ngự": {
           "base": "513",
-          "add": "58",
-          "final": "571"
+          "add": "81",
+          "final": "594"
         },
         "Tăng Trị Liệu": {
           "base": "0.0%",
@@ -16978,12 +16882,12 @@
           "final": "0.0%"
         },
         "Hiệu Quả Nạp Nguyên Tố": {
-          "base": "131.1%",
+          "base": "114.9%",
           "add": "",
-          "final": "131.1%"
+          "final": "114.9%"
         }
       },
-      "artifact_sets": "2pc Dòng Hồi Ức Bất Tận, 1pc Dấu Ấn Ngăn Cách",
+      "artifact_sets": "3pc Dòng Hồi Ức Bất Tận",
       "artifacts": [
         {
           "slot": "Hoa Sự Sống",
@@ -17051,35 +16955,30 @@
         },
         {
           "slot": "Ly Không Gian",
-          "name": "Bình Hoa Đào",
-          "set": "Dấu Ấn Ngăn Cách",
+          "name": "Trái Tim Cầu Nguyện",
+          "set": "Dòng Hồi Ức Bất Tận",
           "rarity": 5,
-          "level": 20,
+          "level": 0,
           "main_stat": "Tỷ Lệ Tấn Công",
-          "main_val": "46.6%",
+          "main_val": "7.0%",
           "substats": [
             {
-              "name": "Tỷ Lệ HP",
-              "value": "15.7%",
-              "rolls": 2
+              "name": "Tỷ Lệ Bạo Kích",
+              "value": "2.7%",
+              "rolls": 0
+            },
+            {
+              "name": "Phòng Ngự",
+              "value": "23",
+              "rolls": 0
             },
             {
               "name": "Sát Thương Bạo Kích",
               "value": "7.8%",
               "rolls": 0
-            },
-            {
-              "name": "HP",
-              "value": "418",
-              "rolls": 1
-            },
-            {
-              "name": "Hiệu Quả Nạp Nguyên Tố",
-              "value": "16.2%",
-              "rolls": 2
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/24b9a122db4e39e9b9e2eb1cbcf5925f.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/e6751e19ddf8c4a10632a5999e9395f3.png"
         }
       ],
       "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/58a03d4cded3b6e93af3cc3efb708031.png",
