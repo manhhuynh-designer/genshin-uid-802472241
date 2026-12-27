@@ -1,39 +1,39 @@
 {
-  "crawled_at": "2026-12-23T14:03:35.563741+07:00",
+  "crawled_at": "2026-12-27T13:08:08.724298+07:00",
   "account": {
     "uid": "802472241",
     "nickname": "Mahyh",
     "adventure_rank": 60,
     "server": "Asia Server (os_asia)",
     "stats": {
-      "active_day_number": 1340,
-      "achievement_number": 1246,
+      "active_day_number": 1345,
+      "achievement_number": 1259,
       "anemoculus_number": 66,
       "geoculus_number": 131,
       "avatar_number": 78,
-      "way_point_number": 683,
-      "domain_number": 70,
+      "way_point_number": 695,
+      "domain_number": 71,
       "spiral_abyss": "12-2",
-      "precious_chest_number": 674,
-      "luxurious_chest_number": 262,
-      "exquisite_chest_number": 2214,
-      "common_chest_number": 2754,
+      "precious_chest_number": 683,
+      "luxurious_chest_number": 264,
+      "exquisite_chest_number": 2244,
+      "common_chest_number": 2777,
       "electroculus_number": 181,
-      "magic_chest_number": 268,
+      "magic_chest_number": 274,
       "dendroculus_number": 271,
-      "hydroculus_number": 178,
-      "pyroculus_number": 77,
+      "hydroculus_number": 180,
+      "pyroculus_number": 81,
       "field_ext_map": {
-        "geoculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+        "pyroculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_id=2&utm_medium=tool&utm_source=hoyolab&bbs_theme=light&bbs_theme_device=1#/map/2?shown_types=493,626&center=4222.00,-8599.00&zoom=-1.00",
           "backup_link": ""
         },
-        "electroculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+        "hard_challenge": {
+          "link": "",
           "backup_link": ""
         },
-        "role_combat_pc": {
-          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/pc/home",
+        "hydroculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
         "common_chest_number": {
@@ -44,35 +44,23 @@
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
-        "way_point_number": {
+        "magic_chest_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "geoculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "avatar_number": {
+          "link": "",
           "backup_link": ""
         },
         "luxurious_chest_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
-        "role_combat": {
-          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/m/home",
-          "backup_link": ""
-        },
-        "moonoculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694&center=-242.00,-10089.00&zoom=-2.00",
-          "backup_link": ""
-        },
         "dendroculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "pyroculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_id=2&utm_medium=tool&utm_source=hoyolab&bbs_theme=light&bbs_theme_device=1#/map/2?shown_types=493,626&center=4222.00,-8599.00&zoom=-1.00",
-          "backup_link": ""
-        },
-        "magic_chest_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
-          "backup_link": ""
-        },
-        "domain_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
@@ -80,28 +68,40 @@
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
-        "hydroculus_number": {
+        "moonoculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694&center=-242.00,-10089.00&zoom=-2.00",
+          "backup_link": ""
+        },
+        "way_point_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
-        "hard_challenge": {
-          "link": "",
-          "backup_link": ""
-        },
-        "avatar_number": {
-          "link": "",
-          "backup_link": ""
-        },
-        "iceculus_number": {
-          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694,833&center=-6637.50,-7841.50&zoom=-2.00",
+        "domain_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
         "precious_chest_number": {
           "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
           "backup_link": ""
         },
+        "electroculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?bbs_presentation_style=no_header&utm_source=tool&utm_medium=button&utm_campaign=battlechronicle&utm_id=2#/map/2",
+          "backup_link": ""
+        },
+        "iceculus_number": {
+          "link": "https://act.hoyolab.com/ys/app/interactive-map/index.html?hyl_presentation_style=fullscreen#/map/2?shown_types=694,833&center=-6637.50,-7841.50&zoom=-2.00",
+          "backup_link": ""
+        },
         "spiral_abyss": {
           "link": "",
+          "backup_link": ""
+        },
+        "role_combat": {
+          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/m/home",
+          "backup_link": ""
+        },
+        "role_combat_pc": {
+          "link": "https://act.hoyolab.com/ys/event/bbs-lineup-ys-sea/index.html?bbs_presentation_style=fullscreen&utm_source=hoyolab&utm_medium=tools&utm_campaign=battlechronicle&utm_id=2#/pc/home",
           "backup_link": ""
         }
       },
@@ -115,12 +115,12 @@
       },
       "full_fetter_avatar_num": 41,
       "hard_challenge": {
-        "difficulty": 0,
+        "difficulty": 3,
         "name": "Trận Chiến Băng Sương",
-        "has_data": false,
+        "has_data": true,
         "is_unlock": true
       },
-      "moonoculus_number": 87,
+      "moonoculus_number": 111,
       "iceculus_number": 175
     },
     "banner": "https://upload-os-bbs.hoyolab.com/game_record/game_record_ys_background.png",
@@ -279,14 +279,14 @@
     },
     {
       "level": 0,
-      "exploration_percentage": 290,
+      "exploration_percentage": 360,
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterIcon_Nordkalei.png",
       "name": "Nod-Krai",
       "type": "Reputation",
       "offerings": [
         {
           "name": "Nghĩa Trang Đêm Cuối",
-          "level": 2,
+          "level": 3,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_NordkaleiLighthouse.png",
           "open_state": "OfferingOpenStateUnlocked",
           "offering_id": 10,
@@ -294,7 +294,7 @@
         },
         {
           "name": "Xưởng Krumkake Clink-Clank",
-          "level": 2,
+          "level": 3,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_NordkaleiGarbage.png",
           "open_state": "OfferingOpenStateUnlocked",
           "offering_id": 11,
@@ -310,9 +310,9 @@
         },
         {
           "name": "Khu Vườn Ma Nữ",
-          "level": 0,
+          "level": 3,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_NordkaleiRoleCombat.png",
-          "open_state": "OfferingOpenStateLocked",
+          "open_state": "OfferingOpenStateUnlocked",
           "offering_id": 13,
           "offering_kind": "OfferingKindGathering"
         },
@@ -359,11 +359,11 @@
       "area_exploration_list": [
         {
           "name": "Đảo Paha",
-          "exploration_percentage": 415
+          "exploration_percentage": 506
         },
         {
           "name": "Đảo Lempo",
-          "exploration_percentage": 472
+          "exploration_percentage": 507
         },
         {
           "name": "Đảo Hiisi",
@@ -371,11 +371,11 @@
         },
         {
           "name": "Trạm Gác Biển Hư Không",
-          "exploration_percentage": 32
+          "exploration_percentage": 563
         },
         {
           "name": "Đồng Bằng Đuổi Sóng",
-          "exploration_percentage": 0
+          "exploration_percentage": 41
         },
         {
           "name": "Đỉnh Tro Phủ",
@@ -387,7 +387,7 @@
         },
         {
           "name": "Cao Nguyên Trăng",
-          "exploration_percentage": 348
+          "exploration_percentage": 365
         },
         {
           "name": "Biển Trăng Dạt Dào",
@@ -427,20 +427,20 @@
       "is_hot": false,
       "index_active": false,
       "detail_active": true,
-      "seven_statue_level": 4,
+      "seven_statue_level": 5,
       "natan_reputation": null,
       "world_type": 2
     },
     {
       "level": 0,
-      "exploration_percentage": 220,
+      "exploration_percentage": 250,
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterIcon_Nata.png",
       "name": "Natlan",
       "type": "Reputation",
       "offerings": [
         {
           "name": "Lửa Tona",
-          "level": 9,
+          "level": 10,
           "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterOffering_PaskTemple.png",
           "open_state": "OfferingOpenStateUnknow",
           "offering_id": 9,
@@ -465,11 +465,11 @@
         },
         {
           "name": "Suối Nguồn Toyac",
-          "exploration_percentage": 508
+          "exploration_percentage": 520
         },
         {
           "name": "Núi Coatepec",
-          "exploration_percentage": 244
+          "exploration_percentage": 357
         },
         {
           "name": "Dãy Tezcatepetonco",
@@ -485,7 +485,7 @@
         },
         {
           "name": "Atocpan",
-          "exploration_percentage": 219
+          "exploration_percentage": 231
         },
         {
           "name": "Khu Nghỉ Dưỡng Nhàn Nhã",
@@ -576,7 +576,7 @@
     },
     {
       "level": 0,
-      "exploration_percentage": 283,
+      "exploration_percentage": 325,
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/city_icon/UI_ChapterIcon_TheOldSea.png",
       "name": "Biển Kỷ Nguyên Cũ",
       "type": "TypeUnknow",
@@ -720,7 +720,7 @@
         },
         {
           "name": "Khu Nostoi",
-          "exploration_percentage": 460
+          "exploration_percentage": 497
         }
       ],
       "boss_list": [
@@ -1306,7 +1306,7 @@
       "level": 10,
       "visit_num": 25,
       "comfort_num": 26840,
-      "item_num": 2398,
+      "item_num": 2399,
       "name": "Động La Phù",
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/home/UI_HomeworldModule_2_Pic.png",
       "comfort_level_name": "Cung Vàng Điện Ngọc",
@@ -1316,7 +1316,7 @@
       "level": 10,
       "visit_num": 25,
       "comfort_num": 26840,
-      "item_num": 2398,
+      "item_num": 2399,
       "name": "Đỉnh Thúy Đại",
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/home/UI_HomeworldModule_1_Pic.png",
       "comfort_level_name": "Cung Vàng Điện Ngọc",
@@ -1326,7 +1326,7 @@
       "level": 10,
       "visit_num": 25,
       "comfort_num": 26840,
-      "item_num": 2398,
+      "item_num": 2399,
       "name": "Đảo Thanh Quỳnh",
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/home/UI_HomeworldModule_3_Pic.png",
       "comfort_level_name": "Cung Vàng Điện Ngọc",
@@ -1336,7 +1336,7 @@
       "level": 10,
       "visit_num": 25,
       "comfort_num": 26840,
-      "item_num": 2398,
+      "item_num": 2399,
       "name": "Hội Khởi Đình",
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/home/UI_HomeworldModule_4_Pic.png",
       "comfort_level_name": "Cung Vàng Điện Ngọc",
@@ -1346,7 +1346,7 @@
       "level": 10,
       "visit_num": 25,
       "comfort_num": 26840,
-      "item_num": 2398,
+      "item_num": 2399,
       "name": "Khu Rừng Ngát Hương",
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/home/UI_HomeworldModule_5_Pic.png",
       "comfort_level_name": "Cung Vàng Điện Ngọc",
@@ -1356,7 +1356,7 @@
       "level": 10,
       "visit_num": 25,
       "comfort_num": 26840,
-      "item_num": 2398,
+      "item_num": 2399,
       "name": "Đảo Xoáy",
       "icon": "https://act-webstatic.hoyoverse.com/game_record/genshin/home/UI_HomeworldModule_6_Pic.png",
       "comfort_level_name": "Cung Vàng Điện Ngọc",
@@ -1509,31 +1509,31 @@
       "schedule_type": 1,
       "schedule_id": 126,
       "max_floor": "12-2",
-      "total_star": 29,
-      "total_battle_times": 23,
-      "total_win_times": 11,
+      "total_star": 31,
+      "total_battle_times": 26,
+      "total_win_times": 14,
       "most_played": [
         {
-          "name": "Mitya",
-          "value": 11
-        },
-        {
           "name": "Anastasya",
-          "value": 11
+          "value": 14
         },
         {
           "name": "Yae Miko",
-          "value": 11
+          "value": 14
+        },
+        {
+          "name": "Mitya",
+          "value": 14
         },
         {
           "name": "Diona",
-          "value": 9
+          "value": 12
         }
       ],
       "most_defeats": [
         {
           "name": "Mitya",
-          "value": 33
+          "value": 39
         }
       ],
       "strongest_strike": [
@@ -1544,20 +1544,20 @@
       ],
       "most_damage_taken": [
         {
-          "name": "Raiden Shogun",
-          "value": 62765
+          "name": "Mitya",
+          "value": 90637
         }
       ],
       "burst_rank": [
         {
-          "name": "Kaedehara Kazuha",
-          "value": 21
+          "name": "Neuvillette",
+          "value": 26
         }
       ],
       "skill_rank": [
         {
           "name": "Yae Miko",
-          "value": 62
+          "value": 81
         }
       ],
       "floors": [
@@ -1743,15 +1743,15 @@
         },
         {
           "floor": 11,
-          "stars": "7/9",
+          "stars": "9/9",
           "chambers": [
             {
               "chamber": 1,
-              "stars": "1/3",
+              "stars": "3/3",
               "battles": [
                 {
                   "half": 1,
-                  "timestamp": "1797441211",
+                  "timestamp": "1798131518",
                   "team": [
                     {
                       "name": "Neuvillette",
@@ -1764,12 +1764,12 @@
                       "rarity": 5
                     },
                     {
-                      "name": "Xilonen",
+                      "name": "Kaedehara Kazuha",
                       "level": 90,
                       "rarity": 5
                     },
                     {
-                      "name": "Zhongli",
+                      "name": "Xilonen",
                       "level": 90,
                       "rarity": 5
                     }
@@ -1777,7 +1777,7 @@
                 },
                 {
                   "half": 2,
-                  "timestamp": "1797441315",
+                  "timestamp": "1798131585",
                   "team": [
                     {
                       "name": "Mitya",
@@ -1791,7 +1791,7 @@
                     },
                     {
                       "name": "Anastasya",
-                      "level": 70,
+                      "level": 90,
                       "rarity": 5
                     },
                     {
@@ -1809,7 +1809,7 @@
               "battles": [
                 {
                   "half": 1,
-                  "timestamp": "1797441393",
+                  "timestamp": "1798131650",
                   "team": [
                     {
                       "name": "Neuvillette",
@@ -1822,12 +1822,12 @@
                       "rarity": 5
                     },
                     {
-                      "name": "Xilonen",
+                      "name": "Kaedehara Kazuha",
                       "level": 90,
                       "rarity": 5
                     },
                     {
-                      "name": "Zhongli",
+                      "name": "Xilonen",
                       "level": 90,
                       "rarity": 5
                     }
@@ -1835,7 +1835,7 @@
                 },
                 {
                   "half": 2,
-                  "timestamp": "1797441542",
+                  "timestamp": "1798131766",
                   "team": [
                     {
                       "name": "Mitya",
@@ -1849,7 +1849,7 @@
                     },
                     {
                       "name": "Anastasya",
-                      "level": 70,
+                      "level": 90,
                       "rarity": 5
                     },
                     {
@@ -1867,7 +1867,7 @@
               "battles": [
                 {
                   "half": 1,
-                  "timestamp": "1797441622",
+                  "timestamp": "1798131834",
                   "team": [
                     {
                       "name": "Neuvillette",
@@ -1880,12 +1880,12 @@
                       "rarity": 5
                     },
                     {
-                      "name": "Xilonen",
+                      "name": "Kaedehara Kazuha",
                       "level": 90,
                       "rarity": 5
                     },
                     {
-                      "name": "Zhongli",
+                      "name": "Xilonen",
                       "level": 90,
                       "rarity": 5
                     }
@@ -1893,7 +1893,7 @@
                 },
                 {
                   "half": 2,
-                  "timestamp": "1797441668",
+                  "timestamp": "1798131875",
                   "team": [
                     {
                       "name": "Mitya",
@@ -1907,7 +1907,7 @@
                     },
                     {
                       "name": "Anastasya",
-                      "level": 70,
+                      "level": 90,
                       "rarity": 5
                     },
                     {
@@ -6143,28 +6143,28 @@
       "stats": {
         "Giới Hạn HP": {
           "base": "11634",
-          "add": "6692",
-          "final": "18326"
+          "add": "7076",
+          "final": "18709"
         },
         "Tỷ Lệ Bạo Kích": {
-          "base": "74.6%",
+          "base": "58.7%",
           "add": "",
-          "final": "74.6%"
+          "final": "58.7%"
         },
         "Tấn Công": {
           "base": "805",
-          "add": "563",
-          "final": "1368"
+          "add": "573",
+          "final": "1378"
         },
         "Sát Thương Bạo Kích": {
-          "base": "238.7%",
+          "base": "271.3%",
           "add": "",
-          "final": "238.7%"
+          "final": "271.3%"
         },
         "Phòng Ngự": {
           "base": "792",
-          "add": "113",
-          "final": "905"
+          "add": "156",
+          "final": "947"
         },
         "Tăng Trị Liệu": {
           "base": "0.0%",
@@ -6172,9 +6172,9 @@
           "final": "0.0%"
         },
         "Tinh Thông Nguyên Tố": {
-          "base": "675",
+          "base": "534",
           "add": "",
-          "final": "675"
+          "final": "534"
         },
         "Tăng Nhận Trị Liệu": {
           "base": "0.0%",
@@ -6187,113 +6187,113 @@
           "final": "0.0%"
         },
         "Hiệu Quả Nạp Nguyên Tố": {
-          "base": "105.2%",
+          "base": "121.4%",
           "add": "",
-          "final": "105.2%"
+          "final": "121.4%"
         }
       },
-      "artifact_sets": "2pc Giấc Mộng Hoàng Kim, 2pc Đoàn Hát Lang Thang Đại Lục, 1pc Dũng Sĩ Trong Băng Giá",
+      "artifact_sets": "4pc Ảo Tưởng Vụn Vỡ Trong Bóng Tối, 1pc Nghi Thức Tông Thất Cổ",
       "artifacts": [
         {
           "slot": "Hoa Sự Sống",
-          "name": "Hoa Thép Trong Mộng",
-          "set": "Giấc Mộng Hoàng Kim",
+          "name": "Hào Quang Ngưng Tại Vinh Dự",
+          "set": "Ảo Tưởng Vụn Vỡ Trong Bóng Tối",
           "rarity": 5,
           "level": 20,
           "main_stat": "HP",
           "main_val": "4780",
           "substats": [
             {
-              "name": "Tỷ Lệ Tấn Công",
-              "value": "10.5%",
-              "rolls": 1
-            },
-            {
               "name": "Tấn Công",
               "value": "27",
               "rolls": 1
             },
             {
-              "name": "Tỷ Lệ Bạo Kích",
-              "value": "10.1%",
+              "name": "Sát Thương Bạo Kích",
+              "value": "12.4%",
+              "rolls": 1
+            },
+            {
+              "name": "Tinh Thông Nguyên Tố",
+              "value": "61",
               "rolls": 2
             },
             {
-              "name": "Hiệu Quả Nạp Nguyên Tố",
-              "value": "5.2%",
-              "rolls": 0
+              "name": "Tỷ Lệ Bạo Kích",
+              "value": "5.8%",
+              "rolls": 1
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/857d990ee0b5c27e926f5e3fc642f8ca.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/06fa300aff19d3a5de4c4ce6048a5404.png"
         },
         {
           "slot": "Lông Vũ Tử Vong",
-          "name": "Lông Vũ Phán Quyết",
-          "set": "Giấc Mộng Hoàng Kim",
+          "name": "Bút Sắc Ngưng Tại Kỳ Diệu",
+          "set": "Ảo Tưởng Vụn Vỡ Trong Bóng Tối",
           "rarity": 5,
           "level": 20,
           "main_stat": "Tấn Công",
           "main_val": "311",
           "substats": [
             {
-              "name": "HP",
-              "value": "299",
+              "name": "Phòng Ngự",
+              "value": "23",
               "rolls": 0
             },
             {
               "name": "Tỷ Lệ Bạo Kích",
-              "value": "7.0%",
+              "value": "3.1%",
+              "rolls": 0
+            },
+            {
+              "name": "Tỷ Lệ HP",
+              "value": "10.5%",
               "rolls": 1
             },
             {
               "name": "Sát Thương Bạo Kích",
-              "value": "19.4%",
-              "rolls": 2
-            },
-            {
-              "name": "Tinh Thông Nguyên Tố",
-              "value": "42",
-              "rolls": 1
+              "value": "25.7%",
+              "rolls": 3
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f6c8890ea69ba66c882603f03ea20322.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/78cfacac47588a8472a40d5c411b4b6d.png"
         },
         {
           "slot": "Cát Thời Gian",
-          "name": "Thời Gian Bế Mạc",
-          "set": "Đoàn Hát Lang Thang Đại Lục",
+          "name": "Thời Khắc Ngưng Tại Thức Tỉnh",
+          "set": "Ảo Tưởng Vụn Vỡ Trong Bóng Tối",
           "rarity": 5,
           "level": 20,
           "main_stat": "Tinh Thông Nguyên Tố",
           "main_val": "187",
           "substats": [
             {
-              "name": "Tỷ Lệ Phòng Ngự",
-              "value": "11.7%",
-              "rolls": 1
-            },
-            {
               "name": "Tỷ Lệ Bạo Kích",
-              "value": "10.1%",
-              "rolls": 2
-            },
-            {
-              "name": "Sát Thương Bạo Kích",
-              "value": "5.4%",
+              "value": "3.9%",
               "rolls": 0
             },
             {
-              "name": "Tấn Công",
-              "value": "33",
-              "rolls": 1
+              "name": "Sát Thương Bạo Kích",
+              "value": "18.7%",
+              "rolls": 2
+            },
+            {
+              "name": "Hiệu Quả Nạp Nguyên Tố",
+              "value": "14.9%",
+              "rolls": 2
+            },
+            {
+              "name": "Tỷ Lệ Phòng Ngự",
+              "value": "5.8%",
+              "rolls": 0
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/00cfc809485c04ff1092838901c8c413.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/fb048f9cd39a2dcec3caf61eeba5da3a.png"
         },
         {
           "slot": "Ly Không Gian",
-          "name": "Niềm Kiêu Hãnh Băng Giá",
-          "set": "Dũng Sĩ Trong Băng Giá",
+          "name": "Bình Bạc Tông Thất",
+          "set": "Nghi Thức Tông Thất Cổ",
           "rarity": 5,
           "level": 20,
           "main_stat": "Tinh Thông Nguyên Tố",
@@ -6301,44 +6301,44 @@
           "substats": [
             {
               "name": "Tỷ Lệ Bạo Kích",
-              "value": "11.3%",
-              "rolls": 2
-            },
-            {
-              "name": "HP",
-              "value": "866",
+              "value": "9.7%",
               "rolls": 2
             },
             {
               "name": "Sát Thương Bạo Kích",
-              "value": "7.8%",
+              "value": "14.0%",
+              "rolls": 1
+            },
+            {
+              "name": "HP",
+              "value": "269",
               "rolls": 0
             },
             {
-              "name": "Phòng Ngự",
-              "value": "21",
-              "rolls": 0
+              "name": "Tỷ Lệ Phòng Ngự",
+              "value": "10.9%",
+              "rolls": 1
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/01cec5c9e1de97af4f4d2a0638fb1aae.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/4bde30654f95c0666d3318326260ad45.png"
         },
         {
           "slot": "Nón Lý Trí",
-          "name": "Nón Chỉ Huy",
-          "set": "Đoàn Hát Lang Thang Đại Lục",
+          "name": "Con Lắc Ngưng Tại Sa Ngã",
+          "set": "Ảo Tưởng Vụn Vỡ Trong Bóng Tối",
           "rarity": 5,
           "level": 20,
           "main_stat": "Tỷ Lệ Bạo Kích",
           "main_val": "31.1%",
           "substats": [
             {
-              "name": "Sát Thương Bạo Kích",
-              "value": "5.4%",
-              "rolls": 0
+              "name": "Tấn Công",
+              "value": "53",
+              "rolls": 2
             },
             {
               "name": "HP",
-              "value": "747",
+              "value": "807",
               "rolls": 2
             },
             {
@@ -6347,12 +6347,12 @@
               "rolls": 0
             },
             {
-              "name": "Tấn Công",
-              "value": "70",
-              "rolls": 3
+              "name": "Hiệu Quả Nạp Nguyên Tố",
+              "value": "6.5%",
+              "rolls": 0
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/83903a2b1f0da3e6aeab6328089c9595.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a0cf98d/96ccb9bdc03619c89825dd424fb8312e.png"
         }
       ],
       "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6aea6776/a024f93489bf998b23dd8a41746bbc17.png",
@@ -8075,7 +8075,7 @@
       "rarity_raw": 5,
       "level": 90,
       "constellation": 0,
-      "friendship": 4,
+      "friendship": 5,
       "talents": [
         "Tiếng Hống Ehecatl: 2",
         "Yohual Cào Xé: 10",
@@ -10999,13 +10999,13 @@
       "stats": {
         "Giới Hạn HP": {
           "base": "8674",
-          "add": "10147",
-          "final": "18821"
+          "add": "10744",
+          "final": "19418"
         },
         "Tỷ Lệ Bạo Kích": {
-          "base": "29.1%",
+          "base": "30.7%",
           "add": "",
-          "final": "29.1%"
+          "final": "30.7%"
         },
         "Tấn Công": {
           "base": "529",
@@ -11013,14 +11013,14 @@
           "final": "970"
         },
         "Sát Thương Bạo Kích": {
-          "base": "115.3%",
+          "base": "109.1%",
           "add": "",
-          "final": "115.3%"
+          "final": "109.1%"
         },
         "Phòng Ngự": {
           "base": "593",
-          "add": "160",
-          "final": "753"
+          "add": "116",
+          "final": "709"
         },
         "Tăng Trị Liệu": {
           "base": "35.9%",
@@ -11048,7 +11048,7 @@
           "final": "148.2%"
         }
       },
-      "artifact_sets": "2pc Giấc Mộng Hoàng Kim, 2pc Thiên Nham Vững Chắc, 1pc Nghi Thức Tông Thất Cổ",
+      "artifact_sets": "2pc Giấc Mộng Hoàng Kim, 2pc Thiên Nham Vững Chắc, 1pc Dũng Sĩ Trong Băng Giá",
       "artifacts": [
         {
           "slot": "Hoa Sự Sống",
@@ -11148,8 +11148,8 @@
         },
         {
           "slot": "Ly Không Gian",
-          "name": "Bình Bạc Tông Thất",
-          "set": "Nghi Thức Tông Thất Cổ",
+          "name": "Niềm Kiêu Hãnh Băng Giá",
+          "set": "Dũng Sĩ Trong Băng Giá",
           "rarity": 5,
           "level": 20,
           "main_stat": "Tinh Thông Nguyên Tố",
@@ -11157,26 +11157,26 @@
           "substats": [
             {
               "name": "Tỷ Lệ Bạo Kích",
-              "value": "9.7%",
+              "value": "11.3%",
+              "rolls": 2
+            },
+            {
+              "name": "HP",
+              "value": "866",
               "rolls": 2
             },
             {
               "name": "Sát Thương Bạo Kích",
-              "value": "14.0%",
-              "rolls": 1
-            },
-            {
-              "name": "HP",
-              "value": "269",
+              "value": "7.8%",
               "rolls": 0
             },
             {
-              "name": "Tỷ Lệ Phòng Ngự",
-              "value": "10.9%",
-              "rolls": 1
+              "name": "Phòng Ngự",
+              "value": "21",
+              "rolls": 0
             }
           ],
-          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/4bde30654f95c0666d3318326260ad45.png"
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/01cec5c9e1de97af4f4d2a0638fb1aae.png"
         },
         {
           "slot": "Nón Lý Trí",

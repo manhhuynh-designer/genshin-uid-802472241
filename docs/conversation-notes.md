@@ -1,10 +1,16 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **23/12/2026 (`14:03`)** & lịch sử roll mới nhất (**311** lượt trên file export `19/12`, Version **7.3**, **78 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **27/12/2026 (`13:08`)** & lịch sử roll mới nhất (**311** lượt trên file export `19/12`, Version **7.3**, **78 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–23/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–27/12/2026
+
+- **Cập nhật trưa `27/12 13:08` (`Mitya 4pc Ảo Tưởng [58.7/271.3 · 534 EM] · La Hoàn 126: 31/36★ [T11 9/9★!] · Ảo Cảnh Băng Sương III · Nod-Krai 36% · +70 Rương`):**
+  - **`Mitya` (`Lv.90 · 10/8/8 · Trấn 90`):** ✓ **Hoàn thiện đủ bộ `4pc Ảo Tưởng Vụn Vỡ Trong Bóng Tối`** (`18,709 HP · 1,378 ATK · 534 EM · 58.7% / 271.3% CRIT · 121.4% ER`). Đích tối ưu phụ: bù nhẹ CR (`58.7% → ~65–70%`) & EM (`534 → 650+`).
+  - **La Hoàn Thâm Cảnh (`Schedule 126`):** **`29/36★ → 31/36★`** — ✓ **Chốt trọn Tầng 11 `9/9★`** (`11-1` `1/3 → 3/3` bằng `Neuv + Furina + Kazuha + Xilonen` & `Mitya + Yae + Anastasya + Diona`). Còn `12-1` (`2/3`), `12-2` (`2/3`) & mở `12-3`.
+  - **Ảo Cảnh Hiểm Ác (`Trận Chiến Băng Sương`):** Đã mở khóa & hoàn tất **`Difficulty 3`** (`has_data: True`).
+  - **Thám hiểm & Tài khoản (`23/12 → 27/12`):** *Nod-Krai* **`29.0% → 36.0%`** (Tượng `4 → 5`, Nguyệt Đồng **`87 → 111`**, *Khu Vườn Ma Nữ* `0 → 3`, *Nghĩa Trang Đêm Cuối* `2 → 3`, *Xưởng Krumkake* `2 → 3`); *Natlan* **`22.0% → 25.0%`** (*Lửa Tona* `9 → 10`, Hỏa Đồng `77 → 81`); *Biển Kỷ Nguyên Cũ* **`28.3% → 32.5%`** (Thủy Đồng `178 → 180`); Thành tựu **`1,246 → 1,259`** (`+13`); Bí cảnh **`70 → 71`**; Điểm dịch chuyển **`683 → 695`** (`+12`); Rương **`+70`** (`+2` Siêu Cấp / `+9` Hiếm / `+6` Kỳ Dị / `+30` Cao Cấp / `+23` Thường); Ngày hoạt động **`1,340 → 1,345`**. `Xilonen` Hảo cảm `4 → 5`.
 
 - **Cập nhật chiều `23/12 14:03` (`Anastasya 2/8/8 · 4pc Tông Thất · Xilonen 2/10/9 · Diona 4pc Thiên Nham ✓ · Gorou C6 · Biển Kỷ Nguyên Cũ 28.3% · Snezhnaya 65%`):**
   - **`Anastasya` (`Lv.90 · Elegy 90`):** Nâng **E & Q `6 → 8`** (**`2/8/8`**), đổi sang **`4pc Nghi Thức Tông Thất Cổ`** (`2,420 ATK · 21.3/173.1 CRIT · 182.3% ER · 104 EM`) — buff chồng `+20% ATK (Tông Thất) + 20% ATK & 100 EM (Elegy)` cho `Mitya`. Đích dài hạn: `4pc Trái Tim Lửa Nung`.
