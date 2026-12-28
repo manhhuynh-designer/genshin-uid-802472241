@@ -1,10 +1,17 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **27/12/2026 (`13:08`)** & lịch sử roll mới nhất (**311** lượt trên file export `19/12`, Version **7.3**, **78 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **28/12/2026 (`20:23`)** & lịch sử roll mới nhất (**354** lượt trên file export `28/12`, Version **7.3**, **78 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–27/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–28/12/2026
+
+- **Cập nhật tối `28/12 20:23` (`354 roll [+5★ Phong Ưng Kiếm @52 · +1 Định Quỹ] · Nod-Krai 45% [Nguyệt Đồng 134, Tượng 6] · +69 Rương · Thành tựu 1,265`):**
+  - **Lịch sử roll `28/12` (`354` lượt, `+43` so với `19/12`):**
+    - **Banner Vũ Khí `302` (`+34`):** Nổ **5★ `Phong Ưng Kiếm` @52** (`28/12 14:19` — cộng **`1/1` Định Quỹ**, pity hiện **`2/80`**); 4★ mới: `Mảnh Chương Tế Lễ` (`49`, `31`), `Thương Tây Phong` (`40`), `Giai Điệu Gió Thoảng` (`39`), `Lan Yan` (`22`). *Lưu ý: Định Quỹ 1/1 sẽ mất khi hết banner Phase 1 (`05/01/2027`).*
+    - **Banner Thường `200` (`+9`):** Pity **`35/90`** (`Gorou @32`, `Kiếm Tế Lễ @31`). **Banner `301`:** `1/90 (50/50)` · **Sử Ký `500`:** `6/90`.
+  - **Gợi ý vũ khí mới:** Nâng **`Phong Ưng Kiếm` → Lv.90** lắp cho **`Bennett C6`** (`674 Base ATK`, **`+109 Base ATK`** so với `Kiếm Gỗ` 565 — buff Nộ toàn đội mạnh hơn rõ rệt).
+  - **Thám hiểm & Tài khoản (`27/12 → 28/12`):** *Nod-Krai* **`36.0% → 45.0%`** (Tượng `5 → 6`, Nguyệt Đồng **`111 → 134`**, *Sương Nguyệt Phường* `3 → 4`); Thành tựu **`1,259 → 1,265`** (`+6`); Điểm dịch chuyển **`695 → 704`** (`+9`); Rương **`+69`** (`+5` Siêu Cấp / `+14` Hiếm / `+5` Kỳ Dị / `+32` Cao Cấp / `+13` Thường); Ngày hoạt động `1,345 → 1,346`. `Mitya` Hảo cảm `4 → 5`. La Hoàn `126` (`31/36★`), Nhà Hát & Ảo Cảnh giữ nguyên.
 
 - **Cập nhật trưa `27/12 13:08` (`Mitya 4pc Ảo Tưởng [58.7/271.3 · 534 EM] · La Hoàn 126: 31/36★ [T11 9/9★!] · Ảo Cảnh Băng Sương III · Nod-Krai 36% · +70 Rương`):**
   - **`Mitya` (`Lv.90 · 10/8/8 · Trấn 90`):** ✓ **Hoàn thiện đủ bộ `4pc Ảo Tưởng Vụn Vỡ Trong Bóng Tối`** (`18,709 HP · 1,378 ATK · 534 EM · 58.7% / 271.3% CRIT · 121.4% ER`). Đích tối ưu phụ: bù nhẹ CR (`58.7% → ~65–70%`) & EM (`534 → 650+`).
