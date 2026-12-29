@@ -1,10 +1,18 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **28/12/2026 (`20:23`)** & lịch sử roll mới nhất (**354** lượt trên file export `28/12`, Version **7.3**, **78 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **29/12/2026 (`23:21`)** & lịch sử roll mới nhất (**354** lượt trên file export `28/12`, Version **7.3**, **78 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–28/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–29/12/2026
+
+- **Cập nhật đêm `29/12 23:21` (`Furina 4pc Đoàn Kịch ✓ · Yae 4pc Đoàn Kịch [CR tụt 52.6%] · Layla C4 · Nod-Krai 57% [Nguyệt Đồng 156] · +74 Rương · Thành tựu 1,271`):**
+  - **`Furina` (`Lv.90 · 4/10/10 · Răng Nanh R5`):** ✓ **Hoàn thiện `4pc Đoàn Kịch Hoàng Kim` (`+1pc Đoàn Hát` từ `Yanfei`)** (`33,740 HP · 182.2% ER · 72.8% / 122.3% CRIT · 46.6% Thủy`). Cộng nội tại `+16% CR` của `Răng Nanh R5` → **CR kỹ năng thực `88.8%`!** Tối ưu phụ về sau: thử `Ly HP%` (~40k HP) & tìm thêm dòng phụ STBK.
+  - **`Yae Miko` (`Lv.90 · 6/10/10 · Kagura R1`):** Chuyển `2+2 ATK` → **`4pc Đoàn Kịch Hoàng Kim` (`+1pc Hồi Ức`)** (`1,927 ATK · 52.6% / 232.7% CRIT · 21 EM`). *Lưu ý:* CR tụt mạnh **`82.1% → 52.6%`** (`Nón STBK 62.2%`) — nên đổi sang **Nón CR%** (~`77.9/170.5`), hoặc tiếp tục hướng `4pc Ảo Tưởng` nếu đi đội Tinh-Siêu Dẫn cùng `Mitya`.
+  - **`Layla`:** Mở **`C3 → C4`**.
+  - **`Anastasya`:** Hảo cảm **`3 → 4`**.
+  - **`Yanfei`:** Tạm mất `4pc Đoàn Hát` (còn `3pc Đoàn Hát + 1pc Thiên Nham + 1pc Dũng Sĩ`, `52.0/97.4 CRIT · 145 EM · 133.7% ER`) do chuyển `Hoa Ánh Sáng Của Ban Nhạc` sang `Furina` và nhận lại `Hoa Chiến Công`.
+  - **Thám hiểm & Tài khoản (`28/12 → 29/12`):** *Nod-Krai* vọt **`45.0% → 57.0%`** (**Nguyệt Đồng `134 → 156`** `+22`; *Doanh Trại Vách Đá* `0 → 3`, *Khu Vườn Ma Nữ* `3 → 4`, *Pháo Đài Tây Phong* `0 → 4`; *Đỉnh Tro Phủ* **`4.7% → 50.0%`**, *Đồng Bằng Đuổi Sóng* **`44.3% → 71.0%`**, *Trạm Gác Biển Hư Không* **`57.7% → 84.2%`**, *Đảo Lempo* `55.7% → 58.7%`); Thành tựu **`1,265 → 1,271`** (`+6`); Bí cảnh **`71 → 72`** (`+1`); Điểm dịch chuyển **`704 → 714`** (`+10`); Rương **`+74`** (`+3` Siêu Cấp / `+17` Hiếm / `+8` Kỳ Dị / `+27` Cao Cấp / `+19` Thường); Ngày hoạt động `1,346 → 1,347`. La Hoàn `126` (`31/36★`), Nhà Hát & Ảo Cảnh giữ nguyên.
 
 - **Cập nhật tối `28/12 20:23` (`354 roll [+5★ Phong Ưng Kiếm @52 · +1 Định Quỹ] · Nod-Krai 45% [Nguyệt Đồng 134, Tượng 6] · +69 Rương · Thành tựu 1,265`):**
   - **Lịch sử roll `28/12` (`354` lượt, `+43` so với `19/12`):**
