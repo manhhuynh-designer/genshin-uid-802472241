@@ -6,6 +6,11 @@ Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle cr
 
 ## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–30/12/2026
 
+- **Hiệu chỉnh Chỉ số Sức mạnh (`Power Index` · `30/12 11:30`):**
+  - Chuẩn hóa lại `CHAR_BENCHMARKS` cho **`Anastasya` (Support Tinh Quang: `2,100 ATK · 165% ER · 160% CD`, `62.5% → 82.9%`)** & **`Yae Miko` (4pc Ảo Tưởng: `2,000 ATK · 75% CR · 190% CD · 115% ER`, `72.5% → 101.4%`)**, và cập nhật trọng số/check trong `TEAM_POWER_CFG` (`Mitya + Anastasya`: `[0.50, 0.16, 0.24, 0.10]`, kiểm tra `Furina Ly HP%/STBK`, `Yoimiya Cung 1★`, `Anastasya Nón CR%`).
+  - **Đồng bộ 22 đội hình (`MODES.teams`):** `Neuv + Furina + Xilonen` **`94k/98k (S+)`**, `Mitya + Anastasya` **`77k → 91k/100k (S+)`**, `Mitya + Yae + Diona` **`82k → 90k/98k (S+)`**, `Anastasya + Furina + Xilonen` **`77k → 85k/94k (S→S+)`**, `Mitya + Yae + Layla` **`72k → 79k/88k (S)`**, `Navia + Xilonen + Furina` **`78k/86k (S)`**, `Raiden + Furina` **`74k/81k (S)`**.
+  - **Thêm 3 đội hình mới cho `Yae Miko` ngoài `Mitya`:** `Anastasya + Yae · Tinh-Siêu Dẫn` (`77k/84k · S`), `Raiden + Yae · Dual Lôi` (`77k/78k · S`), `Tighnari + Yae · Lan Tràn` (`65k/74k · A+→S`).
+
 - **Cập nhật trưa `30/12 11:10` (`Yae Miko 4pc Ảo Tưởng [80.2/184.5 · 2,018 ATK!] · Mitya 611 EM [+77] · Furina F6 · Nod-Krai 59% [Tượng 7, Nguyệt Đồng 161] · +21 Rương · Thành tựu 1,275`):**
   - **`Yae Miko` (`Lv.90 · 6/10/10 · Kagura R1`):** ✓ **Hoàn thiện `4pc Ảo Tưởng Vụn Vỡ Trong Bóng Tối` (`+1pc Ly Lôi Hồi Ức`)** — `2,018 ATK · 80.2% / 184.5% CRIT` *(cộng `+16% CR` bộ 4 = **`96.2%` CR thực**!)* · `47 EM · 119.4% ER`. Khắc phục triệt để lỗi CR tụt ngày `29/12` (`52.6% → 80.2%`)! Tối ưu phụ: cân nhắc `Ly ATK%` cho team `Mitya`.
   - **`Mitya` (`Lv.90 · 10/8/8 · Trấn 90 · 4pc Ảo Tưởng`):** Đổi **`Nón CR% Ảo Tưởng` mới** (`+77 EM · +5.2% ER`) → **`611 EM`** *(từ `534`, **`+77 EM`**!)*, giữ nguyên `58.7% / 271.3% CRIT`, `1,288 ATK`, `120.1% ER`, `18,202 HP`. → **Team `Mitya + Anastasya + Yae Miko + Diona` đã đủ 4/4 bộ 4pc!**

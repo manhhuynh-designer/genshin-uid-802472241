@@ -678,30 +678,30 @@ const MODES = {
     items: [
       {
         title: "Neuvillette + Furina + Xilonen",
-        sub: "✓ Xilonen 4pc Dũng Sĩ (2,816 DEF · 52.4% CR · E10) ✓ · Furina 55.7/172.0",
-        note: "✓ Xilonen đã hoàn thiện 100% (Lv.90 · 2/10/8 · Tây Phong 90 · 4pc Dũng Sĩ · 2,816 DEF · 52.4% CR ✓ · 207.9% ER)! Chỉ còn Furina sang 4pc Đoàn Kịch để chạm trần 98+",
+        sub: "✓ Xilonen 2/10/9 4pc Dũng Sĩ · ✓ Furina 4pc Đoàn Kịch (33.7k HP · 182% ER)",
+        note: "✓ Cả bộ tứ đều đã đủ bộ 4pc! Neuv 98.9% CR thực + Furina 4/10/10 4pc Đoàn Kịch (88.8% CR E) + Kazuha 1,011 EM + Xilonen Lv.90 2/10/9 4pc Dũng Sĩ (52.4% CR · 2,816 DEF)",
         status: "ok",
         members: ["Neuvillette", "Furina", "Kaedehara Kazuha", "Xilonen"],
         power: {
-          cur: 97, proj: 98, curTier: "S+", projTier: "S+",
-          role: "AOE · Đơn", tags: ["st", "aoe", "upgrade"], badge: "✓ Xilonen 4pc Dũng Sĩ 52% CR",
+          cur: 94, proj: 98, curTier: "S+", projTier: "S+",
+          role: "AOE · Đơn", tags: ["st", "aoe", "upgrade"], badge: "✓ 4/4 đủ bộ 4pc!",
           short: "Neuv+Xilonen", labelPos: "left", cost: "Gần hoàn thiện",
-          chips: ["Furina 4pc Đoàn Kịch"],
-          upgrade: "✓ Xilonen đã hoàn thiện 100% (4pc Dũng Sĩ · 52.4% CR · 2,816 DEF · E10) · Chỉ còn Furina 4pc Đoàn Kịch",
+          chips: ["Furina Ly HP% / thêm STBK (122%→145%+)"],
+          upgrade: "✓ Xilonen 2/10/9 & ✓ Furina 4pc Đoàn Kịch · Tối ưu phụ: Furina Ly HP% / thêm STBK",
         },
       },
       {
         title: "Raiden + Furina",
-        sub: "✓ Furina 4/10/10 · Healer Jean C3 · 64k → 81k (S)",
-        note: "Thêm Healer Jean C3 kích Náo Nhiệt Furina C0 (4/10/10 ✓) + 4pc VV (hoặc thay bằng Xianyun) · Yelan đã Tây Phong 90",
+        sub: "✓ Furina 4/10/10 4pc Đoàn Kịch · Healer Jean C3",
+        note: "✓ Furina đã hoàn thiện 4pc Đoàn Kịch (182% ER) + Yelan Tây Phong 90 · Còn hoàn thiện Jean C3 (4pc Bóng Hình + Ống Đồng 90)",
         status: "ok",
         members: ["Raiden Shogun", "Furina", "Yelan", "Jean"],
         power: {
-          cur: 64, proj: 81, curTier: "A+", projTier: "S",
-          role: "Đơn mục tiêu", tags: ["st", "upgrade"], badge: "Ảo Cảnh 56s",
+          cur: 74, proj: 81, curTier: "S", projTier: "S",
+          role: "Đơn mục tiêu", tags: ["st", "upgrade"], badge: "✓ Furina 4pc Đoàn Kịch",
           short: "Raiden+Furina", labelPos: "top", cost: "Trung bình",
-          chips: ["Furina 4pc Đoàn Kịch", "Jean 4pc Bóng Hình + Ống Đồng 90"],
-          upgrade: "✓ Furina đã 4/10/10 · Còn 4pc Đoàn Kịch + Jean C3 lắp đủ 4pc Bóng Hình + kéo Ống Đồng 90",
+          chips: ["Jean 4pc Bóng Hình + Ống Đồng 90"],
+          upgrade: "✓ Furina đã 4/10/10 4pc Đoàn Kịch · Còn Jean C3 lắp đủ 4pc Bóng Hình + kéo Ống Đồng 90",
         },
       },
       {
@@ -711,7 +711,7 @@ const MODES = {
         status: "ok",
         members: ["Raiden Shogun", "Bennett", "Xiangling", "Yelan"],
         power: {
-          cur: 63, proj: 68, curTier: "A+", projTier: "A+",
+          cur: 65, proj: 68, curTier: "A+", projTier: "A+",
           role: "Đơn mục tiêu", tags: ["st"], badge: "Sẵn sàng 100%",
           short: "National", labelPos: "top", cost: "Thấp",
           chips: ["Tối ưu nhẹ Crit XL"],
@@ -720,16 +720,16 @@ const MODES = {
       },
       {
         title: "Keqing Tăng Cường",
-        sub: "✓ Bàn Nham 70/231 · Yae 82/226 · 60k → 68k (A+)",
-        note: "Keqing Bàn Nham R1 (1,800 ATK · 70.1/231.4) + Yae Ma Nữ (82.1/225.7 · 2,224 ATK) + Nahida 1,012 EM — sẵn sàng dùng ngay",
+        sub: "✓ Bàn Nham 70/231 · Yae 4pc Ảo Tưởng (80.2/184.5)",
+        note: "Keqing Bàn Nham R1 (1,800 ATK · 70.1/231.4) + Yae Ma Nữ (2,018 ATK · 80.2/184.5 · đổi lại 2+2 ATK 82/226 mạnh hơn khi không có Siêu Dẫn) + Nahida 1,012 EM",
         status: "ok",
         members: ["Keqing", "Nahida", "Yae Miko", "Kaedehara Kazuha"],
         power: {
-          cur: 60, proj: 68, curTier: "A+", projTier: "A+",
-          role: "Đơn · AOE nhanh", tags: ["st", "aoe"], badge: "✓ Bàn Nham + Yae 82/226",
+          cur: 66, proj: 68, curTier: "A+", projTier: "A+",
+          role: "Đơn · AOE nhanh", tags: ["st", "aoe"], badge: "✓ Bàn Nham + Yae 4pc",
           short: "Keqing", labelPos: "right", cost: "Thấp",
           chips: ["Tùy chọn 4pc Như Sấm"],
-          upgrade: "✓ Keqing 70.1/231.4 & ✓ Yae 82.1/225.7 — chỉ cần tùy chọn 4pc Như Sấm nếu muốn đẩy trần",
+          upgrade: "✓ Keqing 70.1/231.4 & ✓ Nahida 1,012 EM · Đổi Yae → 2+2 ATK khi đi Tăng Cường",
         },
       },
       {
@@ -739,7 +739,7 @@ const MODES = {
         status: "ok",
         members: ["Kamisato Ayaka", "Mona", "Kaedehara Kazuha", "Sangonomiya Kokomi"],
         power: {
-          cur: 54, proj: 67, curTier: "A", projTier: "A+",
+          cur: 59, proj: 67, curTier: "A+", projTier: "A+",
           role: "AOE Đóng Băng", tags: ["aoe"], badge: "~95% CR thực",
           short: "Ayaka", labelPos: "left", cost: "Thấp",
           chips: ["Thử Furina + Charlotte", "Rosaria C6 / Amenoma R5"],
@@ -762,16 +762,16 @@ const MODES = {
       },
       {
         title: "Hu Tao Đánh Đáp",
-        sub: "✓ Xianyun 210.1% ER (Cát ER%) · Tạm 4pc Hồi Ức · 62k → 82k (S)",
-        note: "✓ Xianyun đã lên Cát ER% (210.1% ER · 2,675 ATK · xoay Nộ cực mượt) · Hu Tao đánh tạm 4pc Hồi Ức được ngay, farm ké Thợ Săn sau",
+        sub: "✓ Xianyun 210.1% ER · ✓ Furina 4pc Đoàn Kịch · Tạm 4pc Hồi Ức",
+        note: "✓ Xianyun 210.1% ER & ✓ Furina 4pc Đoàn Kịch (182% ER) · Hu Tao đánh tạm 4pc Hồi Ức được ngay, farm ké 4pc Thợ Săn sau",
         status: "warn",
         members: ["Hu Tao", "Furina", "Yelan", "Xianyun"],
         power: {
-          cur: 65, proj: 82, curTier: "A+", projTier: "S",
-          role: "Đơn · Đánh Đáp", tags: ["st", "upgrade"], badge: "✓ Xianyun 210% ER",
+          cur: 69, proj: 82, curTier: "A+", projTier: "S",
+          role: "Đơn · Đánh Đáp", tags: ["st", "upgrade"], badge: "✓ Xianyun + Furina 4pc",
           short: "Hu Tao Plunge", labelPos: "right", cost: "1 bí cảnh",
-          chips: ["Farm ké 4pc Thợ Săn + Cát EM", "Furina 4pc Đoàn Kịch"],
-          upgrade: "✓ Xianyun đã đạt 210.1% ER (Cát ER%) — Farm ké 4pc Thợ Săn + Cát EM khi farm Fontaine cho Neuv/Furina",
+          chips: ["Farm ké 4pc Thợ Săn + Cát EM"],
+          upgrade: "✓ Xianyun 210.1% ER & ✓ Furina 4pc Đoàn Kịch — Còn farm ké 4pc Thợ Săn + Cát EM cho Hu Tao",
         },
       },
       {
@@ -781,7 +781,7 @@ const MODES = {
         status: "warn",
         members: ["Hu Tao", "Yelan", "Chiori", "Zhongli"],
         power: {
-          cur: 61, proj: 75, curTier: "A+", projTier: "S",
+          cur: 62, proj: 75, curTier: "A+", projTier: "S",
           role: "Đơn · 2 Búp Bê Nham", tags: ["st", "upgrade"], badge: "2 Nham · Không tranh Furina",
           short: "Hu Tao+Chiori", labelPos: "bottom", cost: "Trung bình",
           chips: ["Chiori E8→9 · STBK 71%→120%+", "Hu Tao CR 54%→70%+"],
@@ -790,16 +790,16 @@ const MODES = {
       },
       {
         title: "Yoimiya Đánh Thường",
-        sub: "Sẵn sàng · 55k → 62k (A)",
-        note: "Yoimiya 74/203 · Yun Jin C6 (2,160 DEF) · Yelan đã Tây Phong 90",
-        status: "ok",
+        sub: "Đang cầm Cung 1★ Lv.1 · Yun Jin C6 · Yelan Tây Phong 90",
+        note: "Yoimiya đang cầm tạm Cung Săn Bắn 1★ Lv.1 (45.6/186.0 · 997 ATK · 63 EM) — lắp lại cung 4★/5★ Lv.90 là phục hồi sức mạnh ngay",
+        status: "warn",
         members: ["Yoimiya", "Yelan", "Yun Jin", "Zhongli"],
         power: {
-          cur: 55, proj: 62, curTier: "A", projTier: "A",
-          role: "Boss bay · Đơn", tags: ["st"], badge: "Sẵn sàng",
+          cur: 40, proj: 62, curTier: "B", projTier: "A+",
+          role: "Boss bay · Đơn", tags: ["st"], badge: "Thiếu vũ khí",
           short: "Yoimiya", labelPos: "right", cost: "Thấp",
-          chips: ["Bổ sung ~100 EM"],
-          upgrade: "Bổ sung ~100 EM cho Yoimiya để tối ưu Bốc Hơi (✓ Yelan Tây Phong 90)",
+          chips: ["Lắp lại cung 4★/5★ (đang Cung 1★)", "Bổ sung EM (63→100+)"],
+          upgrade: "Lắp lại cung 4★/5★ Lv.90 cho Yoimiya (hiện Cung Săn Bắn Lv.1) & bổ sung ~100 EM",
         },
       },
       {
@@ -809,7 +809,7 @@ const MODES = {
         status: "warn",
         members: ["Kamisato Ayaka", "Ganyu", "Kaedehara Kazuha", "Sangonomiya Kokomi"],
         power: {
-          cur: 55, proj: 68, curTier: "A", projTier: "A+",
+          cur: 64, proj: 68, curTier: "A+", projTier: "A+",
           role: "AOE · Quickswap", tags: ["aoe", "upgrade"], badge: "✓ Lạc Hà 161% ER",
           short: "Ganyu Burst", labelPos: "bottom", cost: "Thấp",
           chips: ["✓ Ganyu 161% ER", "Hoàn thiện 4pc Dấu Ấn / Tông Thất"],
@@ -823,7 +823,7 @@ const MODES = {
         status: "ok",
         members: ["Nilou", "Nahida", "Sangonomiya Kokomi", "Collei"],
         power: {
-          cur: 60, proj: 70, curTier: "A+", projTier: "S",
+          cur: 55, proj: 70, curTier: "A", projTier: "S",
           role: "Vua AOE", tags: ["aoe", "upgrade"], badge: "AOE 78k+",
           short: "Nilou", labelPos: "top", cost: "Thấp",
           chips: ["Bến Tàu 70→90", "Đổi 2+2 HP%", "EM cho Kokomi"],
@@ -837,7 +837,7 @@ const MODES = {
         status: "ok",
         members: ["Nahida", "Yelan", "Xingqiu", "Kuki Shinobu"],
         power: {
-          cur: 60, proj: 74, curTier: "A+", projTier: "S",
+          cur: 63, proj: 74, curTier: "A+", projTier: "S",
           role: "Sàn ổn định · Đơn", tags: ["st", "upgrade"], badge: "Nahida 1,012 EM",
           short: "Nahida Bloom", labelPos: "bottom", cost: "Thấp",
           chips: ["Kuki Lv.80→90 · EM 483→900+"],
@@ -851,7 +851,7 @@ const MODES = {
         status: "warn",
         members: ["Eula", "Raiden Shogun", "Rosaria", "Zhongli"],
         power: {
-          cur: 48, proj: 56, curTier: "B+", projTier: "A",
+          cur: 47, proj: 56, curTier: "B+", projTier: "A",
           role: "Nuke Vật Lý", tags: ["st"], badge: "Tình huống",
           short: "Eula", labelPos: "bottom", cost: "Thấp",
           chips: ["Đẩy CR 70%+", "Thử Furina + Mika C4"],
@@ -860,16 +860,16 @@ const MODES = {
       },
       {
         title: "Navia + Xilonen + Furina",
-        sub: "✓ Navia 61.0/220.5 + Xilonen 4pc Dũng Sĩ (52.4% CR · E10) ✓ + Furina 4/10/10",
-        note: "Navia 6/10/10 (61.0/220.5) + Xilonen Lv.90 E10 4pc Dũng Sĩ (2,816 DEF · 52.4% CR ✓ nổ Tây Phong đều) + Furina 4/10/10 + Bennett",
+        sub: "✓ Xilonen 2/10/9 4pc Dũng Sĩ · ✓ Furina 4pc Đoàn Kịch · Navia 61.0/220.5",
+        note: "Navia 6/10/10 (61.0/220.5) + Xilonen Lv.90 2/10/9 4pc Dũng Sĩ (2,816 DEF · 52.4% CR) + Furina 4/10/10 4pc Đoàn Kịch + Bennett C6 (đang chờ nâng Phong Ưng Kiếm 90)",
         status: "ok",
         members: ["Navia", "Xilonen", "Furina", "Bennett"],
         power: {
-          cur: 80, proj: 86, curTier: "S", projTier: "S",
-          role: "Phá khiên · Nuke Nham", tags: ["st", "upgrade"], badge: "✓ Xilonen 4pc Dũng Sĩ",
+          cur: 78, proj: 86, curTier: "S", projTier: "S",
+          role: "Phá khiên · Nuke Nham", tags: ["st", "upgrade"], badge: "✓ Xilonen + Furina 4pc",
           short: "Navia+Xilonen", labelPos: "left", cost: "Trung bình",
-          chips: ["Đẩy lại CR Navia 61%→70%+ · 4pc Tiếng Đêm", "Furina 4pc Đoàn Kịch"],
-          upgrade: "✓ Xilonen đã xong 100% (E10 + 4pc Dũng Sĩ + 52.4% CR) · Navia đẩy CR 70%+ & 4pc Tiếng Đêm · Furina 4pc Đoàn Kịch",
+          chips: ["Đẩy lại CR Navia 61%→70%+ · 4pc Tiếng Đêm"],
+          upgrade: "✓ Xilonen 2/10/9 & ✓ Furina 4pc Đoàn Kịch · Còn Navia đẩy CR 70%+ & 4pc Tiếng Đêm",
         },
       },
       {
@@ -879,7 +879,7 @@ const MODES = {
         status: "warn",
         members: ["Navia", "Zhongli", "Chiori", "Bennett"],
         power: {
-          cur: 65, proj: 77, curTier: "A+", projTier: "S",
+          cur: 63, proj: 77, curTier: "A+", projTier: "S",
           role: "Phá khiên · 3 Nham", tags: ["st", "upgrade"], badge: "2 Búp Bê · Chiori E8",
           short: "Navia+Chiori", labelPos: "right", cost: "Trung bình",
           chips: ["Chiori E8→9 · STBK 71%→120%+", "Navia CR 61%→70%+ · 4pc Tiếng Đêm"],
@@ -888,30 +888,30 @@ const MODES = {
       },
       {
         title: "Mitya + Yae · 2 Băng Ma Nữ",
-        sub: "✓ Mitya 10/8/8 (Crown NA! · 675 EM) · Yae 82/226 · Diona C6 Ma Nữ",
-        note: "Đội Mitya trần DPS cao nhất: Mitya 10/8/8 Trấn 90 + Yae Ma Nữ (82.1/225.7) + Ganyu Lạc Hà (161% ER) + Diona C6 Ma Nữ (+3 Trảo Băng ngoài sân)",
+        sub: "✓ Mitya 611 EM 4pc Ảo Tưởng · ✓ Yae 4pc Ảo Tưởng · ✓ Diona 4pc Thiên Nham",
+        note: "Đội Mitya 2 Ma Nữ: Mitya 10/8/8 (611 EM · 58.7/271.3) + Yae 4pc Ảo Tưởng (80.2/184.5 · 96.2% CR thực!) + Ganyu Lạc Hà (161% ER) + Diona C6 4pc Thiên Nham",
         status: "ok",
         members: ["Mitya", "Yae Miko", "Ganyu", "Diona"],
         power: {
-          cur: 80, proj: 98, curTier: "S", projTier: "S+",
-          role: "Meta 7.2 · 2 Ma Nữ", tags: ["st", "aoe", "upgrade"], badge: "✓ Mitya 10/8/8 · Yae 82/226",
-          short: "Mitya+Diona", labelPos: "right", cost: "Trung bình",
-          chips: ["Mitya 4pc Ảo Tưởng", "Yae 4pc Ảo Tưởng", "Diona 4pc Thiên Nham"],
-          upgrade: "✓ Mitya 10/8/8 (675 EM · 74.6/238.7) & ✓ Yae 82.1/225.7 · Farm 4pc Ảo Tưởng (Mitya + Yae) · Ganyu 4pc Dấu Ấn · Diona 4pc Thiên Nham",
+          cur: 90, proj: 98, curTier: "S+", projTier: "S+",
+          role: "Meta 7.2 · 2 Ma Nữ", tags: ["st", "aoe", "upgrade"], badge: "✓ Mitya + Yae 4pc Ảo Tưởng",
+          short: "Mitya+Diona", labelPos: "right", cost: "Thấp",
+          chips: ["Ganyu 4pc Dấu Ấn"],
+          upgrade: "✓ Mitya (611 EM), ✓ Yae (4pc Ảo Tưởng) & ✓ Diona (4pc Thiên Nham) đã xong — chỉ còn Ganyu 4pc Dấu Ấn",
         },
       },
       {
         title: "Mitya + Yae · 2 Băng Layla",
-        sub: "✓ Khiên 29.0k HP · Tây Phong 70 R5 · Mitya 10/8/8 · Yae 82/226",
-        note: "Phương án khiên cơ động khi boss đánh đau hoặc nhảy khỏi vòng Nộ Diona (có thể đổi Ganyu ↔ Rosaria C6 tùy màn)",
+        sub: "✓ Layla C4 · Khiên 30.1k HP · ✓ Mitya + Yae 4pc Ảo Tưởng",
+        note: "Phương án khiên cơ động khi boss đánh đau hoặc nhảy khỏi vòng Nộ Diona (Layla đã mở C4 · tạm 3pc Thiên Nham)",
         status: "ok",
         members: ["Mitya", "Yae Miko", "Ganyu", "Layla"],
         power: {
-          cur: 72, proj: 88, curTier: "S", projTier: "S",
-          role: "Meta 7.2 · Khiên trâu", tags: ["st", "aoe", "upgrade"], badge: "Khiên 29.0k · Cơ động",
-          short: "Mitya+Layla", labelPos: "left", cost: "Trung bình",
-          chips: ["Mitya 4pc Ảo Tưởng", "Yae 4pc Ảo Tưởng", "Layla 4pc Thiên Nham"],
-          upgrade: "✓ Mitya 10/8/8 (675 EM · 74.6/238.7) & ✓ Yae 82.1/225.7 · Farm 4pc Ảo Tưởng (Mitya + Yae) · Ganyu 4pc Dấu Ấn",
+          cur: 79, proj: 88, curTier: "S", projTier: "S",
+          role: "Meta 7.2 · Khiên trâu", tags: ["st", "aoe", "upgrade"], badge: "Layla C4 · Khiên 30.1k",
+          short: "Mitya+Layla", labelPos: "left", cost: "Thấp",
+          chips: ["Ganyu 4pc Dấu Ấn", "Layla 4pc Thiên Nham"],
+          upgrade: "✓ Mitya (611 EM) & ✓ Yae (4pc Ảo Tưởng) đã xong · Bổ sung 1 mảnh Thiên Nham cho Layla C4 & 4pc Dấu Ấn cho Ganyu",
         },
       },
       {
@@ -921,7 +921,7 @@ const MODES = {
         status: "ok",
         members: ["Mitya", "Anastasya", "Yae Miko", "Diona"],
         power: {
-          cur: 91, proj: 100, curTier: "S", projTier: "S+",
+          cur: 91, proj: 100, curTier: "S+", projTier: "S+",
           role: "Meta 7.3 · Băng Thần", tags: ["st", "aoe", "upgrade"], badge: "✓ 4/4 đủ bộ 4pc!",
           short: "Mitya+Anastasya", labelPos: "right", cost: "4pc Lửa Nung (Anas)",
           chips: ["Anastasya 4pc Lửa Nung (+50% Tinh Quang)", "Mitya tối ưu nhẹ CR/EM"],
@@ -930,16 +930,58 @@ const MODES = {
       },
       {
         title: "Anastasya + Furina + Xilonen",
-        sub: "Anastasya Lv.90 (2/8/8 · 4pc Tông Thất) · Furina 4/10/10 · Xilonen 2/10/9 4pc Dũng Sĩ ✓",
-        note: "Anastasya Nhấn giữ E (Honor · chơi đứng sân mượn lại Cánh Thiên Không từ Venti & ưu tiên 4pc Epochal) hưởng trọn Furina 4/10/10 + Kazuha 4pc VV + Xilonen Lv.90 2/10/9 4pc Dũng Sĩ (52.4% CR ✓ · 2,816 DEF)",
+        sub: "Anastasya Lv.90 (2/8/8 · 4pc Tông Thất) · ✓ Furina 4pc Đoàn Kịch · ✓ Xilonen 2/10/9",
+        note: "Anastasya Nhấn giữ E (Honor · chơi đứng sân mượn lại Cánh Thiên Không từ Venti, đổi Nón CR% & farm 4pc Epochal) hưởng trọn Furina 4/10/10 4pc Đoàn Kịch + Kazuha 4pc VV + Xilonen 2/10/9 4pc Dũng Sĩ",
         status: "warn",
         members: ["Anastasya", "Furina", "Kaedehara Kazuha", "Xilonen"],
         power: {
-          cur: 77, proj: 94, curTier: "S", projTier: "S+",
-          role: "Meta 7.3 · Đứng sân", tags: ["st", "aoe", "upgrade"], badge: "2/8/8 + Xilonen 2/10/9 ✓",
+          cur: 85, proj: 94, curTier: "S", projTier: "S+",
+          role: "Meta 7.3 · Đứng sân", tags: ["st", "aoe", "upgrade"], badge: "✓ Furina + Xilonen 4pc",
           short: "Anastasya Carry", labelPos: "left", cost: "4pc Epochal Advent",
-          chips: ["Mượn Cánh Thiên Không (nếu đứng sân)", "Anastasya 4pc Epochal (nếu đứng sân)", "Furina 4pc Đoàn Kịch"],
-          upgrade: "✓ Anastasya 2/8/8 & ✓ Xilonen 2/10/9 4pc Dũng Sĩ · Mượn lại Cánh Thiên Không & farm 4pc Epochal nếu chơi đứng sân",
+          chips: ["Nón CR% (đứng sân)", "Anastasya 4pc Epochal (nếu đứng sân)"],
+          upgrade: "✓ Furina 4pc Đoàn Kịch & ✓ Xilonen 2/10/9 4pc Dũng Sĩ · Mượn Cánh Thiên Không, đổi Nón CR% & farm 4pc Epochal nếu chơi đứng sân",
+        },
+      },
+      {
+        title: "Tighnari + Yae · Lan Tràn",
+        sub: "Boss đơn · Nahida 1,012 EM · Zhongli C1 4pc Thiên Nham",
+        note: "Đội kinh điển ngoài Mitya (xoay vòng 12s cực khớp): Tighnari 9/9/9 + Yae 6/10/10 + Nahida 1,012 EM + Zhongli C1 giảm kháng. Kéo cung Tighnari 70→90 & đổi Yae → 2+2 ATK (82/226) sẽ tăng mạnh sát thương!",
+        status: "ok",
+        members: ["Tighnari", "Yae Miko", "Nahida", "Zhongli"],
+        power: {
+          cur: 65, proj: 74, curTier: "A+", projTier: "S",
+          role: "Boss đơn · Thảo-Lôi", tags: ["st", "upgrade"], badge: "Không tranh Furina",
+          short: "Tighnari+Yae", labelPos: "bottom", cost: "Thấp",
+          chips: ["Cung Tighnari 70→90", "Đổi Yae → 2+2 ATK (82/226) khi không Siêu Dẫn"],
+          upgrade: "Kéo cung Tighnari 70→90, bù nhẹ CR & đổi Yae → 2+2 ATK khi đi ngoài team Siêu Dẫn",
+        },
+      },
+      {
+        title: "Raiden + Yae · Dual Lôi",
+        sub: "Dual Carry Nộ 90 · Kazuha 1,011 EM · Bennett C6 Tông Thất",
+        note: "Raiden C1 (Trấn 90 · 258.9% ER) sạc trọn Nộ 90 của Yae, ngược lại Yae nạp nhanh vòng Ý Chí Raiden. Không tranh Furina/Mitya; nâng Phong Ưng Kiếm 90 cho Bennett & đổi Yae → 2+2 ATK để tối ưu!",
+        status: "ok",
+        members: ["Raiden Shogun", "Yae Miko", "Kaedehara Kazuha", "Bennett"],
+        power: {
+          cur: 77, proj: 78, curTier: "S", projTier: "S",
+          role: "Đơn · AOE Dual Lôi", tags: ["st", "aoe"], badge: "Nộ kép 90",
+          short: "Raiden+Yae", labelPos: "top", cost: "Thấp",
+          chips: ["Bennett Phong Ưng Kiếm 90", "Đổi Yae → 2+2 ATK khi không Siêu Dẫn"],
+          upgrade: "Nâng Phong Ưng Kiếm Lv.90 cho Bennett C6 (+109 Base ATK) & đổi Yae → 2+2 ATK khi không đi Siêu Dẫn",
+        },
+      },
+      {
+        title: "Anastasya + Yae · Tinh-Siêu Dẫn",
+        sub: "✓ 4/4 đủ bộ 4pc! · Không cần Mitya · Giữ nguyên Yae 4pc Ảo Tưởng",
+        note: "Phương án tiện nhất không cần đổi TDV Yae: Anastasya cấp Băng + trường Tinh Quang cho Yae kích đủ +80% ATK Ma Nữ, nổ +200% ATK Tinh-Siêu Dẫn & +16% CR bộ 4pc Ảo Tưởng!",
+        status: "ok",
+        members: ["Anastasya", "Yae Miko", "Diona", "Xilonen"],
+        power: {
+          cur: 77, proj: 84, curTier: "S", projTier: "S",
+          role: "Meta 7.3 · Không Mitya", tags: ["st", "aoe", "upgrade"], badge: "✓ Yae giữ 4pc Ảo Tưởng",
+          short: "Anas+Yae", labelPos: "left", cost: "Thấp",
+          chips: ["Anastasya 4pc Lửa Nung (+50% Tinh Quang)"],
+          upgrade: "✓ Cả 4/4 đủ bộ 4pc! Còn nâng Anastasya E8→9+ & đổi 4pc Lửa Nung (+50% Tinh Quang)",
         },
       },
     ],
@@ -949,15 +991,15 @@ const MODES = {
     items: [
       {
         title: "12 Nửa 1 · Mitya + Anastasya (59s 12-1 · 83s 12-2 — Đạt chuẩn 3★)",
-        sub: "Nửa Mitya đã thừa tốc độ (dư ~8p37s+) · Tối ưu thêm 4pc Thiên Nham Diona",
-        note: "Log La Hoàn 126: Nửa 1 dọn 12-1 trong 59s & 12-2 trong 83s! Giữ nguyên khung Mitya 10/8/8 + Yae 82/226 + Anastasya Elegy + Diona C6 (chuyển Lông Thiên Nham từ Thoma/Noelle cho Diona +20% ATK).",
+        sub: "✓ Cả 4/4 đủ bộ 4pc! · Nửa Mitya đã thừa tốc độ (dư ~8p37s+)",
+        note: "Log La Hoàn 126: Nửa 1 dọn 12-1 trong 59s & 12-2 trong 83s! Hiện cả 4/4 đã mạnh hơn nữa: Mitya 611 EM 4pc Ảo Tưởng + Yae 4pc Ảo Tưởng (96.2% CR thực!) + Anastasya 2/8/8 4pc Tông Thất + Diona C6 4pc Thiên Nham.",
         status: "ok",
         members: ["Mitya", "Anastasya", "Yae Miko", "Diona"],
       },
       {
         title: "12 Nửa 2 · Neuv + Furina + Kazuha + Xilonen (Đội bù damage chính)",
-        sub: "✓ Giữ Kazuha 1,011 EM (hơn Venti/Sucrose) · Chốt 12-1, 12-3 & 11-1",
-        note: "Chỗ hụt 2★ nằm ở Nửa 2 (Raiden + Kazuha thiếu Thủy Bốc Hơi): đưa bộ tứ Neuv 98.9% CR + Furina 4/10/10 + Kazuha (Lời Thề Tự Do) + Xilonen E10 (52.4% CR ✓) xuống gánh 12-1/12-3 (nhặt Kết Tinh phản 15% HP Rồng Đất). Riêng 12-2 Sói Băng thử Neuv + Furina + Kazuha + Bennett (Khuếch Tán Hỏa phá khiên 12U).",
+        sub: "✓ Giữ Kazuha 1,011 EM · ✓ Furina 4pc Đoàn Kịch · ✓ Xilonen 2/10/9",
+        note: "Chỗ hụt 2★ nằm ở Nửa 2 (Raiden + Kazuha thiếu Thủy Bốc Hơi): bộ tứ Neuv 98.9% CR + Furina 4/10/10 4pc Đoàn Kịch (182% ER) + Kazuha (Lời Thề Tự Do) + Xilonen 2/10/9 (52.4% CR ✓) sẵn sàng gánh 12-1/12-3. Riêng 12-2 Sói Băng thử Neuv + Furina + Kazuha + Bennett (Khuếch Tán Hỏa phá khiên 12U).",
         status: "ok",
         members: ["Neuvillette", "Furina", "Kaedehara Kazuha", "Xilonen"],
       },
@@ -1000,12 +1042,12 @@ const MODES = {
 
 const CHAR_BENCHMARKS = {
   // Core & Meta 7.3
-  Anastasya: { role: "Carry / Support Tinh Quang", group: "core", stats: [{ key: "Tấn Công", label: "ATK", target: 2000, unit: "" }, { key: "Tỷ Lệ Bạo Kích", label: "CR", target: 60, unit: "%" }, { key: "Sát Thương Bạo Kích", label: "CD", target: 190, unit: "%" }, { key: "Hiệu Quả Nạp Nguyên Tố", label: "ER", target: 135, unit: "%" }] },
+  Anastasya: { role: "Support / Carry Tinh Quang", group: "core", stats: [{ key: "Tấn Công", label: "ATK", target: 2100, unit: "" }, { key: "Hiệu Quả Nạp Nguyên Tố", label: "ER", target: 165, unit: "%" }, { key: "Sát Thương Bạo Kích", label: "CD", target: 160, unit: "%" }] },
   Xilonen: { role: "Buffer / Heal Nham", group: "core", stats: [{ key: "Phòng Ngự", label: "DEF", target: 2400, unit: "" }, { key: "Tỷ Lệ Bạo Kích", label: "CR", target: 45, unit: "%" }, { key: "Hiệu Quả Nạp Nguyên Tố", label: "ER", target: 170, unit: "%" }] },
   Neuvillette: { role: "Carry Thủy", group: "core", stats: [{ key: "Giới Hạn HP", label: "HP", target: 38000, unit: "" }, { key: "Tỷ Lệ Bạo Kích", label: "CR", target: 60, unit: "%" }, { key: "Sát Thương Bạo Kích", label: "CD", target: 240, unit: "%" }, { key: "Hiệu Quả Nạp Nguyên Tố", label: "ER", target: 120, unit: "%" }] },
   Furina: { role: "Buffer / Sub Thủy", group: "core", stats: [{ key: "Giới Hạn HP", label: "HP", target: 40000, unit: "" }, { key: "Tỷ Lệ Bạo Kích", label: "CR", target: 70, unit: "%" }, { key: "Sát Thương Bạo Kích", label: "CD", target: 160, unit: "%" }, { key: "Hiệu Quả Nạp Nguyên Tố", label: "ER", target: 170, unit: "%" }] },
   Mitya: { role: "Carry Tinh-Siêu Dẫn", group: "core", stats: [{ key: "Tinh Thông Nguyên Tố", label: "EM", target: 800, unit: "" }, { key: "Tỷ Lệ Bạo Kích", label: "CR", target: 70, unit: "%" }, { key: "Sát Thương Bạo Kích", label: "CD", target: 180, unit: "%" }, { key: "Hiệu Quả Nạp Nguyên Tố", label: "ER", target: 110, unit: "%" }] },
-  "Yae Miko": { role: "Sub Lôi (Ma Nữ)", group: "core", stats: [{ key: "Tấn Công", label: "ATK", target: 2200, unit: "" }, { key: "Tỷ Lệ Bạo Kích", label: "CR", target: 75, unit: "%" }, { key: "Sát Thương Bạo Kích", label: "CD", target: 200, unit: "%" }, { key: "Tinh Thông Nguyên Tố", label: "EM", target: 150, unit: "" }] },
+  "Yae Miko": { role: "Sub Lôi (Ma Nữ · 4pc Ảo Tưởng)", group: "core", stats: [{ key: "Tấn Công", label: "ATK", target: 2000, unit: "" }, { key: "Tỷ Lệ Bạo Kích", label: "CR", target: 75, unit: "%" }, { key: "Sát Thương Bạo Kích", label: "CD", target: 190, unit: "%" }, { key: "Hiệu Quả Nạp Nguyên Tố", label: "ER", target: 115, unit: "%" }] },
   Navia: { role: "Carry Nham", group: "core", stats: [{ key: "Tấn Công", label: "ATK", target: 2000, unit: "" }, { key: "Tỷ Lệ Bạo Kích", label: "CR", target: 75, unit: "%" }, { key: "Sát Thương Bạo Kích", label: "CD", target: 175, unit: "%" }, { key: "Hiệu Quả Nạp Nguyên Tố", label: "ER", target: 120, unit: "%" }] },
   "Raiden Shogun": { role: "Carry / Nạp Lôi", group: "core", stats: [{ key: "Tấn Công", label: "ATK", target: 1600, unit: "" }, { key: "Tỷ Lệ Bạo Kích", label: "CR", target: 70, unit: "%" }, { key: "Sát Thương Bạo Kích", label: "CD", target: 140, unit: "%" }, { key: "Hiệu Quả Nạp Nguyên Tố", label: "ER", target: 260, unit: "%" }] },
   Yelan: { role: "Sub Thủy", group: "core", stats: [{ key: "Giới Hạn HP", label: "HP", target: 32000, unit: "" }, { key: "Tỷ Lệ Bạo Kích", label: "CR", target: 70, unit: "%" }, { key: "Sát Thương Bạo Kích", label: "CD", target: 160, unit: "%" }, { key: "Hiệu Quả Nạp Nguyên Tố", label: "ER", target: 200, unit: "%" }] },
@@ -3367,7 +3409,7 @@ const TEAM_POWER_CFG = {
     maxCurCap: 98,
     checks: [
       ({ get, sets, statN }) => (sets(get("Neuvillette")).includes("4pc Thợ Săn") ? null : `Neuv 4pc Thợ Săn (${statN(get("Neuvillette"), "Tỷ Lệ Bạo Kích").toFixed(1)}% CR)`),
-      ({ get, tals, sets }) => {
+      ({ get, tals, sets, statN }) => {
         const f = get("Furina");
         if (!f) return null;
         const lv = f.level || 1;
@@ -3376,6 +3418,9 @@ const TEAM_POWER_CFG = {
         if (lv < 90) parts.push(`Lv.${lv}→90`);
         if (q < 10) parts.push(`Q${q}→10`);
         if (!sets(f).includes("4pc Đoàn Kịch")) parts.push("4pc Đoàn Kịch");
+        if (sets(f).includes("4pc Đoàn Kịch") && (statN(f, "Giới Hạn HP") < 36000 || statN(f, "Sát Thương Bạo Kích") < 135)) {
+          parts.push(`Ly HP% / thêm STBK (${Math.round(statN(f, "Sát Thương Bạo Kích"))}%→145%+)`);
+        }
         return parts.length ? `Furina ${parts.join(" · ")}` : null;
       },
       ({ get, tals, wLv, sets, statN }) => {
@@ -3396,7 +3441,7 @@ const TEAM_POWER_CFG = {
     setCheck: ["Furina", "Jean"],
     maxCurCap: 81,
     checks: [
-      ({ get, tals, sets }) => {
+      ({ get, tals, sets, statN }) => {
         const f = get("Furina");
         if (!f) return null;
         const lv = f.level || 1;
@@ -3405,6 +3450,9 @@ const TEAM_POWER_CFG = {
         if (lv < 90) parts.push(`Lv.${lv}→90`);
         if (q < 10) parts.push(`Q${q}→10`);
         if (!sets(f).includes("4pc Đoàn Kịch")) parts.push("4pc Đoàn Kịch");
+        if (sets(f).includes("4pc Đoàn Kịch") && (statN(f, "Giới Hạn HP") < 36000 || statN(f, "Sát Thương Bạo Kích") < 135)) {
+          parts.push(`Ly HP% / thêm STBK (${Math.round(statN(f, "Sát Thương Bạo Kích"))}%→145%+)`);
+        }
         return parts.length ? `Furina ${parts.join(" · ")}` : null;
       },
       ({ get, sets, wLv }) => {
@@ -3504,6 +3552,7 @@ const TEAM_POWER_CFG = {
     setCheck: [],
     maxCurCap: 62,
     checks: [
+      ({ get, wLv }) => (wLv(get("Yoimiya")) >= 90 ? null : "Lắp lại cung 4★/5★ (đang Cung 1★)"),
       ({ get, wLv }) => (wLv(get("Yelan")) >= 90 ? null : `Yelan Tây Phong ${wLv(get("Yelan"))}→90`),
       ({ get, statN }) => (statN(get("Yoimiya"), "Tinh Thông Nguyên Tố") >= 90 ? null : `Bổ sung EM (${Math.round(statN(get("Yoimiya"), "Tinh Thông Nguyên Tố"))}→100+)`),
     ],
@@ -3664,7 +3713,7 @@ const TEAM_POWER_CFG = {
     extraChips: ["Hoặc thay Ganyu bằng Rosaria C6"],
   },
   "Mitya + Anastasya · Tinh-Siêu Dẫn": {
-    weights: [0.38, 0.30, 0.22, 0.10],
+    weights: [0.50, 0.16, 0.24, 0.10],
     setCheck: ["Mitya", "Anastasya", "Yae Miko", "Diona"],
     maxCurCap: 100,
     checks: [
@@ -3676,7 +3725,7 @@ const TEAM_POWER_CFG = {
         if ((a.level || 1) < 90) todo.push(`Anastasya ${a.level}→90`);
         if (wLv(a) < 90) todo.push(`VK ${wLv(a)}→90`);
         if (tals(a)[1] < 9) todo.push(`E${tals(a)[1]}→9+`);
-        if (!TARGET_SET_CHECK.Anastasya(sets(a))) todo.push("4pc Epochal / Lửa Nung");
+        if (!/4pc\s+Trái Tim Lửa Nung/i.test(sets(a))) todo.push("4pc Lửa Nung (+50% Tinh Quang)");
         return todo.length ? todo.join(" · ") : null;
       },
       ({ get, sets }) => (/4pc\s+Ảo Tưởng/i.test(sets(get("Yae Miko"))) ? null : "Yae 4pc Ảo Tưởng"),
@@ -3689,18 +3738,56 @@ const TEAM_POWER_CFG = {
     setCheck: ["Anastasya", "Furina", "Xilonen"],
     maxCurCap: 94,
     checks: [
-      ({ get, wLv, tals, sets }) => {
+      ({ get, wLv, tals, sets, statN }) => {
         const a = get("Anastasya");
         if (!a) return null;
         const todo = [];
         if ((a.level || 1) < 90) todo.push(`Anastasya ${a.level}→90`);
         if (wLv(a) < 90) todo.push("Cánh Thiên Không 90");
         if (tals(a)[1] < 9) todo.push(`E${tals(a)[1]}→9+`);
+        if (statN(a, "Tỷ Lệ Bạo Kích") < 50) todo.push("Nón CR% (đứng sân)");
         if (!TARGET_SET_CHECK.Anastasya(sets(a))) todo.push("4pc Epochal Advent");
         return todo.length ? todo.join(" · ") : null;
       },
       ({ get, sets }) => (sets(get("Furina")).includes("4pc Đoàn Kịch") ? null : "Furina 4pc Đoàn Kịch"),
       ({ get, sets }) => (TARGET_SET_CHECK.Xilonen(sets(get("Xilonen"))) ? null : "Xilonen 4pc Dũng Sĩ (tùy chọn)"),
+    ],
+  },
+  "Tighnari + Yae · Lan Tràn": {
+    weights: [0.42, 0.30, 0.18, 0.10],
+    setCheck: [],
+    maxCurCap: 74,
+    checks: [
+      ({ get, wLv }) => (wLv(get("Tighnari")) >= 90 ? null : `Cung Tighnari ${wLv(get("Tighnari"))}→90`),
+      ({ get, statN }) => (statN(get("Tighnari"), "Tỷ Lệ Bạo Kích") >= 65 ? null : `Tighnari CR ${statN(get("Tighnari"), "Tỷ Lệ Bạo Kích").toFixed(0)}%→65%+`),
+      ({ get, sets }) => (/4pc\s+Ảo Tưởng/i.test(sets(get("Yae Miko"))) ? "Đổi Yae → 2+2 ATK (82/226) khi không Siêu Dẫn" : null),
+    ],
+  },
+  "Raiden + Yae · Dual Lôi": {
+    weights: [0.40, 0.32, 0.14, 0.14],
+    setCheck: [],
+    maxCurCap: 78,
+    checks: [
+      ({ get }) => (/Kiếm Gỗ/i.test(get("Bennett")?.weapon?.name || "") ? "Bennett Phong Ưng Kiếm 90" : null),
+      ({ get, sets }) => (/4pc\s+Ảo Tưởng/i.test(sets(get("Yae Miko"))) ? "Đổi Yae → 2+2 ATK khi không Siêu Dẫn" : null),
+    ],
+  },
+  "Anastasya + Yae · Tinh-Siêu Dẫn": {
+    weights: [0.38, 0.34, 0.12, 0.16],
+    setCheck: ["Anastasya", "Yae Miko", "Diona", "Xilonen"],
+    maxCurCap: 84,
+    checks: [
+      ({ get, tals, sets }) => {
+        const a = get("Anastasya");
+        if (!a) return null;
+        const todo = [];
+        if (tals(a)[1] < 9) todo.push(`Anastasya E${tals(a)[1]}→9+`);
+        if (!TARGET_SET_CHECK.Anastasya(sets(a))) todo.push("4pc Lửa Nung / Epochal");
+        return todo.length ? todo.join(" · ") : null;
+      },
+      ({ get, sets }) => (/4pc\s+Ảo Tưởng/i.test(sets(get("Yae Miko"))) ? null : "Yae 4pc Ảo Tưởng"),
+      ({ get, sets }) => (/4pc\s+Thiên Nham|4pc\s+Nghi Thức Tông Thất/i.test(sets(get("Diona"))) ? null : "Diona 4pc Thiên Nham"),
+      ({ get, sets }) => (TARGET_SET_CHECK.Xilonen(sets(get("Xilonen"))) ? null : "Xilonen 4pc Dũng Sĩ"),
     ],
   },
 };
