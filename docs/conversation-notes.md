@@ -1,10 +1,16 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **29/12/2026 (`23:21`)** & lịch sử roll mới nhất (**354** lượt trên file export `28/12`, Version **7.3**, **78 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **30/12/2026 (`11:10`)** & lịch sử roll mới nhất (**354** lượt trên file export `28/12`, Version **7.3**, **78 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–29/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–30/12/2026
+
+- **Cập nhật trưa `30/12 11:10` (`Yae Miko 4pc Ảo Tưởng [80.2/184.5 · 2,018 ATK!] · Mitya 611 EM [+77] · Furina F6 · Nod-Krai 59% [Tượng 7, Nguyệt Đồng 161] · +21 Rương · Thành tựu 1,275`):**
+  - **`Yae Miko` (`Lv.90 · 6/10/10 · Kagura R1`):** ✓ **Hoàn thiện `4pc Ảo Tưởng Vụn Vỡ Trong Bóng Tối` (`+1pc Ly Lôi Hồi Ức`)** — `2,018 ATK · 80.2% / 184.5% CRIT` *(cộng `+16% CR` bộ 4 = **`96.2%` CR thực**!)* · `47 EM · 119.4% ER`. Khắc phục triệt để lỗi CR tụt ngày `29/12` (`52.6% → 80.2%`)! Tối ưu phụ: cân nhắc `Ly ATK%` cho team `Mitya`.
+  - **`Mitya` (`Lv.90 · 10/8/8 · Trấn 90 · 4pc Ảo Tưởng`):** Đổi **`Nón CR% Ảo Tưởng` mới** (`+77 EM · +5.2% ER`) → **`611 EM`** *(từ `534`, **`+77 EM`**!)*, giữ nguyên `58.7% / 271.3% CRIT`, `1,288 ATK`, `120.1% ER`, `18,202 HP`. → **Team `Mitya + Anastasya + Yae Miko + Diona` đã đủ 4/4 bộ 4pc!**
+  - **`Furina`:** Hảo cảm **`5 → 6`**.
+  - **Thám hiểm & Tài khoản (`29/12 → 30/12`):** *Nod-Krai* **`57.0% → 59.0%`** (**Tượng `6 → 7`**, Nguyệt Đồng **`156 → 161`** `+5`, *Xưởng Krumkake Clink-Clank* `3 → 4`, *Đảo Lempo* **`58.7% → 70.6%`**); Thành tựu **`1,271 → 1,275`** (`+4`); Rương **`+21`** (`+5` Siêu Cấp / `+2` Hiếm / `+2` Kỳ Dị / `+5` Cao Cấp / `+7` Thường); Ngày hoạt động `1,347 → 1,348`. La Hoàn `126` (`31/36★`), Nhà Hát & Ảo Cảnh giữ nguyên.
 
 - **Cập nhật đêm `29/12 23:21` (`Furina 4pc Đoàn Kịch ✓ · Yae 4pc Đoàn Kịch [CR tụt 52.6%] · Layla C4 · Nod-Krai 57% [Nguyệt Đồng 156] · +74 Rương · Thành tựu 1,271`):**
   - **`Furina` (`Lv.90 · 4/10/10 · Răng Nanh R5`):** ✓ **Hoàn thiện `4pc Đoàn Kịch Hoàng Kim` (`+1pc Đoàn Hát` từ `Yanfei`)** (`33,740 HP · 182.2% ER · 72.8% / 122.3% CRIT · 46.6% Thủy`). Cộng nội tại `+16% CR` của `Răng Nanh R5` → **CR kỹ năng thực `88.8%`!** Tối ưu phụ về sau: thử `Ly HP%` (~40k HP) & tìm thêm dòng phụ STBK.

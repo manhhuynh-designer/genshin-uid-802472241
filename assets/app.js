@@ -1,4 +1,4 @@
-const DATA_URL = "./data/genshin_uid_802472241_data.json?v=51";
+const DATA_URL = "./data/genshin_uid_802472241_data.json?v=52";
 const STORAGE_KEY = "genshin_uid_802472241_done_v4";
 
 const SET_META = {
@@ -20,7 +20,7 @@ const SET_META = {
   epochal: { name: "4pc Epochal Advent", short: "4pc Epochal", where: "Shadow-Tarnished Scars (Novokitezhgrad, Snezhnaya)", icon: "https://enka.network/ui/UI_RelicIcon_15048_4.png" },
 };
 
-// Unified per-character action dossier (synced with crawl 29/12/2026 23:21 — 78 NV · Furina & Yae 4pc Đoàn Kịch · Nod-Krai 57% [Nguyệt Đồng 156, +74 Rương] · Layla C4 · Thành tựu 1,271)
+// Unified per-character action dossier (synced with crawl 30/12/2026 11:10 — 78 NV · Yae 4pc Ảo Tưởng [80.2/184.5!] · Mitya 611 EM · Nod-Krai 59% [Tượng 7, Nguyệt Đồng 161] · Thành tựu 1,275)
 const ACTIONS = [
   // Bucket 1: Do now in-game (0 Resin or quick swap / artifact mainstat fix)
   { id: "a_ning", bucket: "now", tag: "Nhà Hát", shortFix: "✓ Đã lấy lại Cát ATK% · Nâng Ly Nham +20 · Nón CR%", name: "Ningguang", swapFrom: null, swapNote: "✓ Đã trả Cát HP% cho Furina (2,501 ATK) · Quyển Thiên Không R2", fixTitle: "Nâng Ly Nham (+0 → +20) & đổi Nón → CR%", fixSub: "CR đang 14.7% / 169.7% CD", setKey: null },
@@ -28,7 +28,7 @@ const ACTIONS = [
   { id: "a_fischl", bucket: "now", tag: "0 Nhựa", shortFix: "Đổi Nón STBK → Nón CR%", name: "Fischl", swapFrom: null, swapNote: "✓ Đã gắn Tuyệt Huyền R5 (224 EM · +48% ST Oz)", fixTitle: "Đổi Nón STBK → Nón CR% (đang 31.8% CR)", fixSub: "Giữ 2 Lôi 2 ATK tạm rồi farm dần 4pc Đoàn Kịch ở Fontaine", setKey: "gt" },
   { id: "a_kuki", bucket: "now", tag: "0 Nhựa", shortFix: "Đổi 3 món EM · Kéo Lv.90 (900+ EM)", name: "Kuki Shinobu", swapFrom: null, swapNote: "✓ Đã gắn Thiết Phong Kích R3 (EM lên 483)", fixTitle: "Đổi Cát ATK / Ly HP / Nón CR → 3 món EM", fixSub: "Kéo từ 483 → ~900+ EM & nâng Lv.80 → 90 tối ưu Nở Rộ", setKey: "gd" },
   { id: "a_raiden", bucket: "now", tag: "Ổn định", shortFix: "✓ Đã chốt (nâng Phong Ưng Kiếm 90 cho Bennett)", name: "Raiden Shogun", swapFrom: null, swapNote: "✓ Đã đổi Nón CR% (69.9/132.4 · 258.9% ER) · Mới nổ 5★ Phong Ưng Kiếm @52 (674 Base ATK → Bennett C6!)", fixTitle: "Nâng Phong Ưng Kiếm Lv.90 → lắp cho Bennett C6 (+109 Base ATK so với Kiếm Gỗ)", fixSub: "Buff Nộ Bennett tăng mạnh cho National/Navia/Diluc (giữ ER 220%+ cho Bennett)", setKey: null },
-  { id: "a_yae", bucket: "now", tag: "Ma Nữ ✓", shortFix: "✓ 4pc Đoàn Kịch (52.6/232.7) · Đổi Nón CR% hoặc 4pc Ảo Tưởng", name: "Yae Miko", swapFrom: null, swapNote: "✓ Đã sang 4pc Đoàn Kịch (1,927 ATK · 52.6/232.7 · 21 EM · Ly Lôi +20 · Trấn Kagura R1) — lưu ý CR tụt 82.1%→52.6%", fixTitle: "Đổi Nón STBK → Nón CR% (~77.9/170.5) · Đi Mitya thì vẫn farm 4pc Ảo Tưởng", fixSub: "Bộ 4pc Đoàn Kịch hợp chơi Lôi/Tăng Cường; nếu đi Tinh-Siêu Dẫn cùng Mitya vẫn ưu tiên 4pc Ảo Tưởng", setKey: "dids" },
+  { id: "a_yae", bucket: "now", tag: "Ma Nữ ✓", shortFix: "✓ Đã chốt 4pc Ảo Tưởng (2,018 ATK · 80.2/184.5 · 119.4% ER)", name: "Yae Miko", swapFrom: null, swapNote: "✓ Đã hoàn thiện 4pc Ảo Tưởng Vụn Vỡ (2,018 ATK · 80.2/184.5 CRIT [+16% CR bộ 4 = 96.2%!] · 47 EM · 119.4% ER · Kagura R1)", fixTitle: "✓ Đã hoàn thiện trọn bộ 4pc Ảo Tưởng cho team Mitya!", fixSub: "Tối ưu phụ (không gấp): cân nhắc Ly ATK% & bù thêm EM / STBK từ dòng phụ", setKey: "dids" },
   { id: "a_keqing", bucket: "now", tag: "Ổn định", shortFix: "✓ Đã trả Bàn Nham (70.1/231.4)", name: "Keqing", swapFrom: null, swapNote: "✓ Đã lắp lại Bàn Nham Kết Lục Lv.90 R1 (1,800 ATK · 70.1/231.4) & đưa Bến Tàu → Nilou", fixTitle: "✓ Đã trả Bàn Nham Kết Lục R1 (70.1% CR / 231.4% CD)", fixSub: "Hoàn tất 0 Nhựa · Sẵn sàng đi Nhà Hát & Tăng Cường", setKey: null },
   { id: "a_nilou", bucket: "now", tag: "0 Nhựa", shortFix: "✓ Bến Tàu Lv.70 (56.7k HP) · Kéo 90 & 2+2 HP%", name: "Nilou", swapFrom: null, swapNote: "✓ Đã kéo Kiếm Bến Tàu lên Lv.70 (56.7k HP) & chuyển Kiếm Gỗ → Bennett", fixTitle: "Nâng Kiếm Bến Tàu 70 → 90 (41.3% HP) · Đổi 2+2 HP%", fixSub: "HP 56.7k · Kéo nốt kiếm lên 90 + đổi 2pc+2pc HP% để chạm 68k+ HP", setKey: "hp2" },
   { id: "a_yelan", bucket: "now", tag: "Ổn định", shortFix: "✓ Đã chốt Tây Phong Lv.90 R5 (202% ER)", name: "Yelan", swapFrom: null, swapNote: "✓ Đã nâng Cung Tây Phong Lv.90 R5 (202.0% ER · 68.9/152.6)", fixTitle: "✓ Đã hoàn thiện Yelan (Tây Phong Lv.90 R5 · 202% ER)", fixSub: "Đã đạt trọn ngưỡng ER + Crit · Sẵn sàng mọi đội hình", setKey: null },
@@ -37,7 +37,7 @@ const ACTIONS = [
   { id: "a_ganyu", bucket: "now", tag: "Quickswap", shortFix: "✓ Lạc Hà 161% ER · Hoàn thiện 4pc Dấu Ấn", name: "Ganyu", swapFrom: null, swapNote: "✓ Đã đổi Lạc Hà Lv.90 R5 + 2pc Dấu Ấn (161.0% ER · 59.4/162.2 · 1,847 ATK)", fixTitle: "Thay 3pc Đoàn Hát còn lại (Cát/Ly/Nón) → đủ 4pc Dấu Ấn / Tông Thất", fixSub: "✓ Đã đạt 161.0% ER · Rất hợp cả Ayaka Đóng Băng lẫn đội 2 Băng Mitya + Yae + Diona C6 Ma Nữ", setKey: "esf" },
   { id: "a_diona", bucket: "now", tag: "Ma Nữ ✓", shortFix: "✓ Đã đủ 4pc Thiên Nham (205.6% ER · 22.9k HP)", name: "Diona", swapFrom: null, swapNote: "✓ Đã Ma Nữ (+3 Trảo Băng · +40% ST Tinh-Siêu Dẫn · +200 EM) & đủ 4pc Thiên Nham Vững Chắc (Cung Tế Lễ R3 · 22.9k HP · 205.6% ER)", fixTitle: "✓ Đã hoàn thiện 4pc Thiên Nham (bật +20% ATK toàn đội)", fixSub: "Lưu ý Layla hiện tạm còn 3pc Thiên Nham — bổ sung 1 mảnh khi cần khiên cơ động", setKey: "totm" },
 
-  // Bucket 2: Farm in unlocked regions (Nod-Krai 57%, Snezhnaya 65%, Fontaine [Biển Kỷ Nguyên Cũ 32.5%], Natlan 25%)
+  // Bucket 2: Farm in unlocked regions (Nod-Krai 59%, Snezhnaya 65%, Fontaine [Biển Kỷ Nguyên Cũ 32.5%], Natlan 25%)
   { id: "a_anastasya", bucket: "farm", tag: "7.3 · Sp Mitya", shortFix: "✓ Lv.90 · 2/8/8 · Elegy 90 · 4pc Tông Thất (182.3% ER) · Đích 4pc Lửa Nung", name: "Anastasya", swapFrom: null, swapNote: "✓ Đã Lv.90 (2/8/8 · Tiếng Thở Dài Vô Tận Lv.90 R1 · 4pc Nghi Thức Tông Thất Cổ · 2,420 ATK · 21.3/173.1 · 182.3% ER · 104 EM)", fixTitle: "✓ Rất mượt với 4pc Tông Thất (2/8/8 · 182% ER) · Đích dài hạn: 4pc Trái Tim Lửa Nung", fixSub: "Elegy + 4pc Tông Thất đã buff mạnh ATK/EM cho Mitya · Đổi 4pc Lửa Nung (+50% Tinh Quang) khi farm đủ bộ", setKey: "furnace" },
   { id: "a_xilonen", bucket: "farm", tag: "Natlan ✓", shortFix: "✓ Lv.90 · 2/10/9 (Q→9!) · 4pc Dũng Sĩ (2,816 DEF · 52.4% CR ✓ · 207.9% ER)", name: "Xilonen", swapFrom: null, swapNote: "✓ Đã nâng Q 8→9 (Lv.90 · 2/10/9 · Tây Phong 90 R5 · 4pc Dũng Sĩ Thành Tro · 2,816 DEF · 52.4/90.4 · 207.9% ER)", fixTitle: "✓ Đã hoàn thiện trọn bộ 4pc Dũng Sĩ + 2/10/9 + 52.4% CR + 207.9% ER!", fixSub: "✓ Đã vượt mọi ngưỡng DEF/CR/ER — dồn nhựa sang Mitya/Yae/Anastasya", setKey: "cc" },
   { id: "a_furina", bucket: "farm", tag: "Fontaine ✓", shortFix: "✓ Double Crown 4/10/10 · 4pc Đoàn Kịch (33.7k HP · 182% ER · 72.8/122.3)", name: "Furina", swapFrom: null, swapNote: "✓ Đã đủ 4pc Đoàn Kịch Hoàng Kim (Lv.90 · 4/10/10 · Răng Nanh R5 · 33,740 HP · 182.2% ER · 72.8/122.3 · 46.6% Thủy — +16% CR kỹ năng = 88.8%!)", fixTitle: "✓ Hoàn thiện 4pc Đoàn Kịch! Tối ưu phụ: Ly HP% (lên ~40k HP) & thêm STBK", fixSub: "Đã đủ 4pc + 182.2% ER + 88.8% CR kỹ năng thực · Lưu ý Hoa Đoàn Hát vừa lấy từ Yanfei", setKey: "gt" },
@@ -48,7 +48,7 @@ const ACTIONS = [
   { id: "a_navia", bucket: "farm", tag: "Tối ưu", shortFix: "✓ 6/10/10 · 61.0/220.5 (đổi Nón CD) · Tráp 4pc Tiếng Đêm", name: "Navia", swapFrom: null, swapNote: "Đổi sang Nón STBK 62.2% (61.0% CR / 220.5% CD · 2,001 ATK · 114.2% ER · 6/10/10 — đang mượn Nón của Faruzan)", fixTitle: "Đẩy lại CR ~70%+ (hoặc giữ Nón CR%) · Ép Tráp 4pc Tiếng Đêm", fixSub: "CD vọt lên 220.5% (2,001 ATK) nhưng CR hạ xuống 61.0% & Faruzan bị trống Nón — ép Tráp 4pc Tiếng Đêm", setKey: "nw" },
 
   // Bucket 3: Snezhnaya unlocked (65%, 175 Iceculus)
-  { id: "a_mitya", bucket: "later", tag: "Snezhnaya ✓", shortFix: "✓ Đã đủ 4pc Ảo Tưởng (10/8/8 · 58.7/271.3 · 534 EM)", name: "Mitya", swapFrom: null, swapNote: "✓ Đã đủ 4pc Ảo Tưởng Vụn Vỡ (10/8/8 · Trấn Lv.90 · 534 EM · 58.7/271.3 · 121.4% ER)", fixTitle: "✓ Đã chốt bộ 4pc Ảo Tưởng! Tối ưu dần CR% & EM + Q 8→9", fixSub: "Bù nhẹ CR (58.7% → ~65–70%) & EM (534 → 650+) từ dòng phụ nếu farm thêm cho Yae", setKey: "dids" },
+  { id: "a_mitya", bucket: "later", tag: "Snezhnaya ✓", shortFix: "✓ Đã đủ 4pc Ảo Tưởng (10/8/8 · 58.7/271.3 · 611 EM)", name: "Mitya", swapFrom: null, swapNote: "✓ Đã đủ 4pc Ảo Tưởng Vụn Vỡ (10/8/8 · Trấn Lv.90 · 611 EM [+77!] · 58.7/271.3 · 120.1% ER)", fixTitle: "✓ Đã chốt bộ 4pc Ảo Tưởng! Tối ưu dần CR% & EM + Q 8→9", fixSub: "EM đã tăng 534 → 611 (Nón CR mới +77 EM) · Tối ưu nhẹ CR (58.7% → ~65–70%) & EM (→ 650+)", setKey: "dids" },
   { id: "a_valeriy", bucket: "later", tag: "Snezhnaya", shortFix: "✓ Lv.20 · Đeo Isshin 80 · Sau Mitya", name: "Valeriy", swapFrom: null, swapNote: "✓ Đã lên Lv.20 C3 (+100 EM từ C2) · Đã gắn Isshin Lv.80 R1 (693 ATK)", fixTitle: "Build gọn Lv.70/80 (sau Mitya 90) · E6–8 · Full ATK%", fixSub: "C3 đã mở C2 +100 EM & khiên giữ nhịp Mitya; trần thật nằm ở C6 nên ưu tiên Mitya & Yae trước", setKey: "furnace" },
   { id: "a_alyosha", bucket: "later", tag: "Snezhnaya", shortFix: "✓ Đeo Mũi Nhọn 70 · Kéo Lv / Xương Sống", name: "Alyosha", swapFrom: null, swapNote: "✓ Đã gắn Mũi Nhọn Của Gió Lv.70 R5 (550 ATK) · Hoặc lấy Xương Sống 5★ Lv.90 đang rảnh", fixTitle: "Kéo Lv.1 → 80 · Nâng E > Q · Dùng Mũi Nhọn R5 hoặc Xương Sống 90", fixSub: "Healer + Buff ATK team Tinh-Siêu Dẫn · Cân nhắc chuyển Xương Sống 5★ (Yaoyao vừa trả)", setKey: "no" },
 ];
@@ -109,11 +109,11 @@ const CHAR_GUIDES = {
   },
   "Yae Miko": {
     mainStats: "Cát ATK% · Ly ATK% (Tinh-Siêu Dẫn) hoặc ST Lôi (Tăng Cường/Hyper) · Nón CR%",
-    targets: "✓ Đã mở Ma Nữ & lên 4pc Đoàn Kịch (1,927 ATK · 52.6/232.7 · 21 EM) · Mục tiêu: Đổi Nón CR% hoặc 4pc Ảo Tưởng (đi Mitya)",
+    targets: "✓ Đã mở Ma Nữ & CHỐT 4pc Ảo Tưởng Vụn Vỡ (2,018 ATK · 80.2/184.5 · 119.4% ER · +16% CR = 96.2%!)",
     steps: [
       "✓ Đã hoàn thành quest Chỉ Dụ Của Ma Nữ (Edict of Cleansing): trụ Sesshou Sakura 14s → 24s, Q không phá trụ, kích Siêu Dẫn/Tinh-Siêu Dẫn cộng +80% ATK (CD 2.5s) và trong Polestar Field nổ thêm +200% ATK Sát Thương Tinh-Siêu Dẫn (CRIT được).",
-      "Mới 29/12: chuyển sang 4pc Đoàn Kịch Hoàng Kim (1,927 ATK · 52.6/232.7 · 21 EM) — lưu ý CR tụt mạnh (82.1% → 52.6%)! Đổi Nón STBK → Nón CR% để cân tỷ lệ ~77.9/170.5.",
-      "Đi đội Tinh-Siêu Dẫn với Mitya: farm chung 4pc Ảo Tưởng Vụn Vỡ (Thorny Crown — Mondstadt, +ATK%, +ST Tinh-Siêu Dẫn, +16% CR) & cân nhắc Ly ATK% (vì ST Tinh-Siêu Dẫn không ăn %ST Lôi hay 4pc Đoàn Kịch).",
+      "✓ Mới 30/12: hoàn thiện trọn bộ 4pc Ảo Tưởng Vụn Vỡ Trong Bóng Tối (+1pc Ly Lôi Hồi Ức): 2,018 ATK · 80.2/184.5 CRIT (+16% CR bộ 4 = 96.2% CR thực!) · 47 EM · 119.4% ER — khắc phục hoàn toàn lỗi CR tụt ngày 29/12!",
+      "Tối ưu phụ (khi rảnh): cân nhắc đổi Ly Lôi → Ly ATK% (vì ST Tinh-Siêu Dẫn không ăn %ST Lôi) & tìm thêm dòng phụ EM / STBK.",
       "Cung Mệnh sau nâng cấp (nếu roll thêm): C1 +50% DMG Lôi/Tinh-Siêu Dẫn toàn đội 10s; C2 +60/90/120/200 EM; C4 hồi 8 Năng lượng/5s & +100% Burst DMG; C6 +200% CRIT DMG Tinh-Siêu Dẫn.",
     ],
   },
@@ -916,16 +916,16 @@ const MODES = {
       },
       {
         title: "Mitya + Anastasya · Tinh-Siêu Dẫn",
-        sub: "✓ Mitya 4pc Ảo Tưởng (58.7/271.3) · Anastasya 2/8/8 4pc Tông Thất · Diona 4pc Thiên Nham ✓",
-        note: "✓ Bộ ba hỗ trợ & DPS đã hoàn thiện bộ 4pc: Mitya 10/8/8 (4pc Ảo Tưởng · 58.7/271.3 · 534 EM) + Anastasya 2/8/8 (4pc Tông Thất + Elegy 90) + Diona 4pc Thiên Nham! Vừa gánh Tầng 11 đạt 9/9★ (La Hoàn 31/36★)",
+        sub: "✓ Mitya 4pc Ảo Tưởng (611 EM · 58.7/271.3) · ✓ Yae 4pc Ảo Tưởng (80.2/184.5) · Anastasya 4pc Tông Thất · Diona 4pc Thiên Nham",
+        note: "✓ Cả 4 thành viên đã đủ bộ 4pc! Mitya 10/8/8 (611 EM · 58.7/271.3) + Yae 6/10/10 (4pc Ảo Tưởng · 96.2% CR thực!) + Anastasya 2/8/8 (4pc Tông Thất + Elegy 90) + Diona 4pc Thiên Nham — còn nâng Anastasya sang 4pc Lửa Nung",
         status: "ok",
         members: ["Mitya", "Anastasya", "Yae Miko", "Diona"],
         power: {
-          cur: 87, proj: 100, curTier: "S", projTier: "S+",
-          role: "Meta 7.3 · Băng Thần", tags: ["st", "aoe", "upgrade"], badge: "✓ Mitya 4pc Ảo Tưởng",
-          short: "Mitya+Anastasya", labelPos: "right", cost: "4pc Lửa Nung + Yae 4pc",
-          chips: ["Anastasya 4pc Lửa Nung (+50% Tinh Quang)", "Yae 4pc Ảo Tưởng"],
-          upgrade: "✓ Mitya đã đủ 4pc Ảo Tưởng (58.7/271.3) · ✓ Anastasya 4pc Tông Thất · ✓ Diona 4pc Thiên Nham — còn nâng Yae 4pc Ảo Tưởng & Anas 4pc Lửa Nung",
+          cur: 91, proj: 100, curTier: "S", projTier: "S+",
+          role: "Meta 7.3 · Băng Thần", tags: ["st", "aoe", "upgrade"], badge: "✓ 4/4 đủ bộ 4pc!",
+          short: "Mitya+Anastasya", labelPos: "right", cost: "4pc Lửa Nung (Anas)",
+          chips: ["Anastasya 4pc Lửa Nung (+50% Tinh Quang)", "Mitya tối ưu nhẹ CR/EM"],
+          upgrade: "✓ Cả 4/4 đã đủ bộ 4pc! (Mitya 611 EM + Yae 4pc Ảo Tưởng ✓) — còn nâng Anastasya sang 4pc Lửa Nung",
         },
       },
       {
@@ -991,8 +991,8 @@ const MODES = {
   meta: {
     label: "Meta 7.3",
     items: [
-      { title: "Build Ngay (7.3 · Ưu tiên #1)", sub: "✓ Mitya & Furina xong bộ 4pc · Yae 4pc Đoàn Kịch (CR 52.6%!) · Anastasya 2/8/8", note: "✓ Furina đã chốt 4pc Đoàn Kịch (33.7k HP · 182% ER · 88.8% CR E!), ✓ Mitya 4pc Ảo Tưởng, ✓ Xilonen 2/10/9, ✓ Diona 4pc Thiên Nham! Cần chỉnh CR cho Yae (82→52.6%), nâng Phong Ưng Kiếm 90 cho Bennett & farm 4pc Lửa Nung cho Anastasya", status: "ok", members: ["Furina", "Mitya", "Anastasya", "Yae Miko"] },
-      { title: "Nod-Krai 57% · Natlan 25% · Biển 32.5% · Snezhnaya 65%", sub: "Thành tựu 1,271 (+6) · +74 Rương · Nguyệt Đồng 156 (+22) · Waypoints 714", note: "✓ Cập nhật 29/12: Nod-Krai vọt 45→57% (Đỉnh Tro Phủ 4.7→50%, Đồng Bằng Đuổi Sóng 44.3→71%, Trạm Gác 57.7→84.2% · Pháo Đài Tây Phong 0→4, Doanh Trại Vách Đá 0→3, Khu Vườn Ma Nữ 3→4), Bí cảnh 72 (+1), Layla C3→C4, Anastasya Hảo cảm 3→4 · Yanfei mất 4pc Đoàn Hát (Hoa sang Furina)", status: "ok", members: ["Mitya", "Anastasya", "Layla", "Xilonen"] },
+      { title: "Build Ngay (7.3 · Ưu tiên #1)", sub: "✓ Team Mitya 4/4 đủ bộ 4pc! · ✓ Furina 4pc Đoàn Kịch · Anastasya 2/8/8", note: "✓ Yae Miko chốt 4pc Ảo Tưởng (80.2/184.5 · 2,018 ATK), ✓ Mitya 611 EM (+77!), ✓ Furina 4pc Đoàn Kịch, ✓ Xilonen 2/10/9, ✓ Diona 4pc Thiên Nham! Giờ tập trung 4pc Lửa Nung cho Anastasya & nâng Phong Ưng Kiếm 90 cho Bennett C6", status: "ok", members: ["Yae Miko", "Mitya", "Furina", "Anastasya"] },
+      { title: "Nod-Krai 59% · Natlan 25% · Biển 32.5% · Snezhnaya 65%", sub: "Thành tựu 1,275 (+4) · +21 Rương · Nguyệt Đồng 161 (+5) · Tượng 7 ✓", note: "✓ Cập nhật 30/12: Nod-Krai 57→59% (Tượng 6→7, Đảo Lempo 58.7→70.6%, Xưởng Krumkake 3→4, +5 Siêu Cấp / +21 rương), Furina Hảo cảm 5→6 · La Hoàn 126 giữ 31/36★ (T11 9/9★)", status: "ok", members: ["Mitya", "Anastasya", "Furina", "Xilonen"] },
       { title: "Mục Tiêu Roll Tiếp (78 NV · 354 roll)", sub: "302: 2/80 (+1/1 Định Quỹ · Phong Ưng Kiếm @52) · 301: 1/90 · 200: 35/90", note: "354 roll (28/12 · +43 so với 19/12: nổ 5★ Phong Ưng Kiếm @52 → nâng Lv.90 cho Bennett C6! · 4★: Mảnh Chương x2, Thương Tây Phong, Lan Yan, Gorou, Kiếm Tế Lễ) · Lưu ý Định Quỹ banner 302 hết hạn khi đổi banner", status: "ok", members: ["Bennett", "Anastasya", "Odette", "Columbina"] },
     ],
   },
