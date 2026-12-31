@@ -1,4 +1,4 @@
-const DATA_URL = "./data/genshin_uid_802472241_data.json?v=52";
+const DATA_URL = "./data/genshin_uid_802472241_data.json?v=53";
 const STORAGE_KEY = "genshin_uid_802472241_done_v4";
 
 const SET_META = {
@@ -20,7 +20,7 @@ const SET_META = {
   epochal: { name: "4pc Epochal Advent", short: "4pc Epochal", where: "Shadow-Tarnished Scars (Novokitezhgrad, Snezhnaya)", icon: "https://enka.network/ui/UI_RelicIcon_15048_4.png" },
 };
 
-// Unified per-character action dossier (synced with crawl 30/12/2026 11:10 — 78 NV · Yae 4pc Ảo Tưởng [80.2/184.5!] · Mitya 611 EM · Nod-Krai 59% [Tượng 7, Nguyệt Đồng 161] · Thành tựu 1,275)
+// Unified per-character action dossier (synced with crawl 31/12/2026 11:17 — 78 NV · La Hoàn 126: 12-3 [33/36★!] · Furina 36.5k HP [55.3/195.4] · Nod-Krai 62% [Đảo Hiisi 100%, Nguyệt Đồng 172] · +41 Rương · Thành tựu 1,279)
 const ACTIONS = [
   // Bucket 1: Do now in-game (0 Resin or quick swap / artifact mainstat fix)
   { id: "a_ning", bucket: "now", tag: "Nhà Hát", shortFix: "✓ Đã lấy lại Cát ATK% · Nâng Ly Nham +20 · Nón CR%", name: "Ningguang", swapFrom: null, swapNote: "✓ Đã trả Cát HP% cho Furina (2,501 ATK) · Quyển Thiên Không R2", fixTitle: "Nâng Ly Nham (+0 → +20) & đổi Nón → CR%", fixSub: "CR đang 14.7% / 169.7% CD", setKey: null },
@@ -37,10 +37,10 @@ const ACTIONS = [
   { id: "a_ganyu", bucket: "now", tag: "Quickswap", shortFix: "✓ Lạc Hà 161% ER · Hoàn thiện 4pc Dấu Ấn", name: "Ganyu", swapFrom: null, swapNote: "✓ Đã đổi Lạc Hà Lv.90 R5 + 2pc Dấu Ấn (161.0% ER · 59.4/162.2 · 1,847 ATK)", fixTitle: "Thay 3pc Đoàn Hát còn lại (Cát/Ly/Nón) → đủ 4pc Dấu Ấn / Tông Thất", fixSub: "✓ Đã đạt 161.0% ER · Rất hợp cả Ayaka Đóng Băng lẫn đội 2 Băng Mitya + Yae + Diona C6 Ma Nữ", setKey: "esf" },
   { id: "a_diona", bucket: "now", tag: "Ma Nữ ✓", shortFix: "✓ Đã đủ 4pc Thiên Nham (205.6% ER · 22.9k HP)", name: "Diona", swapFrom: null, swapNote: "✓ Đã Ma Nữ (+3 Trảo Băng · +40% ST Tinh-Siêu Dẫn · +200 EM) & đủ 4pc Thiên Nham Vững Chắc (Cung Tế Lễ R3 · 22.9k HP · 205.6% ER)", fixTitle: "✓ Đã hoàn thiện 4pc Thiên Nham (bật +20% ATK toàn đội)", fixSub: "Lưu ý Layla hiện tạm còn 3pc Thiên Nham — bổ sung 1 mảnh khi cần khiên cơ động", setKey: "totm" },
 
-  // Bucket 2: Farm in unlocked regions (Nod-Krai 59%, Snezhnaya 65%, Fontaine [Biển Kỷ Nguyên Cũ 32.5%], Natlan 25%)
+  // Bucket 2: Farm in unlocked regions (Nod-Krai 62%, Snezhnaya 65%, Fontaine [Biển Kỷ Nguyên Cũ 32.5%], Natlan 25%)
   { id: "a_anastasya", bucket: "farm", tag: "7.3 · Sp Mitya", shortFix: "✓ Lv.90 · 2/8/8 · Elegy 90 · 4pc Tông Thất (182.3% ER) · Đích 4pc Lửa Nung", name: "Anastasya", swapFrom: null, swapNote: "✓ Đã Lv.90 (2/8/8 · Tiếng Thở Dài Vô Tận Lv.90 R1 · 4pc Nghi Thức Tông Thất Cổ · 2,420 ATK · 21.3/173.1 · 182.3% ER · 104 EM)", fixTitle: "✓ Rất mượt với 4pc Tông Thất (2/8/8 · 182% ER) · Đích dài hạn: 4pc Trái Tim Lửa Nung", fixSub: "Elegy + 4pc Tông Thất đã buff mạnh ATK/EM cho Mitya · Đổi 4pc Lửa Nung (+50% Tinh Quang) khi farm đủ bộ", setKey: "furnace" },
   { id: "a_xilonen", bucket: "farm", tag: "Natlan ✓", shortFix: "✓ Lv.90 · 2/10/9 (Q→9!) · 4pc Dũng Sĩ (2,816 DEF · 52.4% CR ✓ · 207.9% ER)", name: "Xilonen", swapFrom: null, swapNote: "✓ Đã nâng Q 8→9 (Lv.90 · 2/10/9 · Tây Phong 90 R5 · 4pc Dũng Sĩ Thành Tro · 2,816 DEF · 52.4/90.4 · 207.9% ER)", fixTitle: "✓ Đã hoàn thiện trọn bộ 4pc Dũng Sĩ + 2/10/9 + 52.4% CR + 207.9% ER!", fixSub: "✓ Đã vượt mọi ngưỡng DEF/CR/ER — dồn nhựa sang Mitya/Yae/Anastasya", setKey: "cc" },
-  { id: "a_furina", bucket: "farm", tag: "Fontaine ✓", shortFix: "✓ Double Crown 4/10/10 · 4pc Đoàn Kịch (33.7k HP · 182% ER · 72.8/122.3)", name: "Furina", swapFrom: null, swapNote: "✓ Đã đủ 4pc Đoàn Kịch Hoàng Kim (Lv.90 · 4/10/10 · Răng Nanh R5 · 33,740 HP · 182.2% ER · 72.8/122.3 · 46.6% Thủy — +16% CR kỹ năng = 88.8%!)", fixTitle: "✓ Hoàn thiện 4pc Đoàn Kịch! Tối ưu phụ: Ly HP% (lên ~40k HP) & thêm STBK", fixSub: "Đã đủ 4pc + 182.2% ER + 88.8% CR kỹ năng thực · Lưu ý Hoa Đoàn Hát vừa lấy từ Yanfei", setKey: "gt" },
+  { id: "a_furina", bucket: "farm", tag: "Fontaine ✓", shortFix: "✓ 4pc Đoàn Kịch + Ly HP% (36.5k HP · 55.3/195.4 · 161.5% ER)", name: "Furina", swapFrom: null, swapNote: "✓ Đã sang Hoa GT (7.4/19.4) + Ly HP% Dấu Ấn (36,495 HP · 161.5% ER · 55.3/195.4 · Nón STBK 62.2% — +16% CR kỹ năng = 71.3%)", fixTitle: "Tối ưu nhẹ: đổi Nón STBK → Nón CR% (71.3% → ~95% CR kỹ năng) & bù ~10% ER", fixSub: "✓ Đã kéo được 36.5k HP (2 Thủy >40k HP max A4!) & đã trả Hoa Đoàn Hát cho Yanfei nếu cần", setKey: "gt" },
   { id: "a_neuv", bucket: "farm", tag: "Fontaine", shortFix: "✓ Đã chốt 4pc Thợ Săn (35.4k HP · 62.9/224.8)", name: "Neuvillette", swapFrom: null, swapNote: "✓ Đã sang 4pc Thợ Săn + Ly ST Thủy (35,458 HP · 62.9/224.8 = 98.9% CR thực · 116.8% ER · 68 EM)", fixTitle: "✓ Đã chốt 4pc Thợ Săn Marechaussee + Ly ST Thủy (98.9% CR thực)", fixSub: "35.4k HP · 62.9% CR (+36% Thợ Săn = 98.9% CR) / 224.8% CD · Chốt rất đẹp, chuyển nhựa sang Xilonen & Furina", setKey: "mh" },
   { id: "a_chiori", bucket: "farm", tag: "Inazuma", shortFix: "✓ 4/8/6 (E→8) · Ly Nham +20 · Nâng E 8→9", name: "Chiori", swapFrom: null, swapNote: "✓ Đã nâng E lên 8 (4/8/6) · Ly ST Nham +20 (46.6%) · Cát DEF% chuẩn (2,163 DEF · 60.2/71.0)", fixTitle: "Nâng tiếp E 8 → 9 (tùy chọn) · Thêm substat STBK (71% → 120%+)", fixSub: "✓ Đã đạt mốc E8 rất ổn · Còn tìm mảnh Đoàn Kịch nhiều STBK", setKey: "gt" },
   { id: "a_jean", bucket: "farm", tag: "Tráp TDV", shortFix: "Nâng Ống Đồng 90 · Ly ATK +20 · VV", name: "Jean", swapFrom: null, swapNote: "✓ Đã nhận Ống Đồng Lv.50 R2 (189.3% ER) · Tây Phong R5 Lv.70 ở Layla", fixTitle: "Nâng Ống Đồng 50 → 90 · Ly ATK +20 · Ép 4pc Bóng Hình", fixSub: "Hoàn thiện bộ 4pc VV trừ 40% kháng & lên Ống Đồng đủ Nạp >200%", setKey: "vv" },
@@ -127,11 +127,11 @@ const CHAR_GUIDES = {
   },
   Furina: {
     mainStats: "Cát HP% (hoặc ER% khi đi 1 Thủy) · Ly HP% · Nón STBK/CR%",
-    targets: "✓ Đã Lv.90 · 4/10/10 · Răng Nanh R5 · 4pc Đoàn Kịch ✓ (33,740 HP · 182.2% ER · 72.8/122.3 · 46.6% Thủy)",
+    targets: "✓ Đã Lv.90 · 4/10/10 · Răng Nanh R5 · 4pc Đoàn Kịch + Ly HP% (36,495 HP · 161.5% ER · 55.3/195.4)",
     steps: [
-      "✓ Đã hoàn thiện 4pc Đoàn Kịch Hoàng Kim (29/12): 33,740 HP · 182.2% ER · 72.8/122.3 CRIT · Ly ST Thủy +20 (cộng nội tại +16% CR của Răng Nanh R5 = 88.8% CR kỹ năng!).",
-      "Tối ưu phụ (không gấp): thử Ly HP% (hướng tới mốc 40k HP cho thiên phú) & tìm dần dòng phụ STBK (122.3% → ~150%+). Lưu ý Hoa Đoàn Hát vừa mượn từ Yanfei.",
-      "Nhựa ưu tiên hiện tại: 4pc Lửa Nung (Anastasya), 4pc Ảo Tưởng (Mitya tối ưu CR/EM + Yae) & nâng Phong Ưng Kiếm Lv.90 cho Bennett C6.",
+      "✓ Đã hoàn thiện 4pc Đoàn Kịch Hoàng Kim + Hoa GT (7.4/19.4) + Ly HP% Dấu Ấn (36,495 HP — đi 2 Thủy vượt 40k HP max nội tại A4 28%!).",
+      "Lưu ý 31/12: Nón STBK 62.2% đưa CRIT lên 55.3/195.4 (CR kỹ năng thực 71.3%) nhưng ER hạ xuống 161.5% — nên đổi lại Nón CR% (có ER) nếu đi 1 Thủy hoặc muốn ổn định hơn.",
+      "Nhựa ưu tiên hiện tại: 4pc Lửa Nung (Anastasya), nâng Phong Ưng Kiếm Lv.90 cho Bennett C6 & giữ 3 Lông sửa TDV chờ mảnh 4 dòng gốc xịn.",
     ],
   },
   Anastasya: {
@@ -990,16 +990,16 @@ const MODES = {
     label: "La Hoàn",
     items: [
       {
-        title: "12 Nửa 1 · Mitya + Anastasya (59s 12-1 · 83s 12-2 — Đạt chuẩn 3★)",
-        sub: "✓ Cả 4/4 đủ bộ 4pc! · Nửa Mitya đã thừa tốc độ (dư ~8p37s+)",
-        note: "Log La Hoàn 126: Nửa 1 dọn 12-1 trong 59s & 12-2 trong 83s! Hiện cả 4/4 đã mạnh hơn nữa: Mitya 611 EM 4pc Ảo Tưởng + Yae 4pc Ảo Tưởng (96.2% CR thực!) + Anastasya 2/8/8 4pc Tông Thất + Diona C6 4pc Thiên Nham.",
+        title: "12 Nửa 1 · Mitya + Anastasya (60s 12-1 · Giữ Yae đừng đổi Furina!)",
+        sub: "✓ 31/12 mở 12-3 (33/36★!) · Đổi Furina vào 12-2/12-3 làm chậm cả 2 nửa",
+        note: "Log 31/12: 12-1 đi đúng đội Mitya + Anastasya + Yae + Diona dọn 60s; 12-2 (103s) & 12-3 (119s) bị chậm do tách Yae sang Neuv & Furina sang Mitya (mất Tinh-Siêu Dẫn!). Chốt lại 2 khung chuẩn: H1 Mitya + Anas + Yae + Diona, H2 Neuv + Furina + Xilonen + Kazuha.",
         status: "ok",
         members: ["Mitya", "Anastasya", "Yae Miko", "Diona"],
       },
       {
-        title: "12 Nửa 2 · Neuv + Furina + Kazuha + Xilonen (Đội bù damage chính)",
-        sub: "✓ Giữ Kazuha 1,011 EM · ✓ Furina 4pc Đoàn Kịch · ✓ Xilonen 2/10/9",
-        note: "Chỗ hụt 2★ nằm ở Nửa 2 (Raiden + Kazuha thiếu Thủy Bốc Hơi): bộ tứ Neuv 98.9% CR + Furina 4/10/10 4pc Đoàn Kịch (182% ER) + Kazuha (Lời Thề Tự Do) + Xilonen 2/10/9 (52.4% CR ✓) sẵn sàng gánh 12-1/12-3. Riêng 12-2 Sói Băng thử Neuv + Furina + Kazuha + Bennett (Khuếch Tán Hỏa phá khiên 12U).",
+        title: "12 Nửa 2 · Neuv + Furina + Kazuha + Xilonen (Đội gánh 3★ Tầng 12)",
+        sub: "✓ Furina 36.5k HP 4pc Đoàn Kịch · ✓ Xilonen 2/10/9 · Kazuha 1,011 EM",
+        note: "Đội hình chạy 12-1 ngày 31/12 (2/3★). Giữ nguyên Furina cạnh Neuv để bật trọn Fanfare + Hưởng 2 Thủy (40k+ HP cho Furina max A4!) thay vì tráo sang Yae.",
         status: "ok",
         members: ["Neuvillette", "Furina", "Kaedehara Kazuha", "Xilonen"],
       },
@@ -1018,9 +1018,9 @@ const MODES = {
         members: ["Diluc", "Furina", "Xianyun", "Bennett"],
       },
       {
-        title: "11-1 Vét 2★ → ✓ XONG (Tầng 11: 9/9★ · Tổng 31/36★!)",
-        sub: "La Hoàn 126 đang 12-2 (31/36★) · Còn 5★ Tầng 12 (12-1 & 12-2: 2/3★)",
-        note: "✓ Đã chốt trọn 9/9★ Tầng 11 (Neuv + Furina + Kazuha + Xilonen & Mitya + Yae + Anastasya + Diona)! Tiếp theo dồn lực chốt nốt 12-1/12-2 (2/3→3/3) & mở 12-3.",
+        title: "Mục tiêu chốt 36/36★ (Đang 12-3 · 33/36★ — Còn đúng 3★!)",
+        sub: "✓ Đã mở 12-3 (+2★ hôm 31/12!) · 12-1 / 12-2 / 12-3 đều 2/3★",
+        note: "✓ Tầng 11: 9/9★ · Tầng 12: 6/9★ (cả 3 phòng 2/3★). Chỉ cần giữ đúng 2 cặp gốc (đừng tráo Furina ↔ Yae), cộng thêm 4pc Lửa Nung cho Anastasya (hoặc Yae C1 miễn phí từ Rèn Luyện Tiến Bước) là dư sức chốt 36/36★!",
         status: "ok",
         members: ["Neuvillette", "Furina", "Kaedehara Kazuha", "Xilonen"],
       },
@@ -1033,8 +1033,8 @@ const MODES = {
   meta: {
     label: "Meta 7.3",
     items: [
-      { title: "Build Ngay (7.3 · Ưu tiên #1)", sub: "✓ Team Mitya 4/4 đủ bộ 4pc! · ✓ Furina 4pc Đoàn Kịch · Anastasya 2/8/8", note: "✓ Yae Miko chốt 4pc Ảo Tưởng (80.2/184.5 · 2,018 ATK), ✓ Mitya 611 EM (+77!), ✓ Furina 4pc Đoàn Kịch, ✓ Xilonen 2/10/9, ✓ Diona 4pc Thiên Nham! Giờ tập trung 4pc Lửa Nung cho Anastasya & nâng Phong Ưng Kiếm 90 cho Bennett C6", status: "ok", members: ["Yae Miko", "Mitya", "Furina", "Anastasya"] },
-      { title: "Nod-Krai 59% · Natlan 25% · Biển 32.5% · Snezhnaya 65%", sub: "Thành tựu 1,275 (+4) · +21 Rương · Nguyệt Đồng 161 (+5) · Tượng 7 ✓", note: "✓ Cập nhật 30/12: Nod-Krai 57→59% (Tượng 6→7, Đảo Lempo 58.7→70.6%, Xưởng Krumkake 3→4, +5 Siêu Cấp / +21 rương), Furina Hảo cảm 5→6 · La Hoàn 126 giữ 31/36★ (T11 9/9★)", status: "ok", members: ["Mitya", "Anastasya", "Furina", "Xilonen"] },
+      { title: "Build Ngay (7.3 · Ưu tiên #1)", sub: "✓ La Hoàn 12-3 (33/36★!) · Team Mitya 4/4 đủ 4pc · Furina 36.5k HP", note: "✓ 31/12: Vừa mở 12-3 (33/36★, +2★!). Furina đổi sang Hoa GT + Ly HP% (36.5k HP · 55.3/195.4 · 161.5% ER). Đang giữ 3 Lông sửa TDV chờ mảnh 4 dòng gốc xịn; ưu tiên tiếp 4pc Lửa Nung (Anastasya) & Yae C1 từ Rèn Luyện Tiến Bước", status: "ok", members: ["Mitya", "Yae Miko", "Furina", "Anastasya"] },
+      { title: "Nod-Krai 62% · Natlan 25% · Biển 32.5% · Snezhnaya 65%", sub: "Thành tựu 1,279 (+4) · +41 Rương · Nguyệt Đồng 172 (+11) · Đảo Hiisi 100%", note: "✓ Cập nhật 31/12: Nod-Krai 59→62% (Đảo Hiisi 79→100% ✓, Trạm Gác 84.2→99.9%, Khu Vườn Ma Nữ 4→5, Sương Nguyệt Phường 4→5), Waypoints 715 (+1), +41 rương · La Hoàn 126 tiến 12-2 (31★) → 12-3 (33★)!", status: "ok", members: ["Mitya", "Anastasya", "Furina", "Xilonen"] },
       { title: "Mục Tiêu Roll Tiếp (78 NV · 354 roll)", sub: "302: 2/80 (+1/1 Định Quỹ · Phong Ưng Kiếm @52) · 301: 1/90 · 200: 35/90", note: "354 roll (28/12 · +43 so với 19/12: nổ 5★ Phong Ưng Kiếm @52 → nâng Lv.90 cho Bennett C6! · 4★: Mảnh Chương x2, Thương Tây Phong, Lan Yan, Gorou, Kiếm Tế Lễ) · Lưu ý Định Quỹ banner 302 hết hạn khi đổi banner", status: "ok", members: ["Bennett", "Anastasya", "Odette", "Columbina"] },
     ],
   },

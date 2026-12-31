@@ -1,10 +1,17 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **30/12/2026 (`11:10`)** & lịch sử roll mới nhất (**354** lượt trên file export `28/12`, Version **7.3**, **78 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **31/12/2026 (`11:17`)** & lịch sử roll mới nhất (**354** lượt trên file export `28/12`, Version **7.3**, **78 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–30/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–31/12/2026
+
+- **Cập nhật trưa `31/12 11:17` (`La Hoàn 126: 12-3 [33/36★!] · Furina 36.5k HP [55.3/195.4] · Nod-Krai 62% [Đảo Hiisi 100%, Nguyệt Đồng 172] · +41 Rương · Thành tựu 1,279`):**
+  - **La Hoàn Thâm Cảnh (`Schedule 126`):** **`12-2 (31★) → 12-3 (33/36★)` (`+2★`!)** — Tầng 11 giữ `9/9★`, Tầng 12 **`6/9★`** (`12-1`: `2/3★` · `12-2`: `2/3★` · `12-3`: `2/3★` — còn đúng **3★** chạm `36/36★`!).
+    - *Log đội hình `31/12`:* `12-1` (`60s` Nửa 1) chạy đúng cặp `Mitya + Anas + Yae + Diona` / `Neuv + Furina + Xilonen + Kazuha`. Ở `12-2` (`103s`) & `12-3` (`119s`) bị tráo **`Furina ↔ Yae`** giữa 2 nửa làm mất Tinh-Siêu Dẫn của Mitya & Fanfare của Neuv — giữ nguyên 2 cặp gốc sẽ nhanh hơn rõ rệt.
+  - **`Furina` (`Lv.90 · 4/10/10 · Răng Nanh R5`):** Vẫn đủ **`4pc Đoàn Kịch Hoàng Kim`** (`+1pc Ly HP% Dấu Ấn`, đổi `Hoa GT 7.4/19.4` & `Nón STBK 62.2%`) → **`36,495 HP`** *(2 Thủy `>40k` HP max A4!)* · **`55.3% / 195.4% CRIT`** *(CR kỹ năng thực `71.3%`)* · `161.5% ER`. *Lưu ý:* `Beidou` vừa bị tháo `Cát/Nón +20` thay bằng `+0`; `Aino` đổi `Hoa Giấc Mộng` (`EM 464→401`, `ER 191.6→196.8%`).
+  - **Thám hiểm & Tài khoản (`30/12 → 31/12`):** *Nod-Krai* **`59.0% → 62.0%`** (**Nguyệt Đồng `161 → 172`** `+11`, *Đảo Hiisi* **`79.0% → 101.9%` ✓**, *Trạm Gác Biển Hư Không* `84.2% → 99.9%`, *Khu Vườn Ma Nữ* `4 → 5`, *Sương Nguyệt Phường* `4 → 5`); Thành tựu **`1,275 → 1,279`** (`+4`); Điểm dịch chuyển `714 → 715`; **Rương `+41`** (`+3` Siêu Cấp / `+2` Hiếm / `+4` Kỳ Dị / `+18` Cao Cấp / `+14` Thường); Ngày hoạt động `1,348 → 1,349`.
+  - **Rà soát 3 Lông sửa TDV (`31/12`):** Khuyên **`HOLD` (giữ lại)**. Ngoại lệ duy nhất có thể cân nhắc (`1` lông) là **`Hoa Đoàn Kịch`** `4` dòng gốc mới trên `Furina` (`CR 7.4% · CD 19.4% · DEF% 13.1% · ATK 33`, lệch `2/5`) nhưng đã `34.2 CV` nên xác suất lỗ cao; `Ly Thủy Dũng Sĩ` của `Neuvillette` (`4` dòng gốc, `2` lông) không có `CR` & đã `3/5` phát vào `CD + HP%`. Giữ `3` lông cho mảnh `Cát/Ly/Nón` `4` dòng gốc **`2` dòng Crit** mới (`Anastasya 4pc Lửa Nung`, `Mitya`, `Yae`, hoặc `Danica/Odette`).
 
 - **Hiệu chỉnh Chỉ số Sức mạnh (`Power Index` · `30/12 11:30`):**
   - Chuẩn hóa lại `CHAR_BENCHMARKS` cho **`Anastasya` (Support Tinh Quang: `2,100 ATK · 165% ER · 160% CD`, `62.5% → 82.9%`)** & **`Yae Miko` (4pc Ảo Tưởng: `2,000 ATK · 75% CR · 190% CD · 115% ER`, `72.5% → 101.4%`)**, và cập nhật trọng số/check trong `TEAM_POWER_CFG` (`Mitya + Anastasya`: `[0.50, 0.16, 0.24, 0.10]`, kiểm tra `Furina Ly HP%/STBK`, `Yoimiya Cung 1★`, `Anastasya Nón CR%`).
