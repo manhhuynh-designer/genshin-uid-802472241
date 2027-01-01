@@ -225,7 +225,7 @@ const CHAR_GUIDES = {
     targets: "✓ Đã đạt 75.3% CR (153.7% CD · 1,989 ATK · 142.7% ER · 6/10/10) · Còn Tráp 4pc Tiếng Đêm",
     steps: [
       "✓ Đã nâng Q lên Lv.10 (6/10/10 · Kiếm Li Cốt R1) và đổi sang Nón CR% (kéo CR 56.7% → 75.3%, 142.7% ER) rất ổn định.",
-      "Có thể dùng ngay cho La Hoàn 12-3 & Nhà Hát Kỳ 30 (M6 & M8).",
+      "Có thể dùng ngay cho La Hoàn 12-3 (đi cặp 2 Nham hoặc dự phòng Nhà Hát khi là Khách Mời).",
       "Dài hạn: ép Tráp 4pc Tiếng Đêm Trong Rừng Vang và bù nhẹ substat STBK (153.7% → 175%+).",
     ],
   },
@@ -297,7 +297,7 @@ const CHAR_GUIDES = {
     targets: "4★ Nham Nod-Krai (Lv.20 C2) · Mục tiêu khi build: ≥180% ER · Full EM · Tai Ương / Tây Phong",
     steps: [
       "Hỗ trợ Nguyệt-Kết Tinh (Lunar-Crystallize) từ Nod-Krai: buff E/Q cộng sát thương phẳng cho đội Nham-Thủy theo Tinh Thông Nguyên Tố (EM).",
-      "Đang Lv.20 C2 — ưu tiên giữ nhựa cho Fontaine & Mitya + Yae trước; chưa cần nâng vội (Nhà Hát Kỳ 30 dùng thẻ Dùng Thử).",
+      "Đang Lv.20 C2 — ưu tiên giữ nhựa cho Fontaine & Mitya + Yae trước; chưa cần nâng vội.",
       "Về sau có thể ghép với Navia + Aino (+ Zhongli/Columbina) để mở Nguyệt Triệu cấp 2 và kích bộ 4pc Khúc Ca Trăng Lụa.",
     ],
   },
@@ -2884,20 +2884,20 @@ function renderFoot() {
         <div class="abyss-chamber-grid">
           <div class="abyss-chamber-card">
             <strong>12-1 · Sư Tử / Fallen Vigil (2/3★)</strong>
-            <span>Nửa 1: Mitya + Yae + Anastasya · Nửa 2: Raiden Quốc Dân Kazuha (218k)</span>
+            <span>Nửa 1: Mitya + Anas + Yae + Diona (60s) · Nửa 2: Neuv + Furina + Xilonen + Kazuha</span>
           </div>
           <div class="abyss-chamber-card">
             <strong>12-2 · Cỗ Máy / Sói Băng (2/3★)</strong>
-            <span>Nửa 1: Tinh-Siêu Dẫn · Nửa 2: Kazuha Khuếch Tán Hỏa / Diluc Đánh Đáp</span>
+            <span>Nửa 1: Giữ Yae (đừng tráo Furina!) · Nửa 2: Neuv + Furina + Kazuha + Xilonen</span>
           </div>
           <div class="abyss-chamber-card">
-            <strong>12-3 · Volkodlak / Rồng Đất Cổ</strong>
-            <span>Nửa 1: Giữ khiên Diona/Layla dứt điểm nhanh · Nửa 2: Neuv + Furina + Xilonen E10</span>
+            <strong>12-3 · Volkodlak / Rồng Đất Cổ (2/3★)</strong>
+            <span>Nửa 1: Giữ đủ bộ Tinh-Siêu Dẫn · Nửa 2: Neuv + Furina + Xilonen 2/10/9 + Kazuha</span>
           </div>
         </div>
         <div class="abyss-preview-bar">
           <span class="kpi-pill kpi-gold">Kỳ trước 16/11–16/12 (7.2)</span>
-          <span>Chốt ${esc(prev?.max_floor || "12-1")} (${esc(prev?.total_star ?? 28)}/36★) · Kỳ mới 16/12 đã lên ${esc(ab?.max_floor || "12-2")} (${esc(ab?.total_star ?? 29)}/36★: T10 9★ · T11 7★ · T12 4★), còn 11-1 (+2★) & 12-3!</span>
+          <span>Chốt ${esc(prev?.max_floor || "12-1")} (${esc(prev?.total_star ?? 28)}/36★) · Kỳ 126 đã lên ${esc(ab?.max_floor || "12-3")} (${esc(ab?.total_star ?? 33)}/36★: T10 9★ · T11 9★ · T12 6★), còn đúng 3★ chốt 36/36!</span>
         </div>
       </div>
     `;
@@ -2935,7 +2935,12 @@ function renderTheaterAvatar(meta, cls = "th-ava") {
     return `<img class="${cls}" src="${esc(meta.icon)}" alt="${esc(meta.name)}" referrerpolicy="no-referrer" />`;
   }
   const elShort =
-    meta.el === "Pyro" ? "Hỏa" : meta.el === "Cryo" ? "Băng" : meta.el === "Geo" ? "Nham" : meta.el === "Hydro" ? "Thủy" : "Lôi";
+    meta.el === "Anemo" ? "Phong"
+    : meta.el === "Cryo" ? "Băng"
+    : meta.el === "Electro" ? "Lôi"
+    : meta.el === "Hydro" ? "Thủy"
+    : meta.el === "Geo" ? "Nham"
+    : "Hỏa";
   return `<span class="${cls} th-ava-ghost" data-el="${esc(meta.el)}">${esc(meta.name.slice(0, 2).toUpperCase())}<small>${esc(elShort)}</small></span>`;
 }
 
@@ -2950,47 +2955,47 @@ function getTheaterNodeBranches(tier, actNum, plan) {
   const buffS = (plan.buffPriority || [])[actNum >= 6 ? 1 : 0] || {};
 
   const actFallbackLunar12 = {
-    1: "Dùng đúng 4 NV Mở Màn — KHÔNG tiêu lượt Navia/Furina ở M1.",
-    2: "Thiếu Yoimiya/Thoma → thế Yanfei/Dehya; giữ sạch Xilonen, Hu Tao, Neuvillette & Mavuika.",
-    3: "Thiếu Diluc ở Boss 3 → thế Hu Tao/Yoimiya + Furina Pneuma tắt trường lực (vẫn giữ lượt 2 Furina cho M11!).",
-    4: "Thiếu Ningguang/Noelle ở Thủ Trụ → chọn phòng quái chậm, ưu tiên Mona E khiêu khích + Dehya câu giờ.",
-    5: "Thiếu Candace → thế Aino/Mona cùng Ayato + Yun Jin + Barbara.",
-    6: "Thiếu Chiori/Aino ở Boss 6 → bắt buộc giữ Navia + Zhongli/Illuga phá khiên Nham +200% kháng.",
-    7: "Đốt sạch bài phụ trước M8–M12 — tránh chạm Xilonen, Hu Tao, Yelan, Neuvillette, Furina hay Mavuika.",
-    8: "Thiếu Chiori ở Boss 8 → thế Noelle/Illuga (giữ Zhongli cho M12!); thiếu Kokomi → lấy Barbara hồi 100% HP giải Kén.",
-    9: "Thiếu Aino → thế Xingqiu/Mona/Barbara bất kỳ miễn giữ Neuvillette ≤2 Thủy & giữ Furina cho M11.",
-    10: "Thiếu Ayato ở Boss 10 → thay bằng Mona/Xingqiu; giữ đủ Mavuika + Arlecchino + Bennett đốt Hỏa Lưu Lựu.",
-    11: "Arcana I (Hắc Xà Kỵ Sĩ): KHÔNG mang Zhongli/Noelle/Thoma (tạo khiên sẽ buff quái) — ưu tiên Neuv + Furina + Xilonen E10 + Xiangling đánh tầm xa!",
-    12: "Arcana II (Bầy Thánh Hóa Thú): Quái cực rát — thiếu Zhongli thì thay bằng Noelle/Dehya giảm ST, giữ Xilonen E10 hồi máu + Hu Tao/Yelan dồn Bốc Hơi!",
+    1: "Dùng đúng 4 thẻ Mở Màn (Sandrone · Yae · Beidou · Charlotte) — KHÔNG tiêu lượt 2 của Yae ở M1.",
+    2: "Thiếu Fischl/Rosaria → thế tạm Sara/Chongyun; giữ sạch Mitya, Anastasya, Raiden, Ayaka & Xilonen.",
+    3: "Boss Nấm Quỷ Thúy Linh: thiếu Keqing/Fischl → dùng tạm Raiden/Sara/Lisa để dồn Lôi làm choáng; vẫn giữ Layla C5 hoặc Diona dự phòng.",
+    4: "Thủ Trụ / quái đông: thiếu Venti → thế Sucrose/Kazuha gom quái, đốt gọn Chongyun/Lynette.",
+    5: "Thiếu Lisa/Kuki → dùng tạm Qiqi/Charlotte hồi máu cùng cặp Trial Mizuki + Jahoda.",
+    6: "Boss Sư Tử Có Cánh Lai: thiếu Eula/Beidou → thế Sandrone (Trial) + Fischl/Sara; bắt buộc có 1 Heal/Khiên (Mika/Layla/Qiqi).",
+    7: "Thiếu Nhà Lữ Hành Băng (chưa đổi hệ) hoặc Qiqi → dùng ngay Heizou Lv.90 + Faruzan C3 (đang tươi 0/2 lượt!) + Sara + Charlotte.",
+    8: "Boss Wavebinder: thiếu Aino → thay bằng Fischl/Yae kích Siêu Dẫn phá khiên, vẫn giữ Xianyun (hoặc Jean) hồi máu dày.",
+    9: "Thiếu Kazuha → thế Sucrose/Venti (hoặc Heizou Lv.90); giữ sạch lượt Mitya, Anastasya, Odette, Yae & Diona cho M11–M12.",
+    10: "Boss PMA: thiếu Raiden/Ayaka → thay bằng Keqing/Eula/Vesna (nếu mượn Vesna: đi cùng Faruzan + Layla/Anas + Jean); luôn đánh lính phát sáng trước!",
+    11: "Arcana I (Eremites — sét định kỳ): thiếu Odette → kẹp ngay Kuki (35.2k HP · 4pc Thiên Nham) thay vào cùng Anastasya + Venti Elegy + Jean!",
+    12: "Arcana II (Cỗ Máy Di Tích): thiếu Odette → đưa Anastasya (lượt 2/2) vào thay; giữ nguyên khung Mitya + Yae (4pc Ảo Tưởng) + Diona C6!",
   };
   const actFallbackVis10 = {
-    1: "Nếu tay mở đầu đã có đủ 6 Mở Màn → KHÔNG rút thêm thẻ trước M1; chọn phòng quái thường lấy nhiều Hoa.",
-    2: "Nếu thiếu Yoimiya hoặc Thoma → dùng tạm Yanfei / Dehya / Xiangling (tránh chạm Neuvillette, Arlecchino lượt 2, Navia).",
-    3: "Nếu thiếu Diluc cho Boss 3 → thế bằng Hu Tao hoặc Yoimiya + Furina Pneuma tắt trường lực (vẫn giữ 1 lượt Furina cho M9!).",
-    4: "Nếu thiếu Ningguang/Noelle ở Thủ Trụ → chọn phòng quái đi bộ chậm, ưu tiên Mona E khiêu khích + Dehya/Yanfei câu hết giờ.",
-    5: "Nếu thiếu Ayato → thay bằng Mona / Hu Tao (giữ nguyên Neuvillette & Mavuika cho chặng M9–10).",
-    6: "Nếu thiếu Chiori hoặc Aino ở Boss 6 → bắt buộc giữ Navia + Zhongli (hoặc Noelle/Illuga) phá khiên Nham +200% kháng.",
-    7: "Nếu thiếu Hu Tao hoặc Yelan → dùng Diluc/Yanfei + Mona/Barbara (ưu tiên phòng thường ăn thêm Hoa Làm Mới trước Boss 8).",
-    8: "Nếu thiếu Chiori ở Boss 8 → thế bằng Zhongli hoặc Noelle phá khiên Nham; thiếu Kokomi → bắt buộc lấy Barbara hồi 100% HP giải Kén.",
-    9: "Nếu thiếu Dehya → thế bằng Thoma/Noelle/Illuga (chỉ tuyệt đối không đẩy quá 2 Thủy cùng Neuvillette + Furina).",
-    10: "Nếu thiếu Ayato ở Boss 10 → thay bằng Xingqiu/Yelan/Mona bất kỳ; chỉ cần giữ đủ Mavuika + Arlecchino + Bennett đốt Hỏa Lưu Lựu.",
+    1: "100% dùng 4 thẻ Mở Màn — KHÔNG rút thêm hay tiêu lượt 2 Yae Miko ở M1.",
+    2: "Thiếu Fischl/Rosaria → dùng tạm Sara/Chongyun/Sucrose (giữ sạch Mitya, Anastasya, Raiden, Ayaka).",
+    3: "Boss Nấm Quỷ Thúy Linh: thiếu Keqing/Fischl → dùng tạm Beidou/Lisa kích Lôi đầy thanh Nộ làm choáng.",
+    4: "Thủ Trụ / quái đông: thiếu Venti → thế Sucrose C6 hoặc Mizuki gom quái, kèm Sara/Lisa.",
+    5: "Thiếu Jean/Sara → dùng tạm Xianyun/Sucrose cùng 2 Trial Mizuki + Sandrone.",
+    6: "Boss Sư Tử Có Cánh Lai: thiếu Eula/Beidou → thế Ayaka/Sandrone + Fischl + Kuki/Layla.",
+    7: "Thiếu Kazuha/Layla → dùng Heizou Lv.90 hoặc Sucrose + Diona/Qiqi.",
+    8: "Boss Wavebinder: thiếu Aino → dùng tạm Fischl/Yae kích Siêu Dẫn + Xianyun (hoặc Jean) hồi máu.",
+    9: "Thiếu Raiden/Xilonen → thay bằng Keqing/Beidou/Kazuha; tuyệt đối giữ Mitya + Anas + Yae + Diona cho M10.",
+    10: "Boss PMA: hạ con máy phát sáng trước → xả trọn Mitya + Anastasya + Yae + Diona C6 (nếu mượn Odette thì thay Diona hoặc Anastasya).",
   };
   const actFallbackHard8 = {
-    1: "100% dùng 4 thẻ Mở Màn — KHÔNG tiêu Sức Bền của Navia hay Furina ở M1.",
-    2: "Nếu thiếu Zhongli → thế bằng Dehya/Xiangling (vẫn giữ 2 Thủy Hu Tao + Xingqiu + Yelan).",
-    3: "Nếu thiếu Yelan ở Boss 3 → dùng Xingqiu/Barbara bù Thủy; Furina Trọng Kích Pneuma tắt trường lực cực nhanh.",
-    4: "Nếu thiếu Chiori ở Thủ Trụ → chọn phòng quái đánh chậm, ưu tiên Neuvillette xoay tia AOE + Xiangling.",
-    5: "Nếu thiếu Zhongli ở M5 → kẹp Dehya giảm sát thương cho Arlecchino (Arle không nhận Heal Nộ Bennett).",
-    6: "Nếu thiếu Illuga ở Boss 6 → bắt buộc có Navia + Chiori (hoặc Zhongli) bóc khiên Nham +200% kháng.",
-    7: "Nếu thiếu Dehya → thế bằng Chiori/Illuga/Zhongli miễn sao đội hình chỉ có đúng 2 Thủy (Neuv + Furina).",
-    8: "Nếu thiếu Dehya ở Boss 8 → dùng Xiangling/Bennett kích 2 Hỏa; quan trọng nhất vẫn là Navia + Trọng Kiếm Mavuika + Kokomi Heal 100%.",
+    1: "100% dùng 4 thẻ Mở Màn — KHÔNG tiêu lượt 2 của Yae Miko ở M1.",
+    2: "Thiếu Fischl/Kazuha → thế tạm Sucrose/Sara cùng 2 Trial Mizuki + Jahoda.",
+    3: "Boss Nấm Quỷ Thúy Linh: thiếu Keqing/Fischl → thế Beidou/Lisa (dồn Lôi làm choáng boss!).",
+    4: "Thiếu Aino → thế Sandrone + Mizuki + Kazuha/Sucrose kiểm soát quái.",
+    5: "Thiếu Raiden/Ayaka → dùng Keqing + Sandrone + Xianyun/Charlotte.",
+    6: "Boss Sư Tử Có Cánh Lai: thiếu Raiden/Ayaka → dùng Eula/Sandrone + Beidou C6 khiên + Diona/Xianyun heal.",
+    7: "Thiếu Aino/Xianyun → giữ sạch lượt 2 Mitya/Anastasya/Yae/Diona cho Boss 8 Wavebinder.",
+    8: "Boss Wavebinder: chốt bằng Mitya + Anastasya + Yae + Diona C6 (nếu thiếu 1 người thì thế Ayaka/Xilonen/Odette mượn).",
   };
 
   return {
     phaseLabel: dp.phase || fb.phase || `Màn ${actNum}`,
     buy: fb.spend || dp.note || "Mua Sự Kiện Đồng Hành đúng hệ ưu tiên.",
     skip: fb.skip || "Không mua Thẻ Bí Ẩn ngẫu nhiên; không xả lượt 2/2 của chủ lực Boss sau.",
-    buffTip: `${buffS.title || "Chúc Phúc Bốc Hơi / Kết Tinh"} (${buffS.tag || "Tier S"}) — ${dp.companionPriority || "Ưu tiên Đồng Hành"}`,
+    buffTip: `${buffS.title || "Chúc Phúc Siêu Dẫn / Khuếch Tán"} (${buffS.tag || "Tier S"}) — ${dp.companionPriority || "Ưu tiên Đồng Hành"}`,
     fallback: (isLunar12 ? actFallbackLunar12[actNum] : isVis10 ? actFallbackVis10[actNum] : actFallbackHard8[actNum]) || "Dùng Làm Mới Thẻ hoặc Thẻ Bí Ẩn Đổi Nhân Vật nếu thiếu chủ lực.",
   };
 }
