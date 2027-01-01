@@ -466,6 +466,8 @@ const THEATER_SPECIAL = {
   Charlotte: { element: "Cryo", tag: "Dùng thử", sub: "Trial · Mở màn (Heal)", forceTrial: true },
   "Yumemizuki Mizuki": { element: "Anemo", tag: "Dùng thử", sub: "Trial · Mở màn", forceTrial: true },
   Jahoda: { element: "Anemo", tag: "Dùng thử", sub: "Trial · Mở màn", forceTrial: true },
+  Odette: { element: "Cryo", tag: "Mượn bạn #1", sub: "Mượn · Sub-DPS & +60% Tinh Quang", forceTrial: true },
+  Vesna: { element: "Anemo", tag: "Mượn bạn #2", sub: "Mượn · Hypercarry Tinh-Khuếch Tán", forceTrial: true },
 };
 
 const THEATER_RULES = [
@@ -475,8 +477,8 @@ const THEATER_RULES = [
   "M8 Wavebinder: Đóng Băng (Aino) / Lôi + Heal",
   "M10 PMA: đánh con máy phát sáng trước",
   "M11 Arcana I (Eremites): Sét liên tục · Venti gom + Heal",
-  "M12 Arcana II (Cỗ Máy Di Tích): dồn team Mitya mạnh nhất",
-  "Khách mời acc có sẵn: Xilonen (Lv.90) & Aino (C3)",
+  "M12 Arcana II (Cỗ Máy Di Tích): Mitya + Odette (mượn) + Yae",
+  "Mượn bạn #1: Odette (dư lượt Anas!) · Thay thế: Vesna",
 ];
 
 const THEATER_ROLE_MAP = {
@@ -513,6 +515,8 @@ const THEATER_ROLE_MAP = {
   Lisa: "Sub Lôi C6 (Mẫu Kim Phách Heal) · M5",
   Xilonen: "Khách Mời Nham (2/10/9 · 4pc Dũng Sĩ) · M10",
   Aino: "Khách Mời Thủy C3 (Tây Phong 90 · Đóng Băng) · M8",
+  Odette: "Mượn Bạn #1 · Băng Kiếm Đơn · +60% ST Tinh Quang (M11 & M12!)",
+  Vesna: "Mượn Bạn #2 (thay thế) · Carry Phong Tinh-Khuếch Tán (M10/M11)",
 };
 
 const THEATER_PLANS = {
@@ -613,10 +617,10 @@ const THEATER_PLANS = {
     ],
   },
   lunar12: {
-    label: "Ánh Trăng · 12 Màn (33 NV)",
-    short: "Ánh Trăng · 12 Màn (29 acc + 4 Trial)",
+    label: "Ánh Trăng · 12 Màn (33+1 NV)",
+    short: "Ánh Trăng · 12 Màn (29 acc + 4 Trial + Odette mượn)",
     season: "01.01 – 01.02 · Lôi · Băng · Phong (Kỳ 31 · Arcana)",
-    pickCount: 33,
+    pickCount: 34,
     focusLabel: "M9–M12 (Đang dở Màn 8!)",
     focusFrom: 9,
     groups: [
@@ -624,11 +628,11 @@ const THEATER_PLANS = {
       { label: "Lôi (7)", members: ["Mitya", "Raiden Shogun", "Keqing", "Fischl", "Kujou Sara", "Kuki Shinobu", "Lisa"] },
       { label: "Băng (10)", members: ["Anastasya", "Kamisato Ayaka", "Ganyu", "Eula", "Diona", "Layla", "Rosaria", "Mika", "Chongyun", "Qiqi"] },
       { label: "Phong (8)", members: ["Kaedehara Kazuha", "Venti", "Xianyun", "Jean", "Sucrose", "Shikanoin Heizou", "Faruzan", "Lynette"] },
-      { label: "Khách mời có sẵn (2)", members: ["Xilonen", "Aino"] },
+      { label: "Khách mời (2) & Mượn #1 (1)", members: ["Xilonen", "Aino", "Odette"] },
     ],
-    extraLabel: "Dự bị chưa lên Lv.70 (10 NV): Dori 60 · Freminet 60 · Sayu 50 · Ororon/Valeriy 40 · Kaeya/Lan Yan/Aloy/Alyosha/Razor",
-    extraMembers: ["Dori", "Freminet", "Sayu", "Ororon", "Valeriy"],
-    extraIsBonus: false,
+    extraLabel: "Mượn thay thế: Vesna (Phong Carry Tinh-Khuếch Tán) · Chưa lên 70: Dori 60 · Freminet 60 · Sayu 50 · Ororon/Valeriy 40",
+    extraMembers: ["Vesna", "Dori", "Freminet", "Sayu", "Ororon"],
+    extraIsBonus: true,
     buffPriority: [
       { tier: "S", tag: "Chủ lực 12 màn", title: "Chúc Phúc Siêu Dẫn / Tinh-Siêu Dẫn (Lôi + Băng)", subtitle: "Gánh M1, M6, M10 PMA, M11 Arcana I & M12 Arcana II", note: "Đẩy max Lv.4 trước khi bấm vào M11 & M12 (Arcana I & II)!" },
       { tier: "S", tag: "Bắt buộc M11 Eremites", title: "Chúc Phúc Khuếch Tán (Phong + Lôi/Băng)", subtitle: "Kết hợp Venti Elegy 207% ER gom sạch Eremites ở M11", note: "Đồng thời đẩy DPS cho Mizuki, Jahoda, Heizou Lv.90 & Kazuha." },
@@ -639,13 +643,13 @@ const THEATER_PLANS = {
       { phase: "Màn 1–3", title: "Mở sớm Keqing + Fischl + Layla + Sucrose", spend: "Rút Lôi cho Boss 3 Nấm Quỷ; giữ trọn Mitya/Anastasya/Raiden/Ayaka/Xilonen.", skip: "Cấm đụng vào Venti lượt 2, Jean hay Kuki lượt 2 trước M10–M11." },
       { phase: "Màn 4–7", title: "Đốt NV phụ & Khóa Eula + Beidou M6", spend: "M4 dùng Venti+Sara+Chongyun+Lynette. M5 đốt Mizuki+Jahoda+Lisa+Kuki. M6 Eula+Beidou+Mika+Rosaria. M7 Heizou Lv.90+Faruzan+Qiqi+Sara.", skip: "Giữ nguyên Mitya, Anastasya, Diona, Kazuha, Raiden, Ayaka, Aino, Xilonen." },
       { phase: "Màn 8–10", title: "Đóng Băng M8 & Dứt điểm PMA M10", spend: "M8 Wavebinder: Ayaka + Ganyu + Aino + Xianyun. M9: Sandrone + Charlotte + Layla + Kazuha. M10 PMA: Raiden C1 + Ayaka + Jean + Xilonen.", skip: "Tuyệt đối giữ lượt 2 Anastasya, Venti, Jean, Kuki (M11) và trọn bộ Mitya/Yae/Diona (M12)!" },
-      { phase: "Màn 11–12", title: "All-in Chúc Phúc Arcana I & II", spend: "Dồn sạch Hoa còn lại max Siêu Dẫn + ATK%/EM trước khi bấm M11 (Eremites) & M12 (Cỗ Máy Di Tích).", skip: "Không mua thêm Thẻ Đồng Hành khi đã đủ 33 NV." },
+      { phase: "Màn 11–12", title: "All-in Chúc Phúc Arcana I & II", spend: "Dồn sạch Hoa còn lại max Siêu Dẫn + ATK%/EM trước khi bấm M11 (Eremites) & M12 (Cỗ Máy Di Tích). Mượn Odette giúp giữ thêm 1 lượt Anastasya & Kuki dự phòng!", skip: "Không mua thêm Thẻ Đồng Hành khi đã đủ 34 NV." },
     ],
     draftPhases: [
       { phase: "M1–M3 · Mở màn & Boss 3 Nấm Quỷ", goal: "Choáng Nấm Quỷ bằng Lôi", targetChars: ["Keqing", "Fischl", "Sucrose", "Layla"], companionPriority: "Lôi → Phong", note: "M1: 100% Mở Màn. M3: Keqing + Fischl làm đầy thanh Nộ Nấm Quỷ cực nhanh." },
       { phase: "M4–M7 · Thủ Trụ, Sư Tử M6 & Đốt Heizou", goal: "Khóa Eula+Beidou M6, xả Heizou/Qiqi/Faruzan M7", targetChars: ["Venti", "Chongyun", "Lynette", "Kujou Sara", "Lisa", "Kuki Shinobu", "Eula", "Mika", "Shikanoin Heizou", "Faruzan", "Qiqi"], companionPriority: "Băng + Phong", note: "M6: Eula C2 + Beidou C6 + Mika C4 (202% ER) + Rosaria C6. M7 tận dụng Heizou mới lên Lv.90 (82.7% CR)!" },
-      { phase: "M8–M10 · Wavebinder & PMA", goal: "Aino Đóng Băng M8, Raiden+Ayaka+Xilonen M10", targetChars: ["Kamisato Ayaka", "Ganyu", "Xianyun", "Aino", "Kaedehara Kazuha", "Raiden Shogun", "Jean", "Xilonen"], companionPriority: "Làm Mới giữ đủ Xilonen + Jean", note: "M8: Ayaka + Ganyu + Aino C3 + Xianyun. M10 PMA: đánh con máy phát sáng trước rồi dồn Raiden C1 + Ayaka + Xilonen." },
-      { phase: "M11–M12 · Arcana I & II (Chốt trọn!)", goal: "Venti gom Eremites M11 · Full Mitya M12", targetChars: ["Anastasya", "Mitya", "Diona"], companionPriority: "Max toàn bộ Chúc Phúc", note: "M11 (Eremites — sét liên tục): Venti Elegy gom + Anastasya (2/9/8) + Jean C3 (215% ER) + Kuki (35.2k HP). M12 (Cỗ Máy Di Tích): Mitya + Anas + Yae (96.2% CR) + Diona C6!" },
+      { phase: "M8–M10 · Wavebinder & PMA", goal: "Aino Đóng Băng M8, Raiden+Ayaka+Xilonen M10", targetChars: ["Kamisato Ayaka", "Ganyu", "Xianyun", "Aino", "Kaedehara Kazuha", "Raiden Shogun", "Jean", "Xilonen"], companionPriority: "Làm Mới giữ đủ Xilonen + Jean", note: "M8: Ayaka + Ganyu + Aino C3 + Xianyun. M10 PMA: hạ con máy phát sáng trước rồi dồn Raiden C1 + Ayaka + Xilonen (hoặc dùng Vesna mượn + Faruzan + Layla + Jean)." },
+      { phase: "M11–M12 · Arcana I & II (Mượn Odette!)", goal: "Anas+Odette M11 · Mitya+Odette+Yae M12", targetChars: ["Anastasya", "Odette", "Mitya", "Diona"], companionPriority: "Max toàn bộ Chúc Phúc", note: "Mượn #1 Odette (+60% Tinh Quang): M11 dùng Anastasya + Odette + Venti Elegy + Jean (thừa 1 lượt Anas + 1 lượt Kuki dự phòng!). M12 chốt bằng Mitya + Odette + Yae + Diona C6. (Nếu mượn Vesna thay Odette: dùng Vesna + Faruzan + Layla/Anas + Jean ở M10/M11!)" },
     ],
     items: [
       { title: "Màn 1 · Quái thường", sub: "100% Mở Màn · Lôi + Băng", note: "Sandrone + Yae Miko + Beidou + Charlotte (giữ lượt 2 Yae cho M12!)", status: "ok", members: ["Sandrone", "Yae Miko", "Beidou", "Charlotte"] },
@@ -658,14 +662,14 @@ const THEATER_PLANS = {
       { title: "Màn 8 · BOSS Wavebinder", sub: "Đóng Băng Aino + Xianyun heal", note: "Ayaka (10/10/10) + Ganyu (Lạc Hà 161% ER) + Aino C3 (Tây Phong 90 kích Đóng Băng) + Xianyun (210% ER)", status: "ok", members: ["Kamisato Ayaka", "Ganyu", "Aino", "Xianyun"] },
       { title: "Màn 9 · Quái tinh anh nặng", sub: "Kazuha 1,011 EM + Layla C5", note: "Sandrone (Trial) + Charlotte (Trial heal) + Layla C5 (4pc Thiên Nham) + Kazuha (1,011 EM)", status: "ok", members: ["Sandrone", "Charlotte", "Layla", "Kaedehara Kazuha"] },
       { title: "Màn 10 · BOSS Mô Hình Động Cơ Vĩnh Cửu (PMA)", sub: "Đánh máy phát sáng trước · Raiden + Ayaka + Xilonen", note: "Hạ nhanh lính phát sáng để sụp lõi PMA → xả trọn Raiden C1 + Ayaka + Xilonen (2/10/9 · 4pc Dũng Sĩ) + Jean C3 (215% ER)", status: "ok", members: ["Raiden Shogun", "Kamisato Ayaka", "Jean", "Xilonen"] },
-      { title: "Màn 11 · ARCANA I · Thử Thách Sinh Tồn Eremites", sub: "Sét định kỳ · Venti Elegy gom + 2 Heal!", note: "Cẩn thận debuff Sét liên tục trên sân: Venti (Elegy 90 · 207% ER) gom trọn Eremites + Anastasya (2/9/8 · 87.7/153.5) + Jean C3 (heal) + Kuki (35.2k HP heal & 4pc Thiên Nham)!", status: "ok", members: ["Anastasya", "Venti", "Jean", "Kuki Shinobu"] },
-      { title: "Màn 12 · ARCANA II · Cỗ Máy Di Tích (Ruin Grader + Guard)", sub: "Chốt trọn 12/12 bằng full đội mạnh nhất acc!", note: "Bắn hạ điểm yếu (mắt/chân) hoặc né tên lửa → xả trọn Mitya (611 EM · 4pc Ảo Tưởng) + Anastasya (2/9/8) + Yae Miko (4pc Ảo Tưởng · 96.2% CR) + Diona C6 (4pc Thiên Nham)!", status: "ok", members: ["Mitya", "Anastasya", "Yae Miko", "Diona"] },
+      { title: "Màn 11 · ARCANA I · Thử Thách Sinh Tồn Eremites", sub: "Anastasya + Odette (mượn) + Venti Elegy + Jean!", note: "Sét định kỳ trên sân: Venti (Elegy 90 · 207% ER) gom trọn Eremites + Anastasya (2/9/8 · 87.7/153.5) + Odette (mượn, +60% Tinh Quang) + Jean C3 (215% ER heal dày). Dư hẳn 1 lượt Anastasya & 1 lượt Kuki dự phòng! (Nếu mượn Vesna: đổi Vesna + Layla/Anas + Faruzan + Jean)", status: "ok", members: ["Anastasya", "Odette", "Venti", "Jean"] },
+      { title: "Màn 12 · ARCANA II · Cỗ Máy Di Tích (Ruin Grader + Guard)", sub: "Mitya + Odette (mượn) + Yae + Diona C6!", note: "Bắn hạ điểm yếu (mắt/chân) hoặc né tên lửa → chốt trọn 12/12 bằng Mitya (611 EM · 4pc Ảo Tưởng) + Odette (mượn, +60% Tinh Quang!) + Yae Miko (4pc Ảo Tưởng · 96.2% CR) + Diona C6 (4pc Thiên Nham)! (Không mượn thì dùng Anastasya thay Odette)", status: "ok", members: ["Mitya", "Odette", "Yae Miko", "Diona"] },
     ],
     flowerTips: [
       "M1–M3: Giữ sạch lượt 2 Yae Miko & toàn bộ Mitya/Anastasya/Raiden/Xilonen.",
       "M7: Tận dụng Heizou vừa kéo lên Lv.90 (Nhật Nguyệt Hạp 90 · 82.7% CR) xả gọn phòng tinh anh.",
       "M10 (PMA): tập trung 100% sát thương vào con máy phát sáng trước khi dồn Nộ Raiden + Ayaka.",
-      "M11–M12 (Arcana I & II): Venti Elegy + 2 heal (Jean/Kuki) trị M11 Eremites; chốt M12 bằng full bộ tứ Mitya + Anastasya + Yae + Diona C6!",
+      "Mượn bạn #1 — Odette (M11 & M12): gánh cả Tinh-Khuếch Tán (M11 Anas+Odette+Venti+Jean) lẫn Tinh-Siêu Dẫn (M12 Mitya+Odette+Yae+Diona C6), dư 1 lượt Anas & Kuki! Thay thế nếu bạn bè có Vesna: dùng Vesna + Faruzan + Layla/Anas + Jean ở M10/M11 (nhớ đổi cung Nạp cho Faruzan).",
     ],
   },
 };
