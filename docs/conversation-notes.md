@@ -1,10 +1,22 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **31/12/2026 (`11:17`)** & lịch sử roll mới nhất (**354** lượt trên file export `28/12`, Version **7.3**, **78 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **01/01/2027 (`14:15`)** & lịch sử roll mới nhất (**354** lượt trên file export `28/12`, Version **7.3**, **78 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11–31/12/2026
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11/2026–01/01/2027
+
+- **Cập nhật chiều `01/01/2027 14:15` (`Nhà Hát Kỳ 31 [Lôi/Băng/Phong · Màn 8 Lunar!] · Anastasya 2/9/8 Cánh Thiên Không 90 · Layla C5 · Beidou 5/10/10 Vô Công 90 · Heizou Lv.90 · Venti Elegy 207% ER · Nod-Krai 68% [+61 Rương]`):**
+  - **Nhà Hát Giả Tưởng (`Kỳ 31: 01.01–01.02 · Lôi · Băng · Phong`):** Đã mở & đi tới **`Màn 8` Chế độ Ánh Trăng (`difficulty_id: 5`)**! Đủ **`29` NV acc `Lv.70+` (`27` + `Yae`/`Beidou` Mở Màn) + `4` Trial (`Sandrone`, `Charlotte`, `Mizuki`, `Jahoda`) = `33` NV** (chưa cần mượn bạn!). Đã cập nhật trọn bộ `THEATER_PLANS` (`hard8`, `vis10`, `lunar12`) trên dashboard — trọng tâm **4 ải cuối (`M9–M12`):** `M9` (`Sandrone + Charlotte + Layla C5 + Kazuha`), `M10 PMA` (`Raiden C1 + Ayaka + Jean + Xilonen`), `M11 Arcana I Eremites` (`Anastasya + Venti Elegy + Jean + Kuki 35.2k HP`), `M12 Arcana II Ruin` (`Mitya + Anastasya + Yae + Diona C6`).
+  - **Nâng cấp nhân vật lớn (`31/12 → 01/01`):**
+    - **`Anastasya` (`Lv.90 · 2/9/8`):** **E `8 → 9`**, cầm **`Cánh Thiên Không Lv.90`** + **`2pc Trái Tim Lửa Nung + 2pc Giác Đấu`** → **`2,795 ATK · 87.7% / 153.5% CRIT · 142.7% ER`**.
+    - **`Venti` (`Lv.80 · 4/8/8`):** nhận **`Tiếng Thở Dài Vô Tận Lv.90`** (`Elegy`) + `4pc Bóng Hình` → **`1,771 ATK · 207.0% ER · 61.6% Phong · 104 EM`**.
+    - **`Shikanoin Heizou`:** **`Lv.80 → 90`**, `Nhật Nguyệt Hạp Lv.90` + `4pc Bóng Hình` (`82.7% / 103.6% CRIT · 1,285 ATK`).
+    - **`Beidou` (`C6 · 5/10/10`):** **Q `8 → 10`**, `Kiếm Vô Công Lv.90` + **`4pc Tông Thất`** (`2,198 ATK · 59.0% / 72.5% CRIT`).
+    - **`Layla` (`C4 → C5 · 2/11/11`):** **Q `8 → 11`**, **đủ `4pc Thiên Nham`** (`30,978 HP · 173.8% ER`).
+    - **`Kuki Shinobu` (`C4`):** **`4pc Thiên Nham`** (`35,177 HP · 468 EM`).
+    - **`Jean` (`C3`):** `Kiếm Tế Lễ Lv.80 R5` (`215.4% ER`). `Lisa`: `Mẫu Kim Phách Lv.70`. `Chongyun`: `Vua Biển Lv.80`.
+  - **Thám hiểm & Tài khoản (`31/12 → 01/01`):** *Nod-Krai* **`62.0% → 68.0%`** (**Nguyệt Đồng `172 → 188`** `+16`, *Hố Sâu Dunanna* `98.6% → 103.1%`, *Đảo Lempo* `70.6% → 93.5%`, *Đảo Paha* `50.6% → 60.6%`, *Xưởng Krumkake* `4 → 5`); *Snezhnaya* (*Đỉnh Băng Giá* `72.0% → 75.2%`, *Vùng Đất Băng Vĩnh Cửu* `78.5% → 80.3%`, **Băng Đồng `175 → 178`**); Thành tựu **`1,279 → 1,283`** (`+4`); Waypoints `715 → 719` (`+4`); **Rương `+61`** (`+2` Siêu Cấp / `+5` Hiếm / `+2` Kỳ Dị / `+32` Cao Cấp / `+20` Thường); Ngày hoạt động `1,349 → 1,350`.
 
 - **Cập nhật trưa `31/12 11:17` (`La Hoàn 126: 12-3 [33/36★!] · Furina 36.5k HP [55.3/195.4] · Nod-Krai 62% [Đảo Hiisi 100%, Nguyệt Đồng 172] · +41 Rương · Thành tựu 1,279`):**
   - **La Hoàn Thâm Cảnh (`Schedule 126`):** **`12-2 (31★) → 12-3 (33/36★)` (`+2★`!)** — Tầng 11 giữ `9/9★`, Tầng 12 **`6/9★`** (`12-1`: `2/3★` · `12-2`: `2/3★` · `12-3`: `2/3★` — còn đúng **3★** chạm `36/36★`!).
