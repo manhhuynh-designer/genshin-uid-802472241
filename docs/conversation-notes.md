@@ -1,10 +1,17 @@
 # Ghi chú Tư vấn & Kế hoạch Tài khoản Genshin (`UID 802472241`)
 
-Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **01/01/2027 (`14:15`)** & lịch sử roll mới nhất (**354** lượt trên file export `28/12`, Version **7.3**, **78 nhân vật**).
+Tổng hợp toàn bộ phân tích từ dữ liệu HoYoLAB Battle Chronicle crawl cập nhật ngày **02/01/2027 (`17:01`)** & lịch sử roll mới nhất (**398** lượt trên file export `02/01/2027`, Version **7.3**, **78 nhân vật**).
 
 ---
 
-## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11/2026–01/01/2027
+## 0. Các việc đã hoàn thành sau đợt Crawl & Export Roll 25/11/2026–02/01/2027
+
+- **Cập nhật chiều `02/01/2027 17:01` (`398 roll [+44] · Anastasya 4pc Lửa Nung + Elegy 90 [199.8% ER] · Nhà Hát Kỳ 31 Màn 10 ✓ · Nod-Krai 79% [+96 Rương] · NLH Băng 6/7/7`):**
+  - **Lịch sử roll `02/01/2027` (`398` lượt, `+44` so với `28/12`):** `301` Nhân Vật **`21/90 (50/50)`** (`+20`: `Layla x2`, `Tây Phong Mật Điển`), `302` Vũ Khí **`13/80`** (`+11`, giữ **`1/1` Định Quỹ** — *hết hạn `05/01/2027`!*: `Giai Điệu Gió Thoảng`, `Vũ Tài`), `200` Thường **`48/90`** (`+13`: `Thương Tây Phong`, `Rosaria`), `500` Sử Ký `6/90`.
+  - **`Anastasya` (`Lv.90 · 2/9/8`):** ✓ **Hoàn thiện trọn bộ `4pc Trái Tim Lửa Nung` (`+50% ST Tinh Quang toàn đội`!) + `Tiếng Thở Dài Vô Tận Lv.90 R1`** (`2,595 ATK · 46.2/203.4 CRIT · 199.8% ER · 139 EM`).
+  - **Nhân vật khác:** **`Nhà Lữ Hành (Băng)`** `6/7/7` (`2,479 ATK · 61.4/196.1`); **`Venti`** cầm `Cánh Thiên Không 90` (`1,874 ATK · 53.5/106.5`); **`Keqing`** `79.8/228.3` (`1,851 ATK`); **`Fischl`** `38.1/144.8 · 160.2% ER`; **`Jean`** `226.4% ER`; **`Chiori`** `2,224 DEF`.
+  - **Nhà Hát Giả Tưởng (`Kỳ 31`):** ✓ **Hoàn tất Màn 10 (`max_round_id: 10`, Độ khó 4 — Tầm Nhìn)**.
+  - **Thám hiểm & Tài khoản (`01/01 → 02/01`):** *Nod-Krai* **`68.0% → 79.0%`** (Tượng `7 → 8`, Nguyệt Đồng **`188 → 217`**, *Doanh Trại Vách Đá* `3 → 5`, *Pháo Đài Tây Phong* `4 → 5`); Thành tựu **`1,283 → 1,294`** (`+11`); `Waypoints` **`719 → 729`** (`+10`); Rương **`+96`** (`+4` Siêu Cấp / `+14` Hiếm / `+5` Kỳ Dị / `+36` Cao Cấp / `+37` Thường); Ngày hoạt động `1,350 → 1,351`.
 
 - **Cập nhật chiều `01/01/2027 14:15` (`Nhà Hát Kỳ 31 [Lôi/Băng/Phong · Màn 8 Lunar!] · Anastasya 2/9/8 Cánh Thiên Không 90 · Layla C5 · Beidou 5/10/10 Vô Công 90 · Heizou Lv.90 · Venti Elegy 207% ER · Nod-Krai 68% [+61 Rương]`):**
   - **Nhà Hát Giả Tưởng (`Kỳ 31: 01.01–01.02 · Lôi · Băng · Phong`):** Đã mở & đi tới **`Màn 8` Chế độ Ánh Trăng (`difficulty_id: 5`)**! Đủ **`29` NV acc `Lv.70+` + `4` Trial + `Nhà Lữ Hành` đổi hệ Băng (`Exaiphanes R5` · `2,238 ATK · 61/167`) + Mượn bạn #1 `Odette`** *(thay thế: `Vesna`)*. Trong `lunar12`: **`M7`** giao **`Nhà Lữ Hành` (Băng Main DPS) + `Sara C4` + `Sucrose C6` + `Qiqi C4`** *(để dư `Heizou Lv.90` + `Faruzan C3` `0/2` lượt dự bị)*; **`M11 Arcana I`** (`Anastasya + Odette + Venti Elegy + Jean`), **`M12 Arcana II`** (`Mitya + Odette + Yae + Diona C6`).

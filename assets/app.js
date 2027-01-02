@@ -20,7 +20,7 @@ const SET_META = {
   epochal: { name: "4pc Epochal Advent", short: "4pc Epochal", where: "Shadow-Tarnished Scars (Novokitezhgrad, Snezhnaya)", icon: "https://enka.network/ui/UI_RelicIcon_15048_4.png" },
 };
 
-// Unified per-character action dossier (synced with crawl 01/01/2027 14:15 — 78 NV · Nhà Hát Kỳ 31 [Lôi/Băng/Phong · Màn 8 Lunar] · Anastasya 2/9/8 · Layla C5 · Beidou 5/10/10 · Heizou 90 · Nod-Krai 68% · +61 Rương)
+// Unified per-character action dossier (synced with crawl 02/01/2027 17:01 — 78 NV · 398 roll · Anastasya 4pc Lửa Nung + Elegy [199.8% ER] · Nhà Hát Kỳ 31 Màn 10 · Nod-Krai 79% [+96 Rương] · Thành tựu 1,294)
 const ACTIONS = [
   // Bucket 1: Do now in-game (0 Resin or quick swap / artifact mainstat fix)
   { id: "a_ning", bucket: "now", tag: "Nhà Hát", shortFix: "✓ Đã lấy lại Cát ATK% · Nâng Ly Nham +20 · Nón CR%", name: "Ningguang", swapFrom: null, swapNote: "✓ Đã trả Cát HP% cho Furina (2,501 ATK) · Quyển Thiên Không R2", fixTitle: "Nâng Ly Nham (+0 → +20) & đổi Nón → CR%", fixSub: "CR đang 14.7% / 169.7% CD", setKey: null },
@@ -37,14 +37,14 @@ const ACTIONS = [
   { id: "a_ganyu", bucket: "now", tag: "Quickswap", shortFix: "✓ Lạc Hà 161% ER · Hoàn thiện 4pc Dấu Ấn", name: "Ganyu", swapFrom: null, swapNote: "✓ Đã đổi Lạc Hà Lv.90 R5 + 2pc Dấu Ấn (161.0% ER · 59.4/162.2 · 1,847 ATK)", fixTitle: "Thay 3pc Đoàn Hát còn lại (Cát/Ly/Nón) → đủ 4pc Dấu Ấn / Tông Thất", fixSub: "✓ Đã đạt 161.0% ER · Rất hợp cả Ayaka Đóng Băng lẫn đội 2 Băng Mitya + Yae + Diona C6 Ma Nữ", setKey: "esf" },
   { id: "a_diona", bucket: "now", tag: "Ma Nữ ✓", shortFix: "✓ Đã đủ 4pc Thiên Nham (205.6% ER · 22.9k HP)", name: "Diona", swapFrom: null, swapNote: "✓ Đã Ma Nữ (+3 Trảo Băng · +40% ST Tinh-Siêu Dẫn · +200 EM) & đủ 4pc Thiên Nham Vững Chắc (Cung Tế Lễ R3 · 22.9k HP · 205.6% ER)", fixTitle: "✓ Đã hoàn thiện 4pc Thiên Nham (bật +20% ATK toàn đội)", fixSub: "Lưu ý Layla hiện tạm còn 3pc Thiên Nham — bổ sung 1 mảnh khi cần khiên cơ động", setKey: "totm" },
 
-  // Bucket 2: Farm in unlocked regions (Nod-Krai 68%, Snezhnaya 65%, Fontaine [Biển Kỷ Nguyên Cũ 32.5%], Natlan 25%)
-  { id: "a_anastasya", bucket: "farm", tag: "7.3 · 2/9/8", shortFix: "✓ Lv.90 · 2/9/8 · Cánh Thiên Không 90 · 2pc Lửa Nung (87.7/153.5!)", name: "Anastasya", swapFrom: null, swapNote: "✓ Đã nâng E 8→9 (2/9/8), cầm Cánh Thiên Không Lv.90 R1 & 2pc Trái Tim Lửa Nung + 2pc Giác Đấu (2,795 ATK · 87.7/153.5 CRIT · 142.7% ER!)", fixTitle: "Hoàn thiện nốt 2 mảnh → đủ 4pc Trái Tim Lửa Nung (+50% Tinh Quang toàn đội!)", fixSub: "✓ Đã rất mạnh cho cả lối đứng sân lẫn Support (giữ ER ~150–160%+ nếu làm Sp Mitya)", setKey: "furnace" },
+  // Bucket 2: Farm in unlocked regions (Nod-Krai 79%, Snezhnaya 65%, Fontaine [Biển Kỷ Nguyên Cũ 32.5%], Natlan 25%)
+  { id: "a_anastasya", bucket: "farm", tag: "7.3 ✓", shortFix: "✓ Đã chốt 4pc Lửa Nung + Elegy 90 (2/9/8 · 2,595 ATK · 199.8% ER!)", name: "Anastasya", swapFrom: null, swapNote: "✓ Đã hoàn thiện 4pc Trái Tim Lửa Nung (+50% Tinh Quang toàn đội!) + Tiếng Thở Dài Vô Tận Lv.90 R1 (2/9/8 · 2,595 ATK · 46.2/203.4 · 199.8% ER · 139 EM)", fixTitle: "✓ Đã hoàn thiện trọn bộ Support số 1 cho Mitya!", fixSub: "Tùy chọn phụ: đẩy E/Q 9/8 → 10/9–10 hoặc mượn lại Cánh Thiên Không khi chơi đứng sân", setKey: "furnace" },
   { id: "a_xilonen", bucket: "farm", tag: "Natlan ✓", shortFix: "✓ Lv.90 · 2/10/9 (Q→9!) · 4pc Dũng Sĩ (2,816 DEF · 52.4% CR ✓ · 207.9% ER)", name: "Xilonen", swapFrom: null, swapNote: "✓ Đã nâng Q 8→9 (Lv.90 · 2/10/9 · Tây Phong 90 R5 · 4pc Dũng Sĩ Thành Tro · 2,816 DEF · 52.4/90.4 · 207.9% ER)", fixTitle: "✓ Đã hoàn thiện trọn bộ 4pc Dũng Sĩ + 2/10/9 + 52.4% CR + 207.9% ER!", fixSub: "✓ Đã vượt mọi ngưỡng DEF/CR/ER — dồn nhựa sang Mitya/Yae/Anastasya", setKey: "cc" },
   { id: "a_furina", bucket: "farm", tag: "Fontaine ✓", shortFix: "✓ 4pc Đoàn Kịch + Ly HP% (36.5k HP · 55.3/195.4 · 161.5% ER)", name: "Furina", swapFrom: null, swapNote: "✓ Đã sang Hoa GT (7.4/19.4) + Ly HP% Dấu Ấn (36,495 HP · 161.5% ER · 55.3/195.4 · Nón STBK 62.2% — +16% CR kỹ năng = 71.3%)", fixTitle: "Tối ưu nhẹ: đổi Nón STBK → Nón CR% (71.3% → ~95% CR kỹ năng) & bù ~10% ER", fixSub: "✓ Đã kéo được 36.5k HP (2 Thủy >40k HP max A4!) & đã trả Hoa Đoàn Hát cho Yanfei nếu cần", setKey: "gt" },
   { id: "a_neuv", bucket: "farm", tag: "Fontaine", shortFix: "✓ Đã chốt 4pc Thợ Săn (35.4k HP · 62.9/224.8)", name: "Neuvillette", swapFrom: null, swapNote: "✓ Đã sang 4pc Thợ Săn + Ly ST Thủy (35,458 HP · 62.9/224.8 = 98.9% CR thực · 116.8% ER · 68 EM)", fixTitle: "✓ Đã chốt 4pc Thợ Săn Marechaussee + Ly ST Thủy (98.9% CR thực)", fixSub: "35.4k HP · 62.9% CR (+36% Thợ Săn = 98.9% CR) / 224.8% CD · Chốt rất đẹp, chuyển nhựa sang Xilonen & Furina", setKey: "mh" },
   { id: "a_chiori", bucket: "farm", tag: "Inazuma", shortFix: "✓ 4/8/6 (E→8) · Ly Nham +20 · Nâng E 8→9", name: "Chiori", swapFrom: null, swapNote: "✓ Đã nâng E lên 8 (4/8/6) · Ly ST Nham +20 (46.6%) · Cát DEF% chuẩn (2,163 DEF · 60.2/71.0)", fixTitle: "Nâng tiếp E 8 → 9 (tùy chọn) · Thêm substat STBK (71% → 120%+)", fixSub: "✓ Đã đạt mốc E8 rất ổn · Còn tìm mảnh Đoàn Kịch nhiều STBK", setKey: "gt" },
   { id: "a_jean", bucket: "farm", tag: "Tráp TDV", shortFix: "✓ Kiếm Tế Lễ 80 (215.4% ER) · Ghép đủ 4pc Bóng Hình", name: "Jean", swapFrom: null, swapNote: "✓ Đã gắn Kiếm Tế Lễ Lv.80 R5 (215.4% ER · 1,463 ATK · 57.5/106.7 · 2pc Hồi Ức + 2pc Dấu Ấn)", fixTitle: "Chuyển sang 4pc Bóng Hình (VV) khi dư phôi — ER đã dư đẹp 215.4%!", fixSub: "Sẵn sàng heal dày & xoay Nộ mượt ở Nhà Hát Kỳ 31 (M10/M11)", setKey: "vv" },
-  { id: "a_venti", bucket: "farm", tag: "Cường hóa", shortFix: "✓ Elegy 90 (207.0% ER · 61.6% Phong · 4pc Bóng Hình!)", name: "Venti", swapFrom: null, swapNote: "✓ Đã nhận lại Tiếng Thở Dài Vô Tận Lv.90 R1 (1,771 ATK · 207.0% ER · 61.6% Phong · 104 EM · 4pc Bóng Hình)", fixTitle: "✓ Rất mượt làm gom quái + buff Elegy ở Nhà Hát Kỳ 31 (M4/M11)!", fixSub: "Ưu tiên nâng nốt các mảnh 4pc Bóng Hình có thêm EM khi rảnh", setKey: "vv" },
+  { id: "a_venti", bucket: "farm", tag: "Cường hóa", shortFix: "✓ Cánh Thiên Không 90 (1,874 ATK · 53.5/106.5 · 4pc Bóng Hình)", name: "Venti", swapFrom: null, swapNote: "✓ Đang cầm Cánh Thiên Không Lv.90 R1 (1,874 ATK · 53.5/106.5 · 151.9% ER · 44 EM · đã trả Elegy sang Anastasya)", fixTitle: "✓ Đủ 4pc Bóng Hình đi gom quái Nhà Hát Kỳ 31!", fixSub: "Tối ưu thêm EM & ER nếu cần Nộ liên tục", setKey: "vv" },
   { id: "a_navia", bucket: "farm", tag: "Tối ưu", shortFix: "✓ 6/10/10 · 61.0/220.5 (đổi Nón CD) · Tráp 4pc Tiếng Đêm", name: "Navia", swapFrom: null, swapNote: "Đổi sang Nón STBK 62.2% (61.0% CR / 220.5% CD · 2,001 ATK · 114.2% ER · 6/10/10 — đang mượn Nón của Faruzan)", fixTitle: "Đẩy lại CR ~70%+ (hoặc giữ Nón CR%) · Ép Tráp 4pc Tiếng Đêm", fixSub: "CD vọt lên 220.5% (2,001 ATK) nhưng CR hạ xuống 61.0% & Faruzan bị trống Nón — ép Tráp 4pc Tiếng Đêm", setKey: "nw" },
 
   // Bucket 3: Snezhnaya unlocked (65%, 175 Iceculus)
@@ -135,12 +135,11 @@ const CHAR_GUIDES = {
     ],
   },
   Anastasya: {
-    mainStats: "Sp Mitya: 4pc Trái Tim Lửa Nung / 4pc Tông Thất (giữ 160%+ ER) · Đứng sân DPS: 4pc Epochal Advent",
-    targets: "✓ Đã Lv.90 C0 (2/8/8 · Elegy 90 · 4pc Tông Thất · 2,420 ATK · 182.3% ER) · Mục tiêu Sp: 4pc Lửa Nung",
+    mainStats: "Sp Mitya: 4pc Trái Tim Lửa Nung + Elegy 90 · Đứng sân DPS: 4pc Epochal Advent + Cánh Thiên Không 90",
+    targets: "✓ Đã Lv.90 C0 (2/9/8 · Elegy 90 · 4pc Lửa Nung · 2,595 ATK · 46.2/203.4 · 199.8% ER) — Hoàn thiện!",
     steps: [
-      "✓ Đã nâng E/Q lên 2/8/8, cầm Tiếng Thở Dài Vô Tận Lv.90 R1 & chuyển sang 4pc Nghi Thức Tông Thất Cổ (182.3% ER — buff cả +40% ATK & +100 EM cho Mitya!).",
-      "Đích dài hạn khi làm sp Mitya: đổi sang 4pc Trái Tim Lửa Nung (+50% ST Tinh Quang toàn đội ngoài sân).",
-      "Nếu muốn chuyển sang lối đứng sân Hold E thì mới farm 4pc Epochal Advent & mượn lại Cánh Thiên Không từ Venti.",
+      "✓ Đã hoàn thiện bộ 4pc Trái Tim Lửa Nung (+50% ST Tinh Quang toàn đội!) + Tiếng Thở Dài Vô Tận Lv.90 R1 (+20% ATK & +100 EM cho Mitya), 199.8% ER xoay Nộ siêu mượt.",
+      "Tùy chọn cuối: nâng E 9→10 / Q 8→9–10 bằng sách Charity & mượn lại Cánh Thiên Không khi muốn chơi đứng sân Hold E.",
     ],
   },
   Xilonen: {
@@ -1037,9 +1036,9 @@ const MODES = {
   meta: {
     label: "Meta 7.3",
     items: [
-      { title: "Build Ngay (7.3 · Ưu tiên #1)", sub: "✓ Nhà Hát Kỳ 31 (Màn 8 Lunar!) · Anastasya 2/9/8 · Layla C5 · Beidou 5/10/10", note: "✓ 01/01: Anastasya E8→9 + Cánh Thiên Không 90 + 2pc Lửa Nung (87.7/153.5!), Venti Elegy 207% ER, Heizou Lv.90, Beidou Q10 Kiếm Vô Công 90, Layla C5 4pc Thiên Nham, Kuki 4pc Thiên Nham, Jean Tế Lễ 215% ER · Sẵn sàng dứt điểm M9–M12 Lunar!", status: "ok", members: ["Anastasya", "Mitya", "Yae Miko", "Venti"] },
-      { title: "Nod-Krai 68% · Natlan 25% · Biển 32.5% · Snezhnaya 65%", sub: "Thành tựu 1,283 (+4) · +61 Rương · Nguyệt Đồng 188 (+16) · Băng Đồng 178", note: "✓ Cập nhật 01/01/2027: Nod-Krai 62→68% (Hố Sâu Dunanna 100% ✓, Đảo Lempo 70.6→93.5%, Đảo Paha 50.6→60.6%, Xưởng Krumkake 4→5), Waypoints 719 (+4), +61 rương · Snezhnaya Đỉnh Băng Giá 72→75.2%", status: "ok", members: ["Mitya", "Anastasya", "Furina", "Xilonen"] },
-      { title: "Mục Tiêu Roll Tiếp (78 NV · 354 roll)", sub: "302: 2/80 (+1/1 Định Quỹ · Phong Ưng Kiếm @52) · 301: 1/90 · 200: 35/90", note: "354 roll (28/12 · +43 so với 19/12: nổ 5★ Phong Ưng Kiếm @52 → nâng Lv.90 cho Bennett C6! · 4★: Mảnh Chương x2, Thương Tây Phong, Lan Yan, Gorou, Kiếm Tế Lễ) · Lưu ý Định Quỹ banner 302 hết hạn khi đổi banner", status: "ok", members: ["Bennett", "Anastasya", "Odette", "Columbina"] },
+      { title: "Build Ngay (7.3 · Ưu tiên #1)", sub: "✓ Anastasya 4pc Lửa Nung + Elegy 90! · Nhà Hát Kỳ 31 Màn 10 ✓ · NLH Băng 6/7/7", note: "✓ 02/01: Anastasya chốt trọn 4pc Trái Tim Lửa Nung + Elegy R1 (2/9/8 · 2,595 ATK · 199.8% ER!), Nhà Hát Kỳ 31 đạt Màn 10 (Tầm Nhìn), NLH Băng 2,479 ATK (61.4/196.1), Keqing 79.8/228.3, Jean 226.4% ER!", status: "ok", members: ["Anastasya", "Mitya", "Yae Miko", "Furina"] },
+      { title: "Nod-Krai 79% · Natlan 25% · Biển 32.5% · Snezhnaya 65%", sub: "Thành tựu 1,294 (+11) · +96 Rương · Nguyệt Đồng 217 (+29) · Waypoints 729", note: "✓ Cập nhật 02/01/2027: Nod-Krai vọt 68→79% (Tượng 7→8, Doanh Trại Vách Đá 3→5, Pháo Đài Tây Phong 4→5, Nguyệt Đồng 188→217!), +96 rương, Waypoints 719→729 (+10)", status: "ok", members: ["Mitya", "Anastasya", "Neuvillette", "Xilonen"] },
+      { title: "Mục Tiêu Roll Tiếp (78 NV · 398 roll)", sub: "301: 21/90 (50/50) · 302: 13/80 (1/1 Định Quỹ!) · 200: 48/90", note: "398 roll (02/01 · +44 so với 28/12: 301 +20 [Layla x2, Tây Phong Mật Điển] · 302 +11 [Giai Điệu, Vũ Tài] · 200 +13 [Thương Tây Phong, Rosaria]) · Phase 1 hết hạn 05/01/2027!", status: "ok", members: ["Anastasya", "Xilonen", "Odette", "Columbina"] },
     ],
   },
 };
